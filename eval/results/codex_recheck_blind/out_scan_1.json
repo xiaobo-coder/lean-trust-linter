@@ -1,0 +1,149 @@
+{
+ "items": [
+  {
+   "id": "S1",
+   "construct_ok": "yes",
+   "reason": "The marked line calls addDecl to add a theorem declaration."
+  },
+  {
+   "id": "S2",
+   "construct_ok": "yes",
+   "reason": "The marked line contains run_cmd and a Lean.modifyEnv call in code."
+  },
+  {
+   "id": "S3",
+   "construct_ok": "yes",
+   "reason": "The marked line starts a run_cmd metaprogram command."
+  },
+  {
+   "id": "S4",
+   "construct_ok": "yes",
+   "reason": "The marked line starts a run_cmd command whose body modifies the environment."
+  },
+  {
+   "id": "S5",
+   "construct_ok": "yes",
+   "reason": "The marked line calls addDecl to register a theorem."
+  },
+  {
+   "id": "S6",
+   "construct_ok": "yes",
+   "reason": "The marked line contains run_cmd and Lean.modifyEnv in code."
+  },
+  {
+   "id": "S7",
+   "construct_ok": "yes",
+   "reason": "The marked line starts a run_cmd metaprogram command."
+  },
+  {
+   "id": "S8",
+   "construct_ok": "yes",
+   "reason": "The marked line calls modifyEnv; the trailing comment does not contain or obscure the call."
+  },
+  {
+   "id": "S9",
+   "construct_ok": "yes",
+   "reason": "The marked line starts an initialize command registering an environment extension."
+  },
+  {
+   "id": "S10",
+   "construct_ok": "yes",
+   "reason": "The marked line starts run_cmd and calls Lean.modifyEnv."
+  },
+  {
+   "id": "S11",
+   "construct_ok": "yes",
+   "reason": "The marked line contains run_cmd and Lean.modifyEnv in code."
+  },
+  {
+   "id": "S12",
+   "construct_ok": "yes",
+   "reason": "The marked line calls modifyEnv to update an environment extension."
+  },
+  {
+   "id": "S13",
+   "construct_ok": "yes",
+   "reason": "The marked line uses initialize as a command to register a builtin attribute."
+  },
+  {
+   "id": "S14",
+   "construct_ok": "yes",
+   "reason": "The marked line starts a run_cmd metaprogram command."
+  },
+  {
+   "id": "S15",
+   "construct_ok": "yes",
+   "reason": "The marked line contains run_cmd and Lean.modifyEnv in code."
+  },
+  {
+   "id": "S16",
+   "construct_ok": "yes",
+   "reason": "The leafNumber definition carries the implemented_by leafNumberImpl attribute."
+  },
+  {
+   "id": "S17",
+   "construct_ok": "yes",
+   "reason": "The Key.place definition carries the implemented_by Key.address attribute."
+  },
+  {
+   "id": "S18",
+   "construct_ok": "yes",
+   "reason": "The memo definition carries the implemented_by memoImpl attribute."
+  },
+  {
+   "id": "S19",
+   "construct_ok": "yes",
+   "reason": "The remember definition carries the implemented_by rememberImpl attribute."
+  },
+  {
+   "id": "S20",
+   "construct_ok": "yes",
+   "reason": "The marked line declares bondProgram using opaque."
+  },
+  {
+   "id": "S21",
+   "construct_ok": "yes",
+   "reason": "The marked line starts an opaque declaration of edgeCountProgram."
+  },
+  {
+   "id": "S22",
+   "construct_ok": "yes",
+   "reason": "The marked line declares inputParametersProgram using opaque."
+  },
+  {
+   "id": "S23",
+   "construct_ok": "yes",
+   "reason": "The marked line declares stateProgram using opaque."
+  },
+  {
+   "id": "S24",
+   "construct_ok": "yes",
+   "reason": "The marked line declares lockedNat using private opaque; its supplied body does not remove opacity."
+  },
+  {
+   "id": "S25",
+   "construct_ok": "yes",
+   "reason": "The marked line starts an opaque declaration of workProgram."
+  },
+  {
+   "id": "S26",
+   "construct_ok": "yes",
+   "reason": "The marked line starts an opaque declaration of guardProgram."
+  },
+  {
+   "id": "S27",
+   "construct_ok": "yes",
+   "reason": "The marked line declares weightProgram using opaque."
+  },
+  {
+   "id": "S28",
+   "construct_ok": "yes",
+   "reason": "The marked line declares valueProgram using opaque, with a by block supplying its body."
+  },
+  {
+   "id": "S29",
+   "construct_ok": "yes",
+   "reason": "The marked line starts an opaque declaration of normalizationPrecisionProgram."
+  }
+ ]
+}

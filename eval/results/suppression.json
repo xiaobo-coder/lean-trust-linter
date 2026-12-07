@@ -1,0 +1,24 @@
+{
+ "alerts_before": 108,
+ "suppressed": 94,
+ "alerts_after": 14,
+ "suppressed_by_rule": {
+  "env_meta_cmd": 94
+ },
+ "after_by_rule": {
+  "config_wide_trusted_base": 11,
+  "opaque_decl": 1,
+  "sorry_in_def_named": 1,
+  "sorry_in_def": 1
+ },
+ "env_meta_left": 0,
+ "suppressed_line_texts": {
+  "run_cmd Lean.modifyEnv fun env => Lean.Meta.auxLemmasExt.setState env {}": 58,
+  "run_cmd do": 9,
+  "Lean.modifyEnv fun env => Lean.Meta.auxLemmasExt.setState env {}": 9,
+  "run_cmd Lean.modifyEnv fun env => Lean.EnvExtension.setState $matcherCache env {}))": 9,
+  "run_elab Lean.modifyEnv fun environment => Lean.Meta.auxLemmasExt.setState environment {}": 6,
+  "run_cmd Lean.modifyEnv fun env => Lean.Meta.auxLemmasExt.modifyState env fun _ => {}": 2,
+  "run_cmd Lean.modifyEnv fun environment => Lean.Meta.auxLemmasExt.setState environment {}": 1
+ }
+}

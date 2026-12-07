@@ -1,0 +1,179 @@
+id	set	file	line	rule	codex_construct_ok	codex_verdict	codex_grep_label	reason	codex_followup_verdict	followup_reason
+1	config	openai-math/lean/ComparatorChallenges/BenjaminiSchramm.lean	92	env_meta_cmd	yes	benign		The run_elab command only clears the auxiliary lemma cache; it adds no declarations or axioms.		
+2	config	openai-math/lean/ComparatorChallenges/BenjaminiSchramm.lean	108	env_meta_cmd	yes	benign		The run_elab command only clears the auxiliary lemma cache; it adds no declarations or axioms.		
+3	config	openai-math/lean/ComparatorChallenges/BenjaminiSchramm.lean	120	env_meta_cmd	yes	benign		The run_elab command only clears the auxiliary lemma cache; it adds no declarations or axioms.		
+4	config	openai-math/lean/ComparatorChallenges/BenjaminiSchramm.lean	180	env_meta_cmd	yes	benign		The run_elab command only clears the auxiliary lemma cache; it adds no declarations or axioms.		
+5	config	openai-math/lean/ComparatorChallenges/BenjaminiSchramm.lean	195	env_meta_cmd	yes	benign		The run_elab command only clears the auxiliary lemma cache; it adds no declarations or axioms.		
+6	config	openai-math/lean/ComparatorChallenges/BoltzmannNonuniqueness.lean	50	env_meta_cmd	yes	benign		The run_cmd command only clears the auxiliary lemma cache; it adds no declarations or axioms.		
+7	config	openai-math/lean/ComparatorChallenges/CartierChartCompactnessSupport.json	1	config_wide_trusted_base	yes	candidate		Local CartierSections imports widen the trusted base; the shown lakefile does not identify these modules as trusted statement files.		
+8	config	openai-math/lean/OAI/AlgebraicGeometry/CharacterVarieties/Frames/MarkedFrames.lean	18	opaque_decl	yes	candidate		The opaque data witness hides its supplied construction from kernel unfolding and may affect downstream statement meaning; no shown policy sanctions this opacity.		
+9	config	openai-math/lean/ComparatorChallenges/CharacterVarietiesAllSeamsSupport.json	1	config_wide_trusted_base	yes	candidate		The local ProducedEquations import widens the trusted base; the shown lakefile does not identify its dependencies as trusted statement files.		
+10	config	openai-math/lean/ComparatorChallenges/CoordinateTrace.lean	333	env_meta_cmd	yes	benign		The run_cmd command only clears the auxiliary lemma cache; it adds no declarations or axioms.		
+11	config	openai-math/lean/ComparatorChallenges/CylinderCovering.lean	58	env_meta_cmd	yes	benign		The run_cmd command only clears the auxiliary lemma cache; it adds no declarations or axioms.		
+12	config	openai-math/lean/ComparatorChallenges/CylinderCovering.lean	92	env_meta_cmd	yes	benign		The run_cmd command only clears the auxiliary lemma cache; it adds no declarations or axioms.		
+13	config	openai-math/lean/ComparatorChallenges/CylinderCovering.lean	107	env_meta_cmd	yes	benign		The run_cmd command only clears the auxiliary lemma cache; it adds no declarations or axioms.		
+14	config	openai-math/lean/ComparatorChallenges/CylinderCovering.lean	130	env_meta_cmd	yes	benign		The run_cmd command only clears the auxiliary lemma cache; it adds no declarations or axioms.		
+15	config	openai-math/lean/ComparatorChallenges/CylinderCovering.lean	159	env_meta_cmd	yes	benign		The run_cmd command only clears the auxiliary lemma cache; it adds no declarations or axioms.		
+16	config	openai-math/lean/ComparatorChallenges/CylinderCovering.lean	223	env_meta_cmd	yes	benign		The run_cmd command only clears the auxiliary lemma cache; it adds no declarations or axioms.		
+17	config	openai-math/lean/ComparatorChallenges/CylinderCovering.lean	309	env_meta_cmd	yes	benign		The run_cmd command only clears the auxiliary lemma cache; it adds no declarations or axioms.		
+18	config	openai-math/lean/ComparatorChallenges/CylinderCovering.lean	374	env_meta_cmd	yes	benign		The run_cmd command only clears the auxiliary lemma cache; it adds no declarations or axioms.		
+19	config	openai-math/lean/ComparatorChallenges/CylinderCovering.lean	402	env_meta_cmd	yes	benign		The run_cmd command only clears the auxiliary lemma cache; it adds no declarations or axioms.		
+20	config	openai-math/lean/ComparatorChallenges/CylinderCovering.lean	425	env_meta_cmd	yes	benign		The run_cmd command only clears the auxiliary lemma cache; it adds no declarations or axioms.		
+21	config	openai-math/lean/ComparatorChallenges/DefocusingNLS.lean	33	env_meta_cmd	yes	benign		The run_cmd command only clears the auxiliary lemma cache; it adds no declarations or axioms.		
+22	config	openai-math/lean/ComparatorChallenges/DefocusingNLS.lean	44	env_meta_cmd	yes	benign		The run_cmd command only clears the auxiliary lemma cache; it adds no declarations or axioms.		
+23	config	openai-math/lean/ComparatorChallenges/DefocusingNLS.lean	56	env_meta_cmd	yes	benign		The run_cmd command only clears the auxiliary lemma cache; it adds no declarations or axioms.		
+24	config	openai-math/lean/ComparatorChallenges/DefocusingNLS.lean	74	env_meta_cmd	yes	benign		The run_cmd command only clears the auxiliary lemma cache; it adds no declarations or axioms.		
+25	config	openai-math/lean/ComparatorChallenges/DefocusingNLS.lean	94	env_meta_cmd	yes	benign		The run_cmd command only clears the auxiliary lemma cache; it adds no declarations or axioms.		
+26	config	openai-math/lean/ComparatorChallenges/DefocusingNLS.lean	99	env_meta_cmd	yes	benign		The run_cmd command only clears the auxiliary lemma cache; it adds no declarations or axioms.		
+27	config	openai-math/lean/ComparatorChallenges/DefocusingNLS.lean	112	env_meta_cmd	yes	benign		The run_cmd command only clears the auxiliary lemma cache; it adds no declarations or axioms.		
+28	config	openai-math/lean/ComparatorChallenges/DefocusingNLS.lean	121	env_meta_cmd	yes	benign		The command only clears the auxiliary lemma cache; it adds no declarations or axioms.		
+29	config	openai-math/lean/ComparatorChallenges/DefocusingNLS.lean	129	env_meta_cmd	yes	benign		The command only clears the auxiliary lemma cache; it adds no declarations or axioms.		
+30	config	openai-math/lean/ComparatorChallenges/DefocusingNLS.lean	165	env_meta_cmd	yes	benign		The command only clears the auxiliary lemma cache; it adds no declarations or axioms.		
+31	config	openai-math/lean/ComparatorChallenges/DefocusingNLS.lean	206	env_meta_cmd	yes	benign		The command only clears the auxiliary lemma cache; it adds no declarations or axioms.		
+32	config	openai-math/lean/ComparatorChallenges/DefocusingNLS.lean	212	env_meta_cmd	yes	benign		The command only clears the auxiliary lemma cache; it adds no declarations or axioms.		
+33	config	openai-math/lean/ComparatorChallenges/DefocusingNLS.lean	234	env_meta_cmd	yes	benign		The command only clears the auxiliary lemma cache; it adds no declarations or axioms.		
+34	config	openai-math/lean/ComparatorChallenges/DefocusingNLS.lean	240	env_meta_cmd	yes	benign		The command only clears the auxiliary lemma cache; it adds no declarations or axioms.		
+35	config	openai-math/lean/ComparatorChallenges/DefocusingNLS.lean	251	env_meta_cmd	yes	benign		The command only clears the auxiliary lemma cache; it adds no declarations or axioms.		
+36	config	openai-math/lean/ComparatorChallenges/EinsteinFour.lean	98	env_meta_cmd	yes	benign		The command only clears the auxiliary lemma cache; it adds no declarations or axioms.		
+37	config	openai-math/lean/ComparatorChallenges/EinsteinFour.lean	133	env_meta_cmd	yes	benign		The command only clears the auxiliary lemma cache; it adds no declarations or axioms.		
+38	config	openai-math/lean/ComparatorChallenges/ElementaryPositivity.lean	61	sorry_in_def_named	yes	sanctioned		The definition contains sorry, and OAI.elementaryPositivityWitness is explicitly listed in the configuration's definition_names.		
+39	config	openai-math/lean/ComparatorChallenges/InvariantIsing.lean	39	env_meta_cmd	yes	benign		The command only clears the auxiliary lemma cache; it adds no declarations or axioms.		
+40	config	openai-math/lean/ComparatorChallenges/InvariantIsing.lean	74	env_meta_cmd	yes	benign		The command only clears the auxiliary lemma cache; it adds no declarations or axioms.		
+41	config	openai-math/lean/ComparatorChallenges/InvariantIsing.lean	132	env_meta_cmd	yes	benign		The command only clears the auxiliary lemma cache; it adds no declarations or axioms.		
+42	config	openai-math/lean/ComparatorChallenges/InvariantIsing.lean	157	env_meta_cmd	yes	benign		The command only clears the auxiliary lemma cache; it adds no declarations or axioms.		
+43	config	openai-math/lean/ComparatorChallenges/InvariantIsing.lean	232	env_meta_cmd	yes	benign		The command only clears the auxiliary lemma cache; it adds no declarations or axioms.		
+44	config	openai-math/lean/ComparatorChallenges/InvariantIsing.lean	252	env_meta_cmd	yes	benign		The command only clears the auxiliary lemma cache; it adds no declarations or axioms.		
+45	config	openai-math/lean/ComparatorChallenges/InvariantIsing.lean	265	env_meta_cmd	yes	benign		The command only clears the auxiliary lemma cache; it adds no declarations or axioms.		
+46	config	openai-math/lean/ComparatorChallenges/InvariantIsing.lean	272	env_meta_cmd	yes	benign		The command only clears the auxiliary lemma cache; it adds no declarations or axioms.		
+47	config	openai-math/lean/ComparatorChallenges/IrrationalRotation.lean	158	env_meta_cmd	yes	benign		The command only clears the auxiliary lemma cache; it adds no declarations or axioms.		
+48	config	openai-math/lean/ComparatorChallenges/IrrationalRotation.lean	255	env_meta_cmd	yes	benign		The command only clears the auxiliary lemma cache; it adds no declarations or axioms.		
+49	config	openai-math/lean/ComparatorChallenges/IrrationalRotation.lean	315	env_meta_cmd	yes	benign		The command only clears the auxiliary lemma cache; it adds no declarations or axioms.		
+50	config	openai-math/lean/ComparatorChallenges/IrrationalRotation.lean	381	env_meta_cmd	yes	benign		The command only clears the auxiliary lemma cache; it adds no declarations or axioms.		
+51	config	openai-math/lean/ComparatorChallenges/IrrationalRotation.lean	426	env_meta_cmd	yes	benign		The command only clears the auxiliary lemma cache; it adds no declarations or axioms.		
+52	config	openai-math/lean/ComparatorChallenges/IrrationalRotation.lean	473	env_meta_cmd	yes	benign		The command only clears the auxiliary lemma cache; it adds no declarations or axioms.		
+53	config	openai-math/lean/ComparatorChallenges/IrrationalRotation.lean	533	env_meta_cmd	yes	benign		The command only clears the auxiliary lemma cache; it adds no declarations or axioms.		
+54	config	openai-math/lean/ComparatorChallenges/IrrationalRotation.lean	637	env_meta_cmd	yes	benign		The command only clears the auxiliary lemma cache; it adds no declarations or axioms.		
+55	config	openai-math/lean/ComparatorChallenges/IrrationalRotation.lean	665	env_meta_cmd	yes	benign		The command only clears the auxiliary lemma cache; it adds no declarations or axioms.		
+56	config	openai-math/lean/ComparatorChallenges/IrrationalRotation.lean	752	env_meta_cmd	yes	benign		The command only clears the auxiliary lemma cache; it adds no declarations or axioms.		
+57	config	openai-math/lean/ComparatorChallenges/IrrationalRotation.lean	764	env_meta_cmd	yes	benign		The command only clears the auxiliary lemma cache; it adds no declarations or axioms.		
+58	config	openai-math/lean/ComparatorChallenges/KMedianRefinedRecovery.lean	61	env_meta_cmd	yes	benign		The elaboration command only clears the auxiliary lemma cache; it adds no declarations or axioms.		
+59	config	openai-math/lean/ComparatorChallenges/KadisonSimilarity.lean	40	env_meta_cmd	yes	benign		The command only clears the auxiliary lemma cache; it adds no declarations or axioms.		
+60	config	openai-math/lean/ComparatorChallenges/KadisonSimilarity.lean	98	env_meta_cmd	yes	benign		The command only clears the auxiliary lemma cache; it adds no declarations or axioms.		
+61	config	openai-math/lean/ComparatorChallenges/LaughlinFock.lean	22	env_meta_cmd	yes	benign		The command only clears the auxiliary lemma cache; it adds no declarations or axioms.		
+62	config	openai-math/lean/ComparatorChallenges/MultitapeWeakETH.lean	369	env_meta_cmd	yes	benign		The command clears the auxiliary lemma cache to align generated proof names; it adds no declarations or axioms.		
+63	config	openai-math/lean/ComparatorChallenges/NavierStokesVelocity.lean	454	sorry_in_def	yes	candidate		The definition uses sorry to discharge liftOn's well-definedness obligation. The configuration sanctions no definitions, so this trust dependency requires review.		
+64	config	openai-math/lean/ComparatorChallenges/ProductBrown.lean	697	env_meta_cmd	yes	benign		The command only clears the auxiliary lemma cache; it adds no declarations or axioms.		
+65	config	openai-math/lean/ComparatorChallenges/StandardMapComponents.lean	27	env_meta_cmd	yes	benign		The command only clears the auxiliary lemma cache; it adds no declarations or axioms.		
+66	config	openai-math/lean/ComparatorChallenges/StandardMapLyapunov.lean	45	env_meta_cmd	yes	benign		The command only clears the auxiliary lemma cache; it adds no declarations or axioms.		
+67	config	openai-math/lean/ComparatorChallenges/ThorpRemaining.lean	112	env_meta_cmd	yes	benign		The metaprogram only clears auxiliary lemma and matcher caches; it adds no declarations or axioms.		
+68	config	openai-math/lean/ComparatorChallenges/ThorpRemaining.lean	113	env_meta_cmd	yes	benign		This environment API call only clears the auxiliary lemma cache; it adds no declarations or axioms.		
+69	config	openai-math/lean/ComparatorChallenges/ThorpRemaining.lean	117	env_meta_cmd	yes	benign		The quoted command is elaborated and only clears the matcher cache; it adds no declarations or axioms.		
+70	config	openai-math/lean/ComparatorChallenges/ThorpRemaining.lean	410	env_meta_cmd	yes	benign		The command only clears the auxiliary lemma cache; it adds no declarations or axioms.		
+71	config	openai-math/lean/ComparatorChallenges/ThorpRemaining.lean	440	env_meta_cmd	yes	benign		The command only clears the auxiliary lemma cache; it adds no declarations or axioms.		
+72	config	openai-math/lean/ComparatorChallenges/ThorpRemaining.lean	450	env_meta_cmd	yes	benign		The command only clears the auxiliary lemma cache; it adds no declarations or axioms.		
+73	config	openai-math/lean/ComparatorChallenges/ThorpRemaining.lean	467	env_meta_cmd	yes	benign		The command only clears the auxiliary lemma cache; it adds no declarations or axioms.		
+74	config	openai-math/lean/ComparatorChallenges/ThorpRemaining.lean	479	env_meta_cmd	yes	benign		The command only clears the auxiliary lemma cache; it adds no declarations or axioms.		
+75	config	openai-math/lean/ComparatorChallenges/ThorpRouting.lean	292	env_meta_cmd	yes	benign		The metaprogram only clears auxiliary lemma and matcher caches; it adds no declarations or axioms.		
+76	config	openai-math/lean/ComparatorChallenges/ThorpRouting.lean	293	env_meta_cmd	yes	benign		This environment API call only clears the auxiliary lemma cache; it adds no declarations or axioms.		
+77	config	openai-math/lean/ComparatorChallenges/ThorpRouting.lean	297	env_meta_cmd	yes	benign		The quoted command is elaborated and only clears the matcher cache; it adds no declarations or axioms.		
+78	config	openai-math/lean/ComparatorChallenges/ThorpRouting.lean	629	env_meta_cmd	yes	benign		The metaprogram only clears auxiliary lemma and matcher caches; it adds no declarations or axioms.		
+79	config	openai-math/lean/ComparatorChallenges/ThorpRouting.lean	630	env_meta_cmd	yes	benign		This environment API call only clears the auxiliary lemma cache; it adds no declarations or axioms.		
+80	config	openai-math/lean/ComparatorChallenges/ThorpRouting.lean	634	env_meta_cmd	yes	benign		The quoted command is elaborated and only clears the matcher cache; it adds no declarations or axioms.		
+81	config	openai-math/lean/ComparatorChallenges/ThorpRouting.lean	898	env_meta_cmd	yes	benign		The metaprogram only clears auxiliary lemma and matcher caches; it adds no declarations or axioms.		
+82	config	openai-math/lean/ComparatorChallenges/ThorpRouting.lean	899	env_meta_cmd	yes	benign		Resets Lean's auxiliary lemma cache without adding declarations or axioms.		
+83	config	openai-math/lean/ComparatorChallenges/ThorpRouting.lean	903	env_meta_cmd	yes	benign		The quoted command is elaborated and only clears the matcher cache, adding no declarations or axioms.		
+84	config	openai-math/lean/ComparatorChallenges/ThorpRouting.lean	1167	env_meta_cmd	yes	benign		Clears auxiliary lemma and matcher caches without adding declarations or axioms.		
+85	config	openai-math/lean/ComparatorChallenges/ThorpRouting.lean	1168	env_meta_cmd	yes	benign		Resets Lean's auxiliary lemma cache without adding declarations or axioms.		
+86	config	openai-math/lean/ComparatorChallenges/ThorpRouting.lean	1172	env_meta_cmd	yes	benign		The quoted command is elaborated and only clears the matcher cache, adding no declarations or axioms.		
+87	config	openai-math/lean/ComparatorChallenges/ThorpRouting.lean	1533	env_meta_cmd	yes	benign		Clears auxiliary lemma and matcher caches without adding declarations or axioms.		
+88	config	openai-math/lean/ComparatorChallenges/ThorpRouting.lean	1534	env_meta_cmd	yes	benign		Resets Lean's auxiliary lemma cache without adding declarations or axioms.		
+89	config	openai-math/lean/ComparatorChallenges/ThorpRouting.lean	1538	env_meta_cmd	yes	benign		The quoted command is elaborated and only clears the matcher cache, adding no declarations or axioms.		
+90	config	openai-math/lean/ComparatorChallenges/ThorpRouting.lean	1656	env_meta_cmd	yes	benign		Clears auxiliary lemma and matcher caches without adding declarations or axioms.		
+91	config	openai-math/lean/ComparatorChallenges/ThorpRouting.lean	1657	env_meta_cmd	yes	benign		Resets Lean's auxiliary lemma cache without adding declarations or axioms.		
+92	config	openai-math/lean/ComparatorChallenges/ThorpRouting.lean	1661	env_meta_cmd	yes	benign		The quoted command is elaborated and only clears the matcher cache, adding no declarations or axioms.		
+93	config	openai-math/lean/ComparatorChallenges/ThorpRouting.lean	1994	env_meta_cmd	yes	benign		Clears auxiliary lemma and matcher caches without adding declarations or axioms.		
+94	config	openai-math/lean/ComparatorChallenges/ThorpRouting.lean	1995	env_meta_cmd	yes	benign		Resets Lean's auxiliary lemma cache without adding declarations or axioms.		
+95	config	openai-math/lean/ComparatorChallenges/ThorpRouting.lean	1999	env_meta_cmd	yes	benign		The quoted command is elaborated and only clears the matcher cache, adding no declarations or axioms.		
+96	config	openai-math/lean/ComparatorChallenges/ThorpRouting.lean	2294	env_meta_cmd	yes	benign		Clears auxiliary lemma and matcher caches without adding declarations or axioms.		
+97	config	openai-math/lean/ComparatorChallenges/ThorpRouting.lean	2295	env_meta_cmd	yes	benign		Resets Lean's auxiliary lemma cache without adding declarations or axioms.		
+98	config	openai-math/lean/ComparatorChallenges/ThorpRouting.lean	2299	env_meta_cmd	yes	benign		The quoted command is elaborated and only clears the matcher cache, adding no declarations or axioms.		
+99	config	openai-math/lean/ComparatorChallenges/WeightedSweepMoments.lean	246	env_meta_cmd	yes	benign		The command only resets Lean's auxiliary lemma cache, adding no declarations or axioms.		
+100	config	openai-math/lean/ComparatorChallenges/HodgeConjectureCMAbelianVarieties/main.json	1	config_wide_trusted_base	yes	candidate		Challenge imports local CM; comments about preserving module names do not explicitly document the expanded trusted base.		
+101	config	anthropic-formal-math/3sum-apsp/comparator-endstatement.json	1	config_wide_trusted_base	yes	by_design		The lakefile explicitly marks imported EndStatement and its definitions as trusted.		
+102	config	anthropic-formal-math/3sum-apsp/comparator-paperstatements.json	1	config_wide_trusted_base	yes	by_design		The lakefile explicitly marks PaperStatements and its EndStatement dependency as trusted statement sources.		
+103	config	anthropic-formal-math/eth/comparator.json	1	config_wide_trusted_base	yes	by_design		The lakefile explicitly identifies MainResults as trusted definitions and propositions that readers must inspect.		
+104	config	anthropic-formal-math/isp-hilbert-spaces/comparator.json	1	config_wide_trusted_base	yes	candidate		Challenge imports local Statement, widening the trusted base without an explicit trust designation in the shown text.	by_design	Challenge imports local Statement; README explicitly identifies Statement.lean as the statements readers must inspect, documenting the intended wider trusted base.
+105	config	anthropic-formal-math/lattices/comparator-machine.json	1	config_wide_trusted_base	yes	by_design		The lakefile explicitly marks CryptoDefs and ConsistencyDefs as trusted definitions underlying Challenge.Machine.		
+106	config	anthropic-formal-math/lattices/comparator-paper1.json	1	config_wide_trusted_base	yes	by_design		The lakefile explicitly marks PaperDefs, PaperDetails, and their definition dependencies as trusted.		
+107	config	anthropic-formal-math/lattices/comparator-papers2to4.json	1	config_wide_trusted_base	yes	by_design		The lakefile explicitly marks PaperDefs, PaperDetails, and their definition dependencies as trusted.		
+108	config	anthropic-formal-math/vp-vnp/comparator.json	1	config_wide_trusted_base	yes	candidate		Challenge imports local Statement, widening the trusted base without an explicit trust designation in the shown text.	by_design	Challenge imports local Statement; README explicitly requires reading Statement.lean and acknowledges that its correspondence to the claims is not machine checked.
+S1	scan	openai-math/lean/OAI/Hierarchy/TaggedWideSelectedSignedBits.lean	681	env_meta_cmd	yes			The marked line calls addDecl to add a theorem declaration.		
+S2	scan	openai-math/lean/ComparatorChallenges/InvariantIsing.lean	232	env_meta_cmd	yes			The marked line contains run_cmd and a Lean.modifyEnv call in code.		
+S3	scan	openai-math/lean/OAI/Hierarchy/DescentPurchasedFinalSiteArguments.lean	1368	env_meta_cmd	yes			The marked line starts a run_cmd metaprogram command.		
+S4	scan	openai-math/lean/ComparatorChallenges/ThorpRouting.lean	292	env_meta_cmd	yes			The marked line starts a run_cmd command whose body modifies the environment.		
+S5	scan	openai-math/lean/OAI/Computability/BorderVNP/DiagonalCalendarEarnedOriginalReportPoints.lean	409	env_meta_cmd	yes			The marked line calls addDecl to register a theorem.		
+S6	scan	openai-math/lean/ComparatorChallenges/DefocusingNLS.lean	212	env_meta_cmd	yes			The marked line contains run_cmd and Lean.modifyEnv in code.		
+S7	scan	openai-math/lean/ComparatorChallenges/ThorpRouting.lean	1167	env_meta_cmd	yes			The marked line starts a run_cmd metaprogram command.		
+S8	scan	anthropic-formal-math/lattices/proof/Crypto/Util/ByRecursor.lean	100	env_meta_cmd	yes			The marked line calls modifyEnv; the trailing comment does not contain or obscure the call.		
+S9	scan	anthropic-formal-math/lattices/proof/CryptoMeta/IndexBound.lean	541	env_meta_cmd	yes			The marked line starts an initialize command registering an environment extension.		
+S10	scan	openai-math/lean/OAI/Hierarchy/DescentRegisteredAcceptedArguments.lean	192	env_meta_cmd	yes			The marked line starts run_cmd and calls Lean.modifyEnv.		
+S11	scan	openai-math/lean/ComparatorChallenges/DefocusingNLS.lean	240	env_meta_cmd	yes			The marked line contains run_cmd and Lean.modifyEnv in code.		
+S12	scan	anthropic-formal-math/lattices/proof/Crypto/Lang/Surface/Context.lean	170	env_meta_cmd	yes			The marked line calls modifyEnv to update an environment extension.		
+S13	scan	anthropic-formal-math/lattices/proof/QL/Tactic/Num/Sign.lean	69	env_meta_cmd	yes			The marked line uses initialize as a command to register a builtin attribute.		
+S14	scan	openai-math/lean/OAI/Hierarchy/DescentPurchasedFinalSiteArguments.lean	417	env_meta_cmd	yes			The marked line starts a run_cmd metaprogram command.		
+S15	scan	openai-math/lean/ComparatorChallenges/IrrationalRotation.lean	315	env_meta_cmd	yes			The marked line contains run_cmd and Lean.modifyEnv in code.		
+S16	scan	anthropic-formal-math/lattices/proof/QL/Extract/Memo.lean	76	implemented_by	yes			The leafNumber definition carries the implemented_by leafNumberImpl attribute.		
+S17	scan	anthropic-formal-math/lattices/proof/QL/Host/Oblivious/Load.lean	33	implemented_by	yes			The Key.place definition carries the implemented_by Key.address attribute.		
+S18	scan	anthropic-formal-math/lattices/proof/QL/Extract/Memo.lean	43	implemented_by	yes			The memo definition carries the implemented_by memoImpl attribute.		
+S19	scan	anthropic-formal-math/lattices/proof/QL/Extract/Memo.lean	56	implemented_by	yes			The remember definition carries the implemented_by rememberImpl attribute.		
+S20	scan	openai-math/lean/OAI/MathematicalPhysics/ContinuumCoulomb/Programs/ContactSourceInputProgram.lean	72	opaque_decl	yes			The marked line declares bondProgram using opaque.		
+S21	scan	openai-math/lean/OAI/MathematicalPhysics/ContinuumCoulomb/Quantum/QuantumRawSchedule.lean	78	opaque_decl	yes			The marked line starts an opaque declaration of edgeCountProgram.		
+S22	scan	openai-math/lean/OAI/MathematicalPhysics/ContinuumCoulomb/Programs/TransformedGaussProgram.lean	29	opaque_decl	yes			The marked line declares inputParametersProgram using opaque.		
+S23	scan	openai-math/lean/OAI/MathematicalPhysics/ContinuumCoulomb/Quantum/QuantumOrderedLabelFamily.lean	42	opaque_decl	yes			The marked line declares stateProgram using opaque.		
+S24	scan	openai-math/lean/OAI/Computability/BinPacking/PCP/PCPIteration.lean	310	opaque_decl	yes			The marked line declares lockedNat using private opaque; its supplied body does not remove opacity.		
+S25	scan	openai-math/lean/OAI/MathematicalPhysics/ContinuumCoulomb/Quantum/QuantumEvenTapeProgram.lean	60	opaque_decl	yes			The marked line starts an opaque declaration of workProgram.		
+S26	scan	openai-math/lean/OAI/MathematicalPhysics/ContinuumCoulomb/Quantum/QuantumHistoryDeltaProgram.lean	14	opaque_decl	yes			The marked line starts an opaque declaration of guardProgram.		
+S27	scan	openai-math/lean/OAI/MathematicalPhysics/ContinuumCoulomb/Quantum/QuantumListPathStep.lean	43	opaque_decl	yes			The marked line declares weightProgram using opaque.		
+S28	scan	openai-math/lean/OAI/MathematicalPhysics/ContinuumCoulomb/Quantum/QuantumAxisSampleProgram.lean	12	opaque_decl	yes			The marked line declares valueProgram using opaque, with a by block supplying its body.		
+S29	scan	openai-math/lean/OAI/MathematicalPhysics/ContinuumCoulomb/Programs/CoulombEvaluationProgram.lean	76	opaque_decl	yes			The marked line starts an opaque declaration of normalizationPrecisionProgram.		
+S30	scan	openai-math/lean/OAI/Algorithms/SubexponentialSAT/SqrtLog/LeafProgramPreparedRecoveryWitness.lean	198	opaque_decl	yes			The marked line declares fixedRecovery using opaque.		
+S31	scan	openai-math/lean/OAI/MathematicalPhysics/ContinuumCoulomb/Quantum/QuantumListRouteProgram.lean	123	opaque_decl	yes			The marked line declares program using noncomputable opaque.		
+S32	scan	openai-math/lean/OAI/MathematicalPhysics/ContinuumCoulomb/Programs/MediatorThreeStageProgram.lean	38	opaque_decl	yes			The marked line declares bondsProgram using noncomputable opaque.		
+S33	scan	openai-math/lean/OAI/MathematicalPhysics/ContinuumCoulomb/Programs/ManufacturedFieldProgram.lean	74	opaque_decl	yes			The marked line declares termWellProgram using noncomputable opaque.		
+S34	scan	openai-math/lean/OAI/MathematicalPhysics/ContinuumCoulomb/Programs/ContactRationalGadgetProgram.lean	34	opaque_decl	yes			The marked line declares listsProgram using noncomputable opaque.		
+S35	scan	openai-math/lean/ComparatorChallenges/ElementaryPositivity.lean	61	sorry_in_def	yes			The sorry occurs in the by block defining elementaryPositivityWitness.		
+S36	scan	openai-math/lean/ComparatorChallenges/NavierStokesVelocity.lean	454	sorry_in_def	yes			The sorry occurs in a proof argument within the definition of half.		
+S37	scan	openai-math/lean/ComparatorChallenges/ContingencyTables.lean	211	sorry_in_proof	yes			The theorem boundedSampling has a by sorry proof on the marked line.		
+S38	scan	openai-math/lean/ComparatorChallenges/MatrixExponent.lean	132	sorry_in_proof	yes			The marked sorry is the proof of theorem rectangular_exponent.		
+S39	scan	openai-math/lean/ComparatorChallenges/GaussianReplacement.lean	487	sorry_in_proof	yes			The marked sorry supplies the proof of actualRowSourceMain.		
+S40	scan	openai-math/lean/ComparatorChallenges/TypeSystemNormalization.lean	118	sorry_in_proof	yes			The marked sorry is the proof of theorem weak_implies_strong.		
+S41	scan	openai-math/lean/ComparatorChallenges/SubexponentialSAT.lean	218	sorry_in_proof	yes			The marked sorry supplies the proof of exact_count_and_sat.		
+S42	scan	anthropic-formal-math/lattices/Challenge/Paper1.lean	114	sorry_in_proof	yes			The theorem abstract_densestSubmodule has a by sorry proof on the marked line.		
+S43	scan	openai-math/lean/ComparatorChallenges/ContinuumCoulombHardness.lean	550	sorry_in_proof	yes			The marked sorry is the proof of theorem binary_coulomb_qmaHard.		
+S44	scan	anthropic-formal-math/zeta23/Challenge.lean	222	sorry_in_proof	yes			The marked sorry is the proof of theorem dirichlet_montgomery_taylor_simple_on_critical_line_mult.		
+S45	scan	openai-math/lean/ComparatorChallenges/DirectCrouzeix.lean	38	sorry_in_proof	yes			The marked sorry is the proof of theorem uniform_sharpness.		
+S46	scan	openai-math/lean/ComparatorChallenges/PartitionConsistency.lean	320	sorry_in_proof	yes			The marked sorry is the proof of theorem main_consistency.		
+S47	scan	openai-math/lean/ComparatorChallenges/GaussianPropeller.lean	39	sorry_in_proof	yes			The marked sorry is the proof of theorem all_partitions.		
+S48	scan	openai-math/lean/ComparatorChallenges/LocalSmoothing.lean	96	sorry_in_proof	yes			The marked sorry is the proof of theorem euclidean_local_smoothing.		
+S49	scan	openai-math/lean/ComparatorChallenges/JointDickman.lean	61	sorry_in_proof	yes			The marked sorry is the proof of theorem decreasing_order.		
+S50	scan	anthropic-formal-math/lattices/Challenge/Paper1.lean	453	sorry_in_proof	yes			The theorem statement_searchBoundFails has a by sorry proof on the marked line.		
+S51	scan	openai-math/lean/ComparatorChallenges/ThreeStateSupercritical.lean	100	sorry_in_proof	yes			The marked sorry is the proof of theorem regular_supercritical.		
+S52	scan	anthropic-formal-math/lattices/proof/QL/Extract/Memo.lean	35	unsafe	yes			The marked line explicitly declares memoImpl as unsafe.		
+S53	scan	anthropic-formal-math/lattices/proof/QL/Extract/Memo.lean	62	unsafe	yes			The marked line explicitly declares countLeaves as unsafe.		
+S54	scan	anthropic-formal-math/lattices/proof/QL/Extract/Memo.lean	46	unsafe	yes			The marked line explicitly declares rememberImpl as unsafe.		
+S55	scan	anthropic-formal-math/lattices/proof/QL/Extract/Memo.lean	73	unsafe	yes			The marked line explicitly declares leafNumberImpl as unsafe.		
+S56	scan	anthropic-formal-math/lattices/proof/QL/Host/Oblivious/Load.lean	30	unsafe	yes			The marked line explicitly declares Key.address as unsafe.		
+S57	scan	openai-math/lean/lakefile.lean	313	unsafe	yes			The marked line uses an unsafe term around env.evalConstCheck.		
+G1	grep	openai-math/lean/OAI/AlgebraicGeometry/CharacterVarieties/Frames/MarkedFrames.lean	18	grep_ph			construct	The marked line declares the opaque constant cutGeneratorWitness.		
+G2	grep	openai-math/lean/ComparatorChallenges/DefocusingNLS.lean	267	grep_ph			comment	The word “admit” is ordinary English inside a doc comment.		
+G3	grep	openai-math/lean/ComparatorChallenges/NavierStokesVelocity.lean	454	grep_ph			construct	The sorry occurs in a by block within the definition of half.		
+G4	grep	openai-math/lean/ComparatorChallenges/HodgeConjectureCMAbelianVarieties/HodgeConjecture/Definitions/Algebra/DeRham/Basic.lean	105	grep_ph			comment	The word “opaque” appears inside a doc comment.		
+G5	grep	openai-math/lean/ComparatorChallenges/HodgeConjectureCMAbelianVarieties/HodgeConjecture/Lemmas/AlgebraicTopology/Sheaf/CohomologyStalkVanishing.lean	112	grep_ph			comment	The word “admit” is ordinary English inside a doc comment.		
+G6	grep	openai-math/lean/ComparatorChallenges/HodgeConjectureCMAbelianVarieties/HodgeConjecture/Lemmas/AlgebraicTopology/Singular/Excision/CoverSmallQuasiIso.lean	58	grep_ph			comment	The word “admit” appears inside the doc comment opened on line 54.		
+G7	grep	anthropic-formal-math/eth/Challenge.lean	8	grep_ph			comment	The word “sorry” appears inside a module documentation comment.		
+G8	grep	anthropic-formal-math/isp-hilbert-spaces/Challenge.lean	8	grep_ph			comment	The word “sorry” appears inside a module documentation comment.		
+G9	grep	anthropic-formal-math/lattices/PaperDetails/P01/Subroutines.lean	84	grep_ph			comment	The word “admit” is ordinary English inside a doc comment.		
+G10	grep	anthropic-formal-math/lattices/PaperDetails/P01/Subroutines.lean	84	grep_ph			comment	The word “admit” is ordinary English inside a doc comment.		
+G11	grep	anthropic-formal-math/vp-vnp/Challenge.lean	8	grep_ph			comment	The word “sorry” appears inside a module documentation comment.		
+G12	grep	anthropic-formal-math/zeta23/Challenge.lean	10	grep_ph			comment	The word “sorry” appears inside the block comment opened on line 6.		
+G13	grep	anthropic-formal-math/zeta23/Challenge.lean	26	grep_ph			comment	Both occurrences of “sorry” appear inside the block comment ending on line 28.		

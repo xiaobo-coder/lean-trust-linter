@@ -1,0 +1,58 @@
+id	rule	repo	file	line	decl	detail	text
+1	env_meta_cmd	openai	openai-math/lean/OAI/Hierarchy/TaggedWideSelectedSignedBits.lean	681		addDecl	addDecl (.thmDecl {name := resultName, levelParams := selected.levelParams, type := shared[0]!, value := shared[1]!})
+2	env_meta_cmd	openai	openai-math/lean/ComparatorChallenges/InvariantIsing.lean	232		run_cmd	run_cmd Lean.modifyEnv fun env => Lean.Meta.auxLemmasExt.setState env {}
+3	env_meta_cmd	openai	openai-math/lean/OAI/Hierarchy/DescentPurchasedFinalSiteArguments.lean	1368		run_cmd	run_cmd liftTermElabM do
+4	env_meta_cmd	openai	openai-math/lean/ComparatorChallenges/ThorpRouting.lean	292		run_cmd	run_cmd do
+5	env_meta_cmd	openai	openai-math/lean/OAI/Computability/BorderVNP/DiagonalCalendarEarnedOriginalReportPoints.lean	409		addDecl	addDecl (.thmDecl {name, levelParams := info.levelParams, type, value})
+6	env_meta_cmd	openai	openai-math/lean/ComparatorChallenges/DefocusingNLS.lean	212		run_cmd	run_cmd Lean.modifyEnv fun env => Lean.Meta.auxLemmasExt.setState env {}
+7	env_meta_cmd	openai	openai-math/lean/ComparatorChallenges/ThorpRouting.lean	1167		run_cmd	run_cmd do
+8	env_meta_cmd	anthropic	anthropic-formal-math/lattices/proof/Crypto/Util/ByRecursor.lean	100	Crypto.transport	modifyEnv	modifyEnv (markMeta · c) -- the tactic of a default argument
+9	env_meta_cmd	anthropic	anthropic-formal-math/lattices/proof/CryptoMeta/IndexBound.lean	541		initialize	initialize recent : EnvExtension (List ((UInt64 × Array Lean.Expr) × State)) ←
+10	env_meta_cmd	openai	openai-math/lean/OAI/Hierarchy/DescentRegisteredAcceptedArguments.lean	192		run_cmd	run_cmd Lean.modifyEnv fun env =>
+11	env_meta_cmd	openai	openai-math/lean/ComparatorChallenges/DefocusingNLS.lean	240		run_cmd	run_cmd Lean.modifyEnv fun env => Lean.Meta.auxLemmasExt.setState env {}
+12	env_meta_cmd	anthropic	anthropic-formal-math/lattices/proof/Crypto/Lang/Surface/Context.lean	170	Crypto.Lang.Surface.elabContext	modifyEnv	modifyEnv (varNamesExt.insert · name #[names])
+13	env_meta_cmd	anthropic	anthropic-formal-math/lattices/proof/QL/Tactic/Num/Sign.lean	69		initialize	initialize registerBuiltinAttribute {
+14	env_meta_cmd	openai	openai-math/lean/OAI/Hierarchy/DescentPurchasedFinalSiteArguments.lean	417		run_cmd	run_cmd liftTermElabM do
+15	env_meta_cmd	openai	openai-math/lean/ComparatorChallenges/IrrationalRotation.lean	315		run_cmd	run_cmd Lean.modifyEnv fun env => Lean.Meta.auxLemmasExt.setState env {}
+16	implemented_by	anthropic	anthropic-formal-math/lattices/proof/QL/Extract/Memo.lean	76	QL.Named.leafNumber	@[implemented_by leafNumberImpl]	@[implemented_by leafNumberImpl] def leafNumber (t : BinaryTree) : Nat := t.size
+17	implemented_by	anthropic	anthropic-formal-math/lattices/proof/QL/Host/Oblivious/Load.lean	33	QL.Machine.Key.place	@[expose, implemented_by Key.address]	@[expose, implemented_by Key.address] def Key.place (_ : Key) : UInt64 := 0
+18	implemented_by	anthropic	anthropic-formal-math/lattices/proof/QL/Extract/Memo.lean	43	QL.Named.memo	@[implemented_by memoImpl]	@[implemented_by memoImpl] def memo {β : Type u} (_n : Name) (_ks : List Any) (v : Unit → β) : β := v ()
+19	implemented_by	anthropic	anthropic-formal-math/lattices/proof/QL/Extract/Memo.lean	56	QL.Named.remember	@[implemented_by rememberImpl]	@[implemented_by rememberImpl] def remember {α β : Type} (f : α → β) : (α → β) × Unit := (f, ())
+20	opaque_decl	openai	openai-math/lean/OAI/MathematicalPhysics/ContinuumCoulomb/Programs/ContactSourceInputProgram.lean	72	OAI.ContinuumCoulomb.ContactSourceInputProgram.bondProgram	has value	noncomputable opaque bondProgram : Procedure loopCode MediatorListProgram.bondCode bond :=
+21	opaque_decl	openai	openai-math/lean/OAI/MathematicalPhysics/ContinuumCoulomb/Quantum/QuantumRawSchedule.lean	78	OAI.ContinuumCoulomb.QuantumRawExchange.edgeCountProgram	has value	noncomputable opaque edgeCountProgram : Procedure scheduleCode ratCode
+22	opaque_decl	openai	openai-math/lean/OAI/MathematicalPhysics/ContinuumCoulomb/Programs/TransformedGaussProgram.lean	29	OAI.ContinuumCoulomb.TransformedGauss.inputParametersProgram	has value	noncomputable opaque inputParametersProgram : Procedure inputCode (prodCode unaryCode Nat.bits) Prod.fst :=
+23	opaque_decl	openai	openai-math/lean/OAI/MathematicalPhysics/ContinuumCoulomb/Quantum/QuantumOrderedLabelFamily.lean	42	OAI.ContinuumCoulomb.QuantumOrderedLabelFamily.stateProgram	has value	noncomputable opaque stateProgram : Procedure inputCode stateCode Prod.snd := Procedure.second _ _
+24	opaque_decl	openai	openai-math/lean/OAI/Computability/BinPacking/PCP/PCPIteration.lean	310	OAI.BinPackingGames.Foundations.PCP.RoundSize.lockedNat	has value	private opaque lockedNat (n : Nat) : {m : Nat // m = n} := ⟨n, rfl⟩
+25	opaque_decl	openai	openai-math/lean/OAI/MathematicalPhysics/ContinuumCoulomb/Quantum/QuantumEvenTapeProgram.lean	60	OAI.ContinuumCoulomb.QuantumEvenTapeProgram.workProgram	has value	noncomputable opaque workProgram : Procedure (prodCode unaryCode inputCode) unaryCode
+26	opaque_decl	openai	openai-math/lean/OAI/MathematicalPhysics/ContinuumCoulomb/Quantum/QuantumHistoryDeltaProgram.lean	14	OAI.ContinuumCoulomb.QuantumHistoryDelta.guardProgram	has value	noncomputable opaque guardProgram : Procedure inputCode Procedure.boolCode
+27	opaque_decl	openai	openai-math/lean/OAI/MathematicalPhysics/ContinuumCoulomb/Quantum/QuantumListPathStep.lean	43	OAI.ContinuumCoulomb.QuantumListPathStep.weightProgram	has value	noncomputable opaque weightProgram : Procedure bondCode ratCode (fun e => e.2.2) :=
+28	opaque_decl	openai	openai-math/lean/OAI/MathematicalPhysics/ContinuumCoulomb/Quantum/QuantumAxisSampleProgram.lean	12	OAI.ContinuumCoulomb.QuantumAxisSample.valueProgram	has value	noncomputable opaque valueProgram (a : Fin 2) : Procedure unaryCode ratCode (fun k => value k a) := by
+29	opaque_decl	openai	openai-math/lean/OAI/MathematicalPhysics/ContinuumCoulomb/Programs/CoulombEvaluationProgram.lean	76	OAI.ContinuumCoulomb.CoulombEvaluation.normalizationPrecisionProgram	has value	noncomputable opaque normalizationPrecisionProgram (rho : ℕ) :
+30	opaque_decl	openai	openai-math/lean/OAI/Algorithms/SubexponentialSAT/SqrtLog/LeafProgramPreparedRecoveryWitness.lean	198	OAI.Algorithms.SubexponentialSAT.SqrtLog.LeafProgram.PreparedRecovery.fixedRecovery	has value	opaque fixedRecovery (hv : q.Valid)
+31	opaque_decl	openai	openai-math/lean/OAI/MathematicalPhysics/ContinuumCoulomb/Quantum/QuantumListRouteProgram.lean	123	OAI.ContinuumCoulomb.QuantumListRouteProgram.program	has value	noncomputable opaque program : Procedure inputCode stateCode value :=
+32	opaque_decl	openai	openai-math/lean/OAI/MathematicalPhysics/ContinuumCoulomb/Programs/MediatorThreeStageProgram.lean	38	OAI.ContinuumCoulomb.MediatorThreeStageProgram.bondsProgram	has value	noncomputable opaque bondsProgram : Procedure inputCode (listCode bondCode) finalBonds :=
+33	opaque_decl	openai	openai-math/lean/OAI/MathematicalPhysics/ContinuumCoulomb/Programs/ManufacturedFieldProgram.lean	74	OAI.ContinuumCoulomb.ManufacturedFieldEvaluation.termWellProgram	has value	noncomputable opaque termWellProgram : Procedure termCode ratCode
+34	opaque_decl	openai	openai-math/lean/OAI/MathematicalPhysics/ContinuumCoulomb/Programs/ContactRationalGadgetProgram.lean	34	OAI.ContinuumCoulomb.ContactRationalGadget.listsProgram	has value	noncomputable opaque listsProgram : Procedure inputCode
+35	sorry_in_def	openai	openai-math/lean/ComparatorChallenges/ElementaryPositivity.lean	61	OAI.elementaryPositivityWitness	sorry	sorry
+36	sorry_in_def	openai	openai-math/lean/ComparatorChallenges/NavierStokesVelocity.lean	454	OAI.VelocityDetection.TapeCodes.half	sorry	w.liftOn word (by sorry)
+37	sorry_in_proof	openai	openai-math/lean/ComparatorChallenges/ContingencyTables.lean	211	OAI.ContingencyTables.boundedSampling	sorry	theorem boundedSampling : Algorithms.BoundedSamplingStatement := by sorry
+38	sorry_in_proof	openai	openai-math/lean/ComparatorChallenges/MatrixExponent.lean	132	OAI.LinearAlgebra.SpectralBooks.rectangular_exponent	sorry	sorry
+39	sorry_in_proof	openai	openai-math/lean/ComparatorChallenges/GaussianReplacement.lean	487	OAI.CurrentProjection.actualRowSourceMain	sorry	sorry
+40	sorry_in_proof	openai	openai-math/lean/ComparatorChallenges/TypeSystemNormalization.lean	118	OAI.PureTypeSystem.weak_implies_strong	sorry	sorry
+41	sorry_in_proof	openai	openai-math/lean/ComparatorChallenges/SubexponentialSAT.lean	218	OAI.Algorithms.SubexponentialSAT.SqrtLogSpace.exact_count_and_sat	sorry	sorry
+42	sorry_in_proof	anthropic	anthropic-formal-math/lattices/Challenge/Paper1.lean	114	QL.P01.abstract_densestSubmodule	sorry	theorem QL.P01.abstract_densestSubmodule : _root_.QL.P01.Abstract_densestSubmodule := by sorry
+43	sorry_in_proof	openai	openai-math/lean/ComparatorChallenges/ContinuumCoulombHardness.lean	550	OAI.ContinuumCoulomb.binary_coulomb_qmaHard	sorry	sorry
+44	sorry_in_proof	anthropic	anthropic-formal-math/zeta23/Challenge.lean	222	dirichlet_montgomery_taylor_simple_on_critical_line_mult	sorry	sorry
+45	sorry_in_proof	openai	openai-math/lean/ComparatorChallenges/DirectCrouzeix.lean	38	OAI.DirectCrouzeix.uniform_sharpness	sorry	sorry
+46	sorry_in_proof	openai	openai-math/lean/ComparatorChallenges/PartitionConsistency.lean	320	OAI.PartitionConsistency.main_consistency	sorry	sorry
+47	sorry_in_proof	openai	openai-math/lean/ComparatorChallenges/GaussianPropeller.lean	39	OAI.GaussianPropeller.all_partitions	sorry	sorry
+48	sorry_in_proof	openai	openai-math/lean/ComparatorChallenges/LocalSmoothing.lean	96	OAI.Analysis.Fourier.LocalSmoothing.Comparator.euclidean_local_smoothing	sorry	sorry
+49	sorry_in_proof	openai	openai-math/lean/ComparatorChallenges/JointDickman.lean	61	OAI.JointDickmanPaper.decreasing_order	sorry	sorry
+50	sorry_in_proof	anthropic	anthropic-formal-math/lattices/Challenge/Paper1.lean	453	QL.P01.statement_searchBoundFails	sorry	theorem QL.P01.statement_searchBoundFails : _root_.QL.P01.Statement_searchBoundFails := by sorry
+51	sorry_in_proof	openai	openai-math/lean/ComparatorChallenges/ThreeStateSupercritical.lean	100	OAI.ThreeState.regular_supercritical	sorry	sorry
+52	unsafe	anthropic	anthropic-formal-math/lattices/proof/QL/Extract/Memo.lean	35	QL.Named.memoImpl	unsafe modifier	unsafe def memoImpl {β : Type u} (n : Name) (ks : List Any) (v : Unit → β) : β := unsafeCast <| unsafeBaseIO do
+53	unsafe	anthropic	anthropic-formal-math/lattices/proof/QL/Extract/Memo.lean	62	QL.Named.countLeaves	unsafe modifier	unsafe def countLeaves (t : BinaryTree) (seen : PersistentHashMap USize (BinaryTree × Nat)) :
+54	unsafe	anthropic	anthropic-formal-math/lattices/proof/QL/Extract/Memo.lean	46	QL.Named.rememberImpl	unsafe modifier	@[noinline] unsafe def rememberImpl {α β : Type} (f : α → β) : (α → β) × Unit := unsafeBaseIO do
+55	unsafe	anthropic	anthropic-formal-math/lattices/proof/QL/Extract/Memo.lean	73	QL.Named.leafNumberImpl	unsafe modifier	@[noinline] unsafe def leafNumberImpl (t : BinaryTree) : Nat := unsafeBaseIO (sizeTable.modifyGet (countLeaves t))
+56	unsafe	anthropic	anthropic-formal-math/lattices/proof/QL/Host/Oblivious/Load.lean	30	QL.Machine.Key.address	unsafe modifier	unsafe def Key.address (k : Key) : UInt64 := (ptrAddrUnsafe k.val).toUInt64
+57	unsafe	openai	openai-math/lean/lakefile.lean	313		unsafe term/block	unsafe env.evalConstCheck Dependency options ``Dependency name

@@ -1,0 +1,28 @@
+# Example GitHub Actions workflow: lint the trust layer of every comparator config on each pull request.
+# Copy to .github/workflows/leantrust.yml. leantrust reads files as text; it builds and runs nothing.
+name: leantrust
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+  security-events: write   # only needed for the SARIF upload step
+jobs:
+  trust-layer:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install "git+$REPO@v1.0#subdirectory=tool"
+        env:
+          REPO: https://github.com/xiaobo-coder/lean-trust-linter
+      # Fails the job on any flag-level finding that is not allowlisted (.leantrust.json at the project root).
+      - run: leantrust check comparator*.json --format sarif -o leantrust.sarif --fail-on flag
+      - if: always()
+        uses: github/codeql-action/upload-sarif@v3
+        with:
+          sarif_file: leantrust.sarif
+          category: leantrust

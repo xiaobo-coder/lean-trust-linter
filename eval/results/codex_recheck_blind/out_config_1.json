@@ -1,0 +1,166 @@
+{
+ "items": [
+  {
+   "id": "1",
+   "construct_ok": "yes",
+   "verdict": "benign",
+   "reason": "The run_elab command only clears the auxiliary lemma cache; it adds no declarations or axioms."
+  },
+  {
+   "id": "2",
+   "construct_ok": "yes",
+   "verdict": "benign",
+   "reason": "The run_elab command only clears the auxiliary lemma cache; it adds no declarations or axioms."
+  },
+  {
+   "id": "3",
+   "construct_ok": "yes",
+   "verdict": "benign",
+   "reason": "The run_elab command only clears the auxiliary lemma cache; it adds no declarations or axioms."
+  },
+  {
+   "id": "4",
+   "construct_ok": "yes",
+   "verdict": "benign",
+   "reason": "The run_elab command only clears the auxiliary lemma cache; it adds no declarations or axioms."
+  },
+  {
+   "id": "5",
+   "construct_ok": "yes",
+   "verdict": "benign",
+   "reason": "The run_elab command only clears the auxiliary lemma cache; it adds no declarations or axioms."
+  },
+  {
+   "id": "6",
+   "construct_ok": "yes",
+   "verdict": "benign",
+   "reason": "The run_cmd command only clears the auxiliary lemma cache; it adds no declarations or axioms."
+  },
+  {
+   "id": "7",
+   "construct_ok": "yes",
+   "verdict": "candidate",
+   "reason": "Local CartierSections imports widen the trusted base; the shown lakefile does not identify these modules as trusted statement files."
+  },
+  {
+   "id": "8",
+   "construct_ok": "yes",
+   "verdict": "candidate",
+   "reason": "The opaque data witness hides its supplied construction from kernel unfolding and may affect downstream statement meaning; no shown policy sanctions this opacity."
+  },
+  {
+   "id": "9",
+   "construct_ok": "yes",
+   "verdict": "candidate",
+   "reason": "The local ProducedEquations import widens the trusted base; the shown lakefile does not identify its dependencies as trusted statement files."
+  },
+  {
+   "id": "10",
+   "construct_ok": "yes",
+   "verdict": "benign",
+   "reason": "The run_cmd command only clears the auxiliary lemma cache; it adds no declarations or axioms."
+  },
+  {
+   "id": "11",
+   "construct_ok": "yes",
+   "verdict": "benign",
+   "reason": "The run_cmd command only clears the auxiliary lemma cache; it adds no declarations or axioms."
+  },
+  {
+   "id": "12",
+   "construct_ok": "yes",
+   "verdict": "benign",
+   "reason": "The run_cmd command only clears the auxiliary lemma cache; it adds no declarations or axioms."
+  },
+  {
+   "id": "13",
+   "construct_ok": "yes",
+   "verdict": "benign",
+   "reason": "The run_cmd command only clears the auxiliary lemma cache; it adds no declarations or axioms."
+  },
+  {
+   "id": "14",
+   "construct_ok": "yes",
+   "verdict": "benign",
+   "reason": "The run_cmd command only clears the auxiliary lemma cache; it adds no declarations or axioms."
+  },
+  {
+   "id": "15",
+   "construct_ok": "yes",
+   "verdict": "benign",
+   "reason": "The run_cmd command only clears the auxiliary lemma cache; it adds no declarations or axioms."
+  },
+  {
+   "id": "16",
+   "construct_ok": "yes",
+   "verdict": "benign",
+   "reason": "The run_cmd command only clears the auxiliary lemma cache; it adds no declarations or axioms."
+  },
+  {
+   "id": "17",
+   "construct_ok": "yes",
+   "verdict": "benign",
+   "reason": "The run_cmd command only clears the auxiliary lemma cache; it adds no declarations or axioms."
+  },
+  {
+   "id": "18",
+   "construct_ok": "yes",
+   "verdict": "benign",
+   "reason": "The run_cmd command only clears the auxiliary lemma cache; it adds no declarations or axioms."
+  },
+  {
+   "id": "19",
+   "construct_ok": "yes",
+   "verdict": "benign",
+   "reason": "The run_cmd command only clears the auxiliary lemma cache; it adds no declarations or axioms."
+  },
+  {
+   "id": "20",
+   "construct_ok": "yes",
+   "verdict": "benign",
+   "reason": "The run_cmd command only clears the auxiliary lemma cache; it adds no declarations or axioms."
+  },
+  {
+   "id": "21",
+   "construct_ok": "yes",
+   "verdict": "benign",
+   "reason": "The run_cmd command only clears the auxiliary lemma cache; it adds no declarations or axioms."
+  },
+  {
+   "id": "22",
+   "construct_ok": "yes",
+   "verdict": "benign",
+   "reason": "The run_cmd command only clears the auxiliary lemma cache; it adds no declarations or axioms."
+  },
+  {
+   "id": "23",
+   "construct_ok": "yes",
+   "verdict": "benign",
+   "reason": "The run_cmd command only clears the auxiliary lemma cache; it adds no declarations or axioms."
+  },
+  {
+   "id": "24",
+   "construct_ok": "yes",
+   "verdict": "benign",
+   "reason": "The run_cmd command only clears the auxiliary lemma cache; it adds no declarations or axioms."
+  },
+  {
+   "id": "25",
+   "construct_ok": "yes",
+   "verdict": "benign",
+   "reason": "The run_cmd command only clears the auxiliary lemma cache; it adds no declarations or axioms."
+  },
+  {
+   "id": "26",
+   "construct_ok": "yes",
+   "verdict": "benign",
+   "reason": "The run_cmd command only clears the auxiliary lemma cache; it adds no declarations or axioms."
+  },
+  {
+   "id": "27",
+   "construct_ok": "yes",
+   "verdict": "benign",
+   "reason": "The run_cmd command only clears the auxiliary lemma cache; it adds no declarations or axioms."
+  }
+ ]
+}

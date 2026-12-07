@@ -1,0 +1,6 @@
+..............................................................................................leantrust: error: allowlist: /var/folders/z1/m_v1gxnx5ygfnxzx_rmjm2xm0000gq/T/leantrust-test-l3zpiro1/allow.json: entry 0 needs 'rule' and 'reason'
+...........
+----------------------------------------------------------------------
+Ran 105 tests in 1.338s
+
+OK

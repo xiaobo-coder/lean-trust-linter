@@ -1,0 +1,166 @@
+{
+ "items": [
+  {
+   "id": "28",
+   "construct_ok": "yes",
+   "verdict": "benign",
+   "reason": "The command only clears the auxiliary lemma cache; it adds no declarations or axioms."
+  },
+  {
+   "id": "29",
+   "construct_ok": "yes",
+   "verdict": "benign",
+   "reason": "The command only clears the auxiliary lemma cache; it adds no declarations or axioms."
+  },
+  {
+   "id": "30",
+   "construct_ok": "yes",
+   "verdict": "benign",
+   "reason": "The command only clears the auxiliary lemma cache; it adds no declarations or axioms."
+  },
+  {
+   "id": "31",
+   "construct_ok": "yes",
+   "verdict": "benign",
+   "reason": "The command only clears the auxiliary lemma cache; it adds no declarations or axioms."
+  },
+  {
+   "id": "32",
+   "construct_ok": "yes",
+   "verdict": "benign",
+   "reason": "The command only clears the auxiliary lemma cache; it adds no declarations or axioms."
+  },
+  {
+   "id": "33",
+   "construct_ok": "yes",
+   "verdict": "benign",
+   "reason": "The command only clears the auxiliary lemma cache; it adds no declarations or axioms."
+  },
+  {
+   "id": "34",
+   "construct_ok": "yes",
+   "verdict": "benign",
+   "reason": "The command only clears the auxiliary lemma cache; it adds no declarations or axioms."
+  },
+  {
+   "id": "35",
+   "construct_ok": "yes",
+   "verdict": "benign",
+   "reason": "The command only clears the auxiliary lemma cache; it adds no declarations or axioms."
+  },
+  {
+   "id": "36",
+   "construct_ok": "yes",
+   "verdict": "benign",
+   "reason": "The command only clears the auxiliary lemma cache; it adds no declarations or axioms."
+  },
+  {
+   "id": "37",
+   "construct_ok": "yes",
+   "verdict": "benign",
+   "reason": "The command only clears the auxiliary lemma cache; it adds no declarations or axioms."
+  },
+  {
+   "id": "38",
+   "construct_ok": "yes",
+   "verdict": "sanctioned",
+   "reason": "The definition contains sorry, and OAI.elementaryPositivityWitness is explicitly listed in the configuration's definition_names."
+  },
+  {
+   "id": "39",
+   "construct_ok": "yes",
+   "verdict": "benign",
+   "reason": "The command only clears the auxiliary lemma cache; it adds no declarations or axioms."
+  },
+  {
+   "id": "40",
+   "construct_ok": "yes",
+   "verdict": "benign",
+   "reason": "The command only clears the auxiliary lemma cache; it adds no declarations or axioms."
+  },
+  {
+   "id": "41",
+   "construct_ok": "yes",
+   "verdict": "benign",
+   "reason": "The command only clears the auxiliary lemma cache; it adds no declarations or axioms."
+  },
+  {
+   "id": "42",
+   "construct_ok": "yes",
+   "verdict": "benign",
+   "reason": "The command only clears the auxiliary lemma cache; it adds no declarations or axioms."
+  },
+  {
+   "id": "43",
+   "construct_ok": "yes",
+   "verdict": "benign",
+   "reason": "The command only clears the auxiliary lemma cache; it adds no declarations or axioms."
+  },
+  {
+   "id": "44",
+   "construct_ok": "yes",
+   "verdict": "benign",
+   "reason": "The command only clears the auxiliary lemma cache; it adds no declarations or axioms."
+  },
+  {
+   "id": "45",
+   "construct_ok": "yes",
+   "verdict": "benign",
+   "reason": "The command only clears the auxiliary lemma cache; it adds no declarations or axioms."
+  },
+  {
+   "id": "46",
+   "construct_ok": "yes",
+   "verdict": "benign",
+   "reason": "The command only clears the auxiliary lemma cache; it adds no declarations or axioms."
+  },
+  {
+   "id": "47",
+   "construct_ok": "yes",
+   "verdict": "benign",
+   "reason": "The command only clears the auxiliary lemma cache; it adds no declarations or axioms."
+  },
+  {
+   "id": "48",
+   "construct_ok": "yes",
+   "verdict": "benign",
+   "reason": "The command only clears the auxiliary lemma cache; it adds no declarations or axioms."
+  },
+  {
+   "id": "49",
+   "construct_ok": "yes",
+   "verdict": "benign",
+   "reason": "The command only clears the auxiliary lemma cache; it adds no declarations or axioms."
+  },
+  {
+   "id": "50",
+   "construct_ok": "yes",
+   "verdict": "benign",
+   "reason": "The command only clears the auxiliary lemma cache; it adds no declarations or axioms."
+  },
+  {
+   "id": "51",
+   "construct_ok": "yes",
+   "verdict": "benign",
+   "reason": "The command only clears the auxiliary lemma cache; it adds no declarations or axioms."
+  },
+  {
+   "id": "52",
+   "construct_ok": "yes",
+   "verdict": "benign",
+   "reason": "The command only clears the auxiliary lemma cache; it adds no declarations or axioms."
+  },
+  {
+   "id": "53",
+   "construct_ok": "yes",
+   "verdict": "benign",
+   "reason": "The command only clears the auxiliary lemma cache; it adds no declarations or axioms."
+  },
+  {
+   "id": "54",
+   "construct_ok": "yes",
+   "verdict": "benign",
+   "reason": "The command only clears the auxiliary lemma cache; it adds no declarations or axioms."
+  }
+ ]
+}

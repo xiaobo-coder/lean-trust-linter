@@ -1,0 +1,58 @@
+id	rule	construct_ok	note
+1	env_meta_cmd	no	`initialize` is a constructor or escaped identifier, not the command
+2	env_meta_cmd	yes	run_cmd cache reset
+3	env_meta_cmd	no	`initialize` is a constructor or escaped identifier, not the command
+4	env_meta_cmd	no	`initialize` is a constructor or escaped identifier, not the command
+5	env_meta_cmd	no	`initialize` is a constructor or escaped identifier, not the command
+6	env_meta_cmd	no	`initialize` is a constructor or escaped identifier, not the command
+7	env_meta_cmd	no	`initialize` is a constructor or escaped identifier, not the command
+8	env_meta_cmd	yes	run_cmd adds a LibrarySuggestions deny-list entry (real metaprogram)
+9	env_meta_cmd	no	`initialize` is a constructor or escaped identifier, not the command
+10	env_meta_cmd	no	`initialize` is a constructor or escaped identifier, not the command
+11	env_meta_cmd	no	`initialize` is a constructor or escaped identifier, not the command
+12	env_meta_cmd	no	`initialize` is a constructor or escaped identifier, not the command
+13	env_meta_cmd	yes	run_cmd adds a LibrarySuggestions deny-list entry (real metaprogram)
+14	env_meta_cmd	no	`initialize` is a constructor or escaped identifier, not the command
+15	env_meta_cmd	yes	modifyEnv cache reset inside run_cmd do
+16	implemented_by	yes	construct present in code
+17	implemented_by	yes	construct present in code
+18	implemented_by	yes	construct present in code
+19	implemented_by	yes	construct present in code
+20	opaque_decl	yes	construct present in code
+21	opaque_decl	yes	construct present in code
+22	opaque_decl	yes	construct present in code
+23	opaque_decl	yes	construct present in code
+24	opaque_decl	yes	construct present in code
+25	opaque_decl	yes	construct present in code
+26	opaque_decl	yes	construct present in code
+27	opaque_decl	yes	construct present in code
+28	opaque_decl	yes	construct present in code
+29	opaque_decl	yes	construct present in code
+30	opaque_decl	yes	construct present in code
+31	opaque_decl	yes	construct present in code
+32	opaque_decl	yes	construct present in code
+33	opaque_decl	yes	construct present in code
+34	opaque_decl	yes	construct present in code
+35	sorry_in_def	yes	construct present in code
+36	sorry_in_def	yes	construct present in code
+37	sorry_in_proof	yes	construct present in code
+38	sorry_in_proof	yes	construct present in code
+39	sorry_in_proof	yes	construct present in code
+40	sorry_in_proof	yes	construct present in code
+41	sorry_in_proof	yes	construct present in code
+42	sorry_in_proof	yes	construct present in code
+43	sorry_in_proof	yes	construct present in code
+44	sorry_in_proof	yes	construct present in code
+45	sorry_in_proof	yes	construct present in code
+46	sorry_in_proof	yes	construct present in code
+47	sorry_in_proof	yes	construct present in code
+48	sorry_in_proof	yes	construct present in code
+49	sorry_in_proof	yes	construct present in code
+50	sorry_in_proof	yes	construct present in code
+51	sorry_in_proof	yes	construct present in code
+52	unsafe	yes	construct present in code
+53	unsafe	yes	construct present in code
+54	unsafe	yes	construct present in code
+55	unsafe	yes	construct present in code
+56	unsafe	yes	construct present in code
+57	unsafe	yes	construct present in code

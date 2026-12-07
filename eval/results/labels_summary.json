@@ -1,0 +1,30 @@
+{
+ "config_alerts": 108,
+ "unique_code_alerts": 97,
+ "by_rule": {
+  "env_meta_cmd": 94,
+  "config_wide_trusted_base": 11,
+  "opaque_decl": 1,
+  "sorry_in_def_named": 1,
+  "sorry_in_def": 1
+ },
+ "by_verdict": {
+  "benign": 94,
+  "candidate": 5,
+  "sanctioned": 1,
+  "by_design": 8
+ },
+ "construct_ok": 108,
+ "construct_bad": 0,
+ "unlabeled": 0,
+ "scan_alerts": 3027,
+ "scan_alerts_by_rule": {
+  "env_meta_cmd": 346,
+  "implemented_by": 4,
+  "opaque_decl": 1551,
+  "sorry_in_def": 2,
+  "sorry_in_proof": 1118,
+  "unsafe": 6
+ },
+ "scan_sample": 57
+}

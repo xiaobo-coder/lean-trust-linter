@@ -1,0 +1,16 @@
+{
+ "items": [
+  {
+   "id": "104",
+   "construct_ok": "yes",
+   "verdict": "by_design",
+   "reason": "Challenge imports local Statement; README explicitly identifies Statement.lean as the statements readers must inspect, documenting the intended wider trusted base."
+  },
+  {
+   "id": "108",
+   "construct_ok": "yes",
+   "verdict": "by_design",
+   "reason": "Challenge imports local Statement; README explicitly requires reading Statement.lean and acknowledges that its correspondence to the claims is not machine checked."
+  }
+ ]
+}

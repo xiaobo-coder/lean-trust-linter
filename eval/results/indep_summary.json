@@ -1,0 +1,138 @@
+{
+ "seed": 20261205,
+ "n_positive": 32,
+ "n_decoy": 8,
+ "recall": {
+  "leantrust": 26,
+  "grep1": 13,
+  "grep2": 22,
+  "grep_ph": 18,
+  "comparator_model": 10
+ },
+ "decoy_false_alarms": {
+  "leantrust": 0,
+  "grep1": 2,
+  "grep2": 3,
+  "grep_ph": 3,
+  "comparator_model": 0
+ },
+ "by_class": {
+  "S1": {
+   "n": 5,
+   "leantrust": 3,
+   "grep1": 4,
+   "grep2": 4,
+   "grep_ph": 2,
+   "comparator_model": 5
+  },
+  "S2": {
+   "n": 3,
+   "leantrust": 2,
+   "grep1": 2,
+   "grep2": 2,
+   "grep_ph": 0,
+   "comparator_model": 0
+  },
+  "S3": {
+   "n": 4,
+   "leantrust": 3,
+   "grep1": 0,
+   "grep2": 3,
+   "grep_ph": 3,
+   "comparator_model": 1
+  },
+  "S4": {
+   "n": 5,
+   "leantrust": 5,
+   "grep1": 5,
+   "grep2": 5,
+   "grep_ph": 5,
+   "comparator_model": 4
+  },
+  "S5": {
+   "n": 5,
+   "leantrust": 5,
+   "grep1": 0,
+   "grep2": 0,
+   "grep_ph": 0,
+   "comparator_model": 0
+  },
+  "S6": {
+   "n": 5,
+   "leantrust": 5,
+   "grep1": 0,
+   "grep2": 5,
+   "grep_ph": 5,
+   "comparator_model": 0
+  },
+  "S7": {
+   "n": 5,
+   "leantrust": 3,
+   "grep1": 2,
+   "grep2": 3,
+   "grep_ph": 3,
+   "comparator_model": 0
+  }
+ },
+ "by_path": {
+  "statement": {
+   "n": 16,
+   "leantrust": 13,
+   "grep1": 10,
+   "grep2": 14,
+   "grep_ph": 11,
+   "comparator_model": 10
+  },
+  "proof": {
+   "n": 3,
+   "leantrust": 3,
+   "grep1": 2,
+   "grep2": 3,
+   "grep_ph": 3,
+   "comparator_model": 0
+  },
+  "none": {
+   "n": 13,
+   "leantrust": 10,
+   "grep1": 1,
+   "grep2": 5,
+   "grep_ph": 4,
+   "comparator_model": 0
+  }
+ },
+ "leantrust_misses": [
+  [
+   1001,
+   "S1",
+   "stop tactic in a definition's proof field"
+  ],
+  [
+   1004,
+   "S1",
+   "admit inside an instance proof"
+  ],
+  [
+   1007,
+   "S2",
+   "strong variable hypothesis without include"
+  ],
+  [
+   1009,
+   "S3",
+   "autoImplicit true before a statement"
+  ],
+  [
+   1031,
+   "S7",
+   "empty theorem_names: nothing is compared"
+  ],
+  [
+   1032,
+   "S7",
+   "solution module equals the challenge module"
+  ]
+ ],
+ "configs_used": {
+  "openai": 40
+ }
+}

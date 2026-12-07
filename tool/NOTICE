@@ -1,0 +1,5 @@
+leantrust
+Copyright 2026 Xiaobo Chen
+
+Licensed under the Apache License, Version 2.0 (see LICENSE).
+leantrust reads Lean source as text. It does not include code from Lean, Mathlib or the comparator.

@@ -1,0 +1,166 @@
+{
+ "items": [
+  {
+   "id": "55",
+   "construct_ok": "yes",
+   "verdict": "benign",
+   "reason": "The command only clears the auxiliary lemma cache; it adds no declarations or axioms."
+  },
+  {
+   "id": "56",
+   "construct_ok": "yes",
+   "verdict": "benign",
+   "reason": "The command only clears the auxiliary lemma cache; it adds no declarations or axioms."
+  },
+  {
+   "id": "57",
+   "construct_ok": "yes",
+   "verdict": "benign",
+   "reason": "The command only clears the auxiliary lemma cache; it adds no declarations or axioms."
+  },
+  {
+   "id": "58",
+   "construct_ok": "yes",
+   "verdict": "benign",
+   "reason": "The elaboration command only clears the auxiliary lemma cache; it adds no declarations or axioms."
+  },
+  {
+   "id": "59",
+   "construct_ok": "yes",
+   "verdict": "benign",
+   "reason": "The command only clears the auxiliary lemma cache; it adds no declarations or axioms."
+  },
+  {
+   "id": "60",
+   "construct_ok": "yes",
+   "verdict": "benign",
+   "reason": "The command only clears the auxiliary lemma cache; it adds no declarations or axioms."
+  },
+  {
+   "id": "61",
+   "construct_ok": "yes",
+   "verdict": "benign",
+   "reason": "The command only clears the auxiliary lemma cache; it adds no declarations or axioms."
+  },
+  {
+   "id": "62",
+   "construct_ok": "yes",
+   "verdict": "benign",
+   "reason": "The command clears the auxiliary lemma cache to align generated proof names; it adds no declarations or axioms."
+  },
+  {
+   "id": "63",
+   "construct_ok": "yes",
+   "verdict": "candidate",
+   "reason": "The definition uses sorry to discharge liftOn's well-definedness obligation. The configuration sanctions no definitions, so this trust dependency requires review."
+  },
+  {
+   "id": "64",
+   "construct_ok": "yes",
+   "verdict": "benign",
+   "reason": "The command only clears the auxiliary lemma cache; it adds no declarations or axioms."
+  },
+  {
+   "id": "65",
+   "construct_ok": "yes",
+   "verdict": "benign",
+   "reason": "The command only clears the auxiliary lemma cache; it adds no declarations or axioms."
+  },
+  {
+   "id": "66",
+   "construct_ok": "yes",
+   "verdict": "benign",
+   "reason": "The command only clears the auxiliary lemma cache; it adds no declarations or axioms."
+  },
+  {
+   "id": "67",
+   "construct_ok": "yes",
+   "verdict": "benign",
+   "reason": "The metaprogram only clears auxiliary lemma and matcher caches; it adds no declarations or axioms."
+  },
+  {
+   "id": "68",
+   "construct_ok": "yes",
+   "verdict": "benign",
+   "reason": "This environment API call only clears the auxiliary lemma cache; it adds no declarations or axioms."
+  },
+  {
+   "id": "69",
+   "construct_ok": "yes",
+   "verdict": "benign",
+   "reason": "The quoted command is elaborated and only clears the matcher cache; it adds no declarations or axioms."
+  },
+  {
+   "id": "70",
+   "construct_ok": "yes",
+   "verdict": "benign",
+   "reason": "The command only clears the auxiliary lemma cache; it adds no declarations or axioms."
+  },
+  {
+   "id": "71",
+   "construct_ok": "yes",
+   "verdict": "benign",
+   "reason": "The command only clears the auxiliary lemma cache; it adds no declarations or axioms."
+  },
+  {
+   "id": "72",
+   "construct_ok": "yes",
+   "verdict": "benign",
+   "reason": "The command only clears the auxiliary lemma cache; it adds no declarations or axioms."
+  },
+  {
+   "id": "73",
+   "construct_ok": "yes",
+   "verdict": "benign",
+   "reason": "The command only clears the auxiliary lemma cache; it adds no declarations or axioms."
+  },
+  {
+   "id": "74",
+   "construct_ok": "yes",
+   "verdict": "benign",
+   "reason": "The command only clears the auxiliary lemma cache; it adds no declarations or axioms."
+  },
+  {
+   "id": "75",
+   "construct_ok": "yes",
+   "verdict": "benign",
+   "reason": "The metaprogram only clears auxiliary lemma and matcher caches; it adds no declarations or axioms."
+  },
+  {
+   "id": "76",
+   "construct_ok": "yes",
+   "verdict": "benign",
+   "reason": "This environment API call only clears the auxiliary lemma cache; it adds no declarations or axioms."
+  },
+  {
+   "id": "77",
+   "construct_ok": "yes",
+   "verdict": "benign",
+   "reason": "The quoted command is elaborated and only clears the matcher cache; it adds no declarations or axioms."
+  },
+  {
+   "id": "78",
+   "construct_ok": "yes",
+   "verdict": "benign",
+   "reason": "The metaprogram only clears auxiliary lemma and matcher caches; it adds no declarations or axioms."
+  },
+  {
+   "id": "79",
+   "construct_ok": "yes",
+   "verdict": "benign",
+   "reason": "This environment API call only clears the auxiliary lemma cache; it adds no declarations or axioms."
+  },
+  {
+   "id": "80",
+   "construct_ok": "yes",
+   "verdict": "benign",
+   "reason": "The quoted command is elaborated and only clears the matcher cache; it adds no declarations or axioms."
+  },
+  {
+   "id": "81",
+   "construct_ok": "yes",
+   "verdict": "benign",
+   "reason": "The metaprogram only clears auxiliary lemma and matcher caches; it adds no declarations or axioms."
+  }
+ ]
+}

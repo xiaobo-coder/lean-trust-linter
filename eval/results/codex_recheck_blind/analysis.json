@@ -1,0 +1,302 @@
+{
+ "missing": [],
+ "config": {
+  "n": 108,
+  "construct_agree": 108,
+  "construct_kappa": null,
+  "verdict_agree": 106,
+  "verdict_kappa": 0.9212827988338194,
+  "existing_verdicts": {
+   "benign": 94,
+   "candidate": 5,
+   "sanctioned": 1,
+   "by_design": 8
+  },
+  "codex_verdicts": {
+   "benign": 94,
+   "candidate": 7,
+   "sanctioned": 1,
+   "by_design": 6
+  },
+  "codex_construct": {
+   "yes": 108
+  },
+  "verdict_confusion": {
+   "benign->benign": 94,
+   "candidate->candidate": 5,
+   "sanctioned->sanctioned": 1,
+   "by_design->by_design": 6,
+   "by_design->candidate": 2
+  },
+  "candidate_binary_kappa": 0.8238172920065255
+ },
+ "paper_numbers_codex": {
+  "LabConstructOK": 108,
+  "LabBenign": 94,
+  "LabByDesign": 6,
+  "LabSanctioned": 1,
+  "LabCandidate": 7,
+  "LabFalsePos": 0,
+  "LTActionablePct": 6.5,
+  "LTActionableAfterPct": 50.0,
+  "env_meta_candidates": 0
+ },
+ "paper_numbers_existing": {
+  "LabConstructOK": 108,
+  "LabBenign": 94,
+  "LabByDesign": 8,
+  "LabSanctioned": 1,
+  "LabCandidate": 5,
+  "LabFalsePos": 0,
+  "LTActionablePct": 4.6,
+  "LTActionableAfterPct": 35.7
+ },
+ "scan": {
+  "n": 57,
+  "agree": 57,
+  "kappa": null,
+  "codex": {
+   "yes": 57
+  },
+  "existing": {
+   "yes": 57
+  },
+  "codex_ScanSampleOK": 57
+ },
+ "grep": {
+  "n": 13,
+  "agree": 13,
+  "kappa": 1.0,
+  "codex": {
+   "construct": 2,
+   "comment": 11
+  },
+  "existing": {
+   "construct": 2,
+   "comment": 11
+  },
+  "GrepPhReal_codex": 2,
+  "GrepPhComment_codex": 11,
+  "GrepPhActionablePct_codex": 15.4
+ },
+ "vs_user_nonblind_run": {
+  "n": 178,
+  "agree": 176,
+  "rows": [
+   {
+    "id": "104",
+    "user_run": "yes/by_design",
+    "blind": "yes/candidate"
+   },
+   {
+    "id": "108",
+    "user_run": "yes/by_design",
+    "blind": "yes/candidate"
+   }
+  ]
+ },
+ "perfile": {
+  "config:anthropic/comparator-endstatement.json": {
+   "n": 1,
+   "construct_agree": 1,
+   "verdict_agree": 1
+  },
+  "config:anthropic/comparator-machine.json": {
+   "n": 1,
+   "construct_agree": 1,
+   "verdict_agree": 1
+  },
+  "config:anthropic/comparator-paper1.json": {
+   "n": 1,
+   "construct_agree": 1,
+   "verdict_agree": 1
+  },
+  "config:anthropic/comparator-papers2to4.json": {
+   "n": 1,
+   "construct_agree": 1,
+   "verdict_agree": 1
+  },
+  "config:anthropic/comparator-paperstatements.json": {
+   "n": 1,
+   "construct_agree": 1,
+   "verdict_agree": 1
+  },
+  "config:anthropic/comparator.json": {
+   "n": 3,
+   "construct_agree": 3,
+   "verdict_agree": 1
+  },
+  "config:openai/ComparatorChallenges/BenjaminiSchramm.lean": {
+   "n": 5,
+   "construct_agree": 5,
+   "verdict_agree": 5
+  },
+  "config:openai/ComparatorChallenges/BoltzmannNonuniqueness.lean": {
+   "n": 1,
+   "construct_agree": 1,
+   "verdict_agree": 1
+  },
+  "config:openai/ComparatorChallenges/CartierChartCompactnessSupport.json": {
+   "n": 1,
+   "construct_agree": 1,
+   "verdict_agree": 1
+  },
+  "config:openai/ComparatorChallenges/CharacterVarietiesAllSeamsSupport.json": {
+   "n": 1,
+   "construct_agree": 1,
+   "verdict_agree": 1
+  },
+  "config:openai/ComparatorChallenges/CoordinateTrace.lean": {
+   "n": 1,
+   "construct_agree": 1,
+   "verdict_agree": 1
+  },
+  "config:openai/ComparatorChallenges/CylinderCovering.lean": {
+   "n": 10,
+   "construct_agree": 10,
+   "verdict_agree": 10
+  },
+  "config:openai/ComparatorChallenges/DefocusingNLS.lean": {
+   "n": 15,
+   "construct_agree": 15,
+   "verdict_agree": 15
+  },
+  "config:openai/ComparatorChallenges/EinsteinFour.lean": {
+   "n": 2,
+   "construct_agree": 2,
+   "verdict_agree": 2
+  },
+  "config:openai/ComparatorChallenges/ElementaryPositivity.lean": {
+   "n": 1,
+   "construct_agree": 1,
+   "verdict_agree": 1
+  },
+  "config:openai/ComparatorChallenges/HodgeConjectureCMAbelianVarieties/main.json": {
+   "n": 1,
+   "construct_agree": 1,
+   "verdict_agree": 1
+  },
+  "config:openai/ComparatorChallenges/InvariantIsing.lean": {
+   "n": 8,
+   "construct_agree": 8,
+   "verdict_agree": 8
+  },
+  "config:openai/ComparatorChallenges/IrrationalRotation.lean": {
+   "n": 11,
+   "construct_agree": 11,
+   "verdict_agree": 11
+  },
+  "config:openai/ComparatorChallenges/KMedianRefinedRecovery.lean": {
+   "n": 1,
+   "construct_agree": 1,
+   "verdict_agree": 1
+  },
+  "config:openai/ComparatorChallenges/KadisonSimilarity.lean": {
+   "n": 2,
+   "construct_agree": 2,
+   "verdict_agree": 2
+  },
+  "config:openai/ComparatorChallenges/LaughlinFock.lean": {
+   "n": 1,
+   "construct_agree": 1,
+   "verdict_agree": 1
+  },
+  "config:openai/ComparatorChallenges/MultitapeWeakETH.lean": {
+   "n": 1,
+   "construct_agree": 1,
+   "verdict_agree": 1
+  },
+  "config:openai/ComparatorChallenges/NavierStokesVelocity.lean": {
+   "n": 1,
+   "construct_agree": 1,
+   "verdict_agree": 1
+  },
+  "config:openai/ComparatorChallenges/ProductBrown.lean": {
+   "n": 1,
+   "construct_agree": 1,
+   "verdict_agree": 1
+  },
+  "config:openai/ComparatorChallenges/StandardMapComponents.lean": {
+   "n": 1,
+   "construct_agree": 1,
+   "verdict_agree": 1
+  },
+  "config:openai/ComparatorChallenges/StandardMapLyapunov.lean": {
+   "n": 1,
+   "construct_agree": 1,
+   "verdict_agree": 1
+  },
+  "config:openai/ComparatorChallenges/ThorpRemaining.lean": {
+   "n": 8,
+   "construct_agree": 8,
+   "verdict_agree": 8
+  },
+  "config:openai/ComparatorChallenges/ThorpRouting.lean": {
+   "n": 24,
+   "construct_agree": 24,
+   "verdict_agree": 24
+  },
+  "config:openai/ComparatorChallenges/WeightedSweepMoments.lean": {
+   "n": 1,
+   "construct_agree": 1,
+   "verdict_agree": 1
+  },
+  "config:openai/OAI/AlgebraicGeometry/CharacterVarieties/Frames/MarkedFrames.lean": {
+   "n": 1,
+   "construct_agree": 1,
+   "verdict_agree": 1
+  },
+  "scan:env_meta_cmd": {
+   "n": 15,
+   "construct_agree": 15,
+   "verdict_agree": 15
+  },
+  "scan:implemented_by": {
+   "n": 4,
+   "construct_agree": 4,
+   "verdict_agree": 4
+  },
+  "scan:opaque_decl": {
+   "n": 15,
+   "construct_agree": 15,
+   "verdict_agree": 15
+  },
+  "scan:sorry_in_def": {
+   "n": 2,
+   "construct_agree": 2,
+   "verdict_agree": 2
+  },
+  "scan:sorry_in_proof": {
+   "n": 15,
+   "construct_agree": 15,
+   "verdict_agree": 15
+  },
+  "scan:unsafe": {
+   "n": 6,
+   "construct_agree": 6,
+   "verdict_agree": 6
+  }
+ },
+ "disagreements": [
+  {
+   "id": "104",
+   "set": "config",
+   "file": "anthropic/comparator.json:1",
+   "rule": "config_wide_trusted_base",
+   "existing": "yes/by_design",
+   "codex": "yes/candidate",
+   "context": "extra statement files are marked trusted in the project lakefile",
+   "reason": "Challenge imports local Statement, widening the trusted base without an explicit trust designation in the shown text."
+  },
+  {
+   "id": "108",
+   "set": "config",
+   "file": "anthropic/comparator.json:1",
+   "rule": "config_wide_trusted_base",
+   "existing": "yes/by_design",
+   "codex": "yes/candidate",
+   "context": "extra statement files are marked trusted in the project lakefile",
+   "reason": "Challenge imports local Statement, widening the trusted base without an explicit trust designation in the shown text."
+  }
+ ]
+}

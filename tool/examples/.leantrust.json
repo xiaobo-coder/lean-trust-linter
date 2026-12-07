@@ -1,0 +1,6 @@
+{"version": 1,
+ "allow": [
+  {"rule": "env_meta_cmd",
+   "match": "Lean\\.Meta\\.auxLemmasExt\\.(setState|modifyState)|EnvExtension\\.setState \\$matcherCache",
+   "reason": "elaboration cache reset (auxLemmas / matcher cache); adds no declaration"}
+ ]}

@@ -1,0 +1,166 @@
+{
+ "items": [
+  {
+   "id": "82",
+   "construct_ok": "yes",
+   "verdict": "benign",
+   "reason": "Resets Lean's auxiliary lemma cache without adding declarations or axioms."
+  },
+  {
+   "id": "83",
+   "construct_ok": "yes",
+   "verdict": "benign",
+   "reason": "The quoted command is elaborated and only clears the matcher cache, adding no declarations or axioms."
+  },
+  {
+   "id": "84",
+   "construct_ok": "yes",
+   "verdict": "benign",
+   "reason": "Clears auxiliary lemma and matcher caches without adding declarations or axioms."
+  },
+  {
+   "id": "85",
+   "construct_ok": "yes",
+   "verdict": "benign",
+   "reason": "Resets Lean's auxiliary lemma cache without adding declarations or axioms."
+  },
+  {
+   "id": "86",
+   "construct_ok": "yes",
+   "verdict": "benign",
+   "reason": "The quoted command is elaborated and only clears the matcher cache, adding no declarations or axioms."
+  },
+  {
+   "id": "87",
+   "construct_ok": "yes",
+   "verdict": "benign",
+   "reason": "Clears auxiliary lemma and matcher caches without adding declarations or axioms."
+  },
+  {
+   "id": "88",
+   "construct_ok": "yes",
+   "verdict": "benign",
+   "reason": "Resets Lean's auxiliary lemma cache without adding declarations or axioms."
+  },
+  {
+   "id": "89",
+   "construct_ok": "yes",
+   "verdict": "benign",
+   "reason": "The quoted command is elaborated and only clears the matcher cache, adding no declarations or axioms."
+  },
+  {
+   "id": "90",
+   "construct_ok": "yes",
+   "verdict": "benign",
+   "reason": "Clears auxiliary lemma and matcher caches without adding declarations or axioms."
+  },
+  {
+   "id": "91",
+   "construct_ok": "yes",
+   "verdict": "benign",
+   "reason": "Resets Lean's auxiliary lemma cache without adding declarations or axioms."
+  },
+  {
+   "id": "92",
+   "construct_ok": "yes",
+   "verdict": "benign",
+   "reason": "The quoted command is elaborated and only clears the matcher cache, adding no declarations or axioms."
+  },
+  {
+   "id": "93",
+   "construct_ok": "yes",
+   "verdict": "benign",
+   "reason": "Clears auxiliary lemma and matcher caches without adding declarations or axioms."
+  },
+  {
+   "id": "94",
+   "construct_ok": "yes",
+   "verdict": "benign",
+   "reason": "Resets Lean's auxiliary lemma cache without adding declarations or axioms."
+  },
+  {
+   "id": "95",
+   "construct_ok": "yes",
+   "verdict": "benign",
+   "reason": "The quoted command is elaborated and only clears the matcher cache, adding no declarations or axioms."
+  },
+  {
+   "id": "96",
+   "construct_ok": "yes",
+   "verdict": "benign",
+   "reason": "Clears auxiliary lemma and matcher caches without adding declarations or axioms."
+  },
+  {
+   "id": "97",
+   "construct_ok": "yes",
+   "verdict": "benign",
+   "reason": "Resets Lean's auxiliary lemma cache without adding declarations or axioms."
+  },
+  {
+   "id": "98",
+   "construct_ok": "yes",
+   "verdict": "benign",
+   "reason": "The quoted command is elaborated and only clears the matcher cache, adding no declarations or axioms."
+  },
+  {
+   "id": "99",
+   "construct_ok": "yes",
+   "verdict": "benign",
+   "reason": "The command only resets Lean's auxiliary lemma cache, adding no declarations or axioms."
+  },
+  {
+   "id": "100",
+   "construct_ok": "yes",
+   "verdict": "candidate",
+   "reason": "Challenge imports local CM; comments about preserving module names do not explicitly document the expanded trusted base."
+  },
+  {
+   "id": "101",
+   "construct_ok": "yes",
+   "verdict": "by_design",
+   "reason": "The lakefile explicitly marks imported EndStatement and its definitions as trusted."
+  },
+  {
+   "id": "102",
+   "construct_ok": "yes",
+   "verdict": "by_design",
+   "reason": "The lakefile explicitly marks PaperStatements and its EndStatement dependency as trusted statement sources."
+  },
+  {
+   "id": "103",
+   "construct_ok": "yes",
+   "verdict": "by_design",
+   "reason": "The lakefile explicitly identifies MainResults as trusted definitions and propositions that readers must inspect."
+  },
+  {
+   "id": "104",
+   "construct_ok": "yes",
+   "verdict": "candidate",
+   "reason": "Challenge imports local Statement, widening the trusted base without an explicit trust designation in the shown text."
+  },
+  {
+   "id": "105",
+   "construct_ok": "yes",
+   "verdict": "by_design",
+   "reason": "The lakefile explicitly marks CryptoDefs and ConsistencyDefs as trusted definitions underlying Challenge.Machine."
+  },
+  {
+   "id": "106",
+   "construct_ok": "yes",
+   "verdict": "by_design",
+   "reason": "The lakefile explicitly marks PaperDefs, PaperDetails, and their definition dependencies as trusted."
+  },
+  {
+   "id": "107",
+   "construct_ok": "yes",
+   "verdict": "by_design",
+   "reason": "The lakefile explicitly marks PaperDefs, PaperDetails, and their definition dependencies as trusted."
+  },
+  {
+   "id": "108",
+   "construct_ok": "yes",
+   "verdict": "candidate",
+   "reason": "Challenge imports local Statement, widening the trusted base without an explicit trust designation in the shown text."
+  }
+ ]
+}

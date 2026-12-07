@@ -1,0 +1,9458 @@
+{
+ "n_configs": 436,
+ "seconds": 13.201083708,
+ "n_trusted_files_cached": 946,
+ "configs": [
+  {
+   "config": "ComparatorChallenges/AbhyankarSathaye.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/AffineBernstein.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/AlgorithmicThinTrees.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 5
+   },
+   "rules": {
+    "noncomputable": 3,
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/AmplitudeDamping.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/ArithmeticHierarchy.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 3
+   },
+   "rules": {
+    "local_instance_attr": 1,
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/ArnoldCounterexample.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/ArtinCAT0.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 3
+   },
+   "rules": {
+    "noncomputable": 1,
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/ArtinParabolicIntersections.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 5
+   },
+   "rules": {
+    "noncomputable": 1,
+    "placeholder": 4
+   },
+   "settings": {
+    "enable_nanoda": true,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/AsymptoticallyMinimalLittlewood.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/AtomicGaussian.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/AuslanderReiten.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 3
+   },
+   "rules": {
+    "local_instance_attr": 1,
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/BackwardIntertwiners.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/BalancedBoxRouting.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 4
+   },
+   "rules": {
+    "noncomputable": 2,
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/BalancedRyser.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/BalancedThreeStack.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/BallPacking.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 4
+   },
+   "rules": {
+    "noncomputable": 2,
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/BallPackingNecessity.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 4
+   },
+   "rules": {
+    "noncomputable": 2,
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/BarnetteHamiltonian.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/BassTorsionFree.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 3
+   },
+   "rules": {
+    "noncomputable": 1,
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/BassTrace.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 5
+   },
+   "rules": {
+    "noncomputable": 1,
+    "local_instance_attr": 1,
+    "classical_in_def": 1,
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/BenjaminiSchramm.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 25,
+    "review": 5
+   },
+   "rules": {
+    "noncomputable": 17,
+    "env_meta_cmd": 5,
+    "local_instance_attr": 4,
+    "placeholder": 3,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/BernoulliNonflatInSeven.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/BiholderTransport.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 3
+   },
+   "rules": {
+    "classical_in_def": 1,
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/BinPackingGap.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 5
+   },
+   "rules": {
+    "noncomputable": 2,
+    "classical_in_def": 1,
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/BinaryEditLower.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 7
+   },
+   "rules": {
+    "noncomputable": 5,
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/BinaryMatching.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 4
+   },
+   "rules": {
+    "noncomputable": 2,
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/BinarySweep.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/BipartiteCrossing.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/BogomolovPopInjectivity.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/BoltzmannNonuniqueness.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "review": 1,
+    "info": 2
+   },
+   "rules": {
+    "env_meta_cmd": 1,
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/BooneHigman.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/BorsukNine.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/BoundedRecovery.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/BoundedTreePotentials.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/BoundedTreewidthL1.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 3
+   },
+   "rules": {
+    "noncomputable": 1,
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/Brenier.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 3
+   },
+   "rules": {
+    "placeholder": 2,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/Brennan.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/BrennanSharp.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/BufferedIsing.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 10
+   },
+   "rules": {
+    "noncomputable": 8,
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/C0Absorption.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/C1EntropyCounterexample.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/CHObstruction.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/CKSBondiPenrose.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 164
+   },
+   "rules": {
+    "local_instance_attr": 159,
+    "classical_in_def": 2,
+    "placeholder": 2,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/CannonGeometricAction.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/CartierChartCompactnessSupport.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 13,
+   "levels": {
+    "info": 21,
+    "review": 1
+   },
+   "rules": {
+    "placeholder": 1,
+    "noncomputable": 15,
+    "local_instance_attr": 4,
+    "config_nanoda_off": 1,
+    "config_wide_trusted_base": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/Catalan.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/CayleyPercolation.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 12
+   },
+   "rules": {
+    "noncomputable": 10,
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/CharacterCriterion.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 8
+   },
+   "rules": {
+    "noncomputable": 2,
+    "local_instance_attr": 3,
+    "classical_in_def": 1,
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/CharacterVarietiesAllSeamsSupport.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 58,
+   "levels": {
+    "info": 163,
+    "flag": 1,
+    "review": 1
+   },
+   "rules": {
+    "placeholder": 1,
+    "opaque_decl": 1,
+    "noncomputable": 138,
+    "custom_syntax": 19,
+    "classical_in_def": 2,
+    "local_instance_attr": 2,
+    "config_nanoda_off": 1,
+    "config_wide_trusted_base": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/ChoicelessPolynomialTime.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/CirculantHadamard.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/ClassicalON.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/CliqueFreeLog.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 3
+   },
+   "rules": {
+    "noncomputable": 1,
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/CoarseAssembly.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 18
+   },
+   "rules": {
+    "local_instance_attr": 9,
+    "noncomputable": 7,
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/CoboundaryExpanders.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/CommonBasesFPRAS.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 3
+   },
+   "rules": {
+    "noncomputable": 1,
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/CommutingDerivations.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/CompactBanach.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/CompleteCrossing.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/CompleteCrouzeix.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/ComplexCancellation.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/Conductivity.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/ConjugatePoints.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/ContingencyTables.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 10
+   },
+   "rules": {
+    "noncomputable": 6,
+    "placeholder": 3,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/ContinuousCircleWeight.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/ContinuumCoulombHardness.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 15
+   },
+   "rules": {
+    "noncomputable": 9,
+    "local_instance_attr": 3,
+    "placeholder": 2,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/ContinuumTransition.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 6
+   },
+   "rules": {
+    "noncomputable": 4,
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/CoordinateSweeps.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 4
+   },
+   "rules": {
+    "local_instance_attr": 1,
+    "placeholder": 2,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/CoordinateTrace.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 38,
+    "review": 1
+   },
+   "rules": {
+    "noncomputable": 36,
+    "env_meta_cmd": 1,
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/Cotype.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/CoulombCounterexample.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/CoulombIonization.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/CoulombRadii.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/CourtadeKumar.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/CoveringDensity.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 12
+   },
+   "rules": {
+    "noncomputable": 10,
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/CriticalPercolation.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 4
+   },
+   "rules": {
+    "noncomputable": 2,
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/CriticalSK.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 4
+   },
+   "rules": {
+    "placeholder": 3,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/CriticalSKMixing.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/CriticalStripMass.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/CriticalZ3.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 7
+   },
+   "rules": {
+    "noncomputable": 5,
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/CrouzeixHilbert.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 3
+   },
+   "rules": {
+    "classical_in_def": 1,
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/CubicTorus.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/CycleCliqueRamsey.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 3
+   },
+   "rules": {
+    "noncomputable": 1,
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/CycleDecomposition.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/CylinderCovering.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "review": 10,
+    "info": 2
+   },
+   "rules": {
+    "env_meta_cmd": 10,
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/DaugavetModuli.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 4
+   },
+   "rules": {
+    "placeholder": 3,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/DefocusingNLS.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 31,
+    "review": 15
+   },
+   "rules": {
+    "local_instance_attr": 1,
+    "noncomputable": 25,
+    "env_meta_cmd": 15,
+    "classical_in_def": 1,
+    "placeholder": 3,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/DegreeRigidity.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/DeligneDrinfeld.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/DepthFive.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/DepthThree.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 6
+   },
+   "rules": {
+    "noncomputable": 3,
+    "local_instance_attr": 1,
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/DiamondDistortion.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/DilutedSpin.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 15
+   },
+   "rules": {
+    "noncomputable": 13,
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/DimensionTenChannel.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/DimensionTenPair.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/DirectCrouzeix.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 3
+   },
+   "rules": {
+    "placeholder": 2,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/DirectedFeedback.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 3
+   },
+   "rules": {
+    "noncomputable": 1,
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/DirectionalBallisticity.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 7
+   },
+   "rules": {
+    "noncomputable": 5,
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/DirectionalWalk.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 7
+   },
+   "rules": {
+    "noncomputable": 5,
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/DirichletSevenEighths.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/DiscreteLipschitzFree.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/DiskMaximal.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/Dixmier.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/DixmierAllDiscrete.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/DoublingHilbert.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/DukePrimeDegree.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 4
+   },
+   "rules": {
+    "classical_in_def": 1,
+    "placeholder": 2,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/DuttaDomain.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 6
+   },
+   "rules": {
+    "noncomputable": 4,
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/DyadicAvoidance.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/EditApproximation.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 136
+   },
+   "rules": {
+    "noncomputable": 65,
+    "custom_syntax": 55,
+    "local_instance_attr": 14,
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/EditDistance.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 8
+   },
+   "rules": {
+    "noncomputable": 6,
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/EgyptianFractions.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 10
+   },
+   "rules": {
+    "placeholder": 9,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/EilenbergGanea.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/EinsteinFour.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "review": 2,
+    "info": 5
+   },
+   "rules": {
+    "env_meta_cmd": 2,
+    "local_instance_attr": 1,
+    "placeholder": 3,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/ElasticityUniqueness.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 3
+   },
+   "rules": {
+    "classical_in_def": 1,
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/ElementaryPositivity.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 3,
+    "review": 1
+   },
+   "rules": {
+    "noncomputable": 1,
+    "sorry_in_def_named": 1,
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/EntangledGames.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/EntropyPhotonNumber.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/ErdosReciprocal.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 3
+   },
+   "rules": {
+    "noncomputable": 1,
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/EuclideanFiveColor.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/EuclideanRamsey.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/EuclideanRamseyCircle.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/EuclideanRamseyNine.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/EuclideanRamseyQuadratic.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/EuclideanRamseySpherical.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/EuclideanRamseyTransitive.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/EvenBarker.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/ExactFourier.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 11
+   },
+   "rules": {
+    "noncomputable": 5,
+    "placeholder": 3,
+    "local_instance_attr": 2,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/ExactInfiniteness.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 4
+   },
+   "rules": {
+    "local_instance_attr": 1,
+    "placeholder": 2,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/ExactQuantumFactoring.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 9
+   },
+   "rules": {
+    "noncomputable": 7,
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/FKCRT.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/FactorGeneration.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 3
+   },
+   "rules": {
+    "local_instance_attr": 1,
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/FalconerAllDimensions.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/FillingCoefficient.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 13
+   },
+   "rules": {
+    "local_instance_attr": 1,
+    "noncomputable": 10,
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/FiniteCircle.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 11
+   },
+   "rules": {
+    "noncomputable": 9,
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/FiniteCongruenceGraph.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/FiniteEntropySeparation.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/FiniteFactor.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/FinitisticAsymmetry.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/FixedClauseThreshold.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 3
+   },
+   "rules": {
+    "noncomputable": 1,
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/ForcedNavierStokesComputation.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/ForestSpace.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 12
+   },
+   "rules": {
+    "local_instance_attr": 1,
+    "noncomputable": 9,
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/FormulaHitting.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 3
+   },
+   "rules": {
+    "noncomputable": 1,
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/FoulkesHowe.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/FourRowPermanent.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/FourierLLogL.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/FreeIsing.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/FreeUniformSpanningForest.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/GammaPassage.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 4
+   },
+   "rules": {
+    "noncomputable": 2,
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/GaussianFiniteEntropy.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 28
+   },
+   "rules": {
+    "noncomputable": 26,
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/GaussianInformation.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 33
+   },
+   "rules": {
+    "noncomputable": 28,
+    "placeholder": 4,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/GaussianMoat.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 3
+   },
+   "rules": {
+    "noncomputable": 1,
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/GaussianPropeller.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 6
+   },
+   "rules": {
+    "noncomputable": 4,
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/GaussianReplacement.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 13
+   },
+   "rules": {
+    "noncomputable": 1,
+    "placeholder": 11,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/GeneralMahler.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/GeneralizedStarHeight.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/GotsmanLinial.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 7
+   },
+   "rules": {
+    "noncomputable": 5,
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/GrahamSpherical.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/GrothendieckElementaryExpansion.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 28
+   },
+   "rules": {
+    "noncomputable": 25,
+    "classical_in_def": 1,
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/GroupRingDeterminant.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/HadamardCubeFiber.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 4
+   },
+   "rules": {
+    "noncomputable": 2,
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/HadwigerCounterexample.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 5
+   },
+   "rules": {
+    "noncomputable": 2,
+    "placeholder": 2,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/HalvingLines.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 7
+   },
+   "rules": {
+    "noncomputable": 5,
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/HardSphere.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/HarmonicArtin.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 3
+   },
+   "rules": {
+    "noncomputable": 1,
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/HarmonicGrowth.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/HeckeSevenEighths.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/HeilbronnTriangle.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 3
+   },
+   "rules": {
+    "placeholder": 2,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/Heisenberg.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/HenonEmden.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/HilbertCrouzeix.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 6
+   },
+   "rules": {
+    "classical_in_def": 1,
+    "placeholder": 4,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/Hirsch.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 8
+   },
+   "rules": {
+    "local_instance_attr": 1,
+    "placeholder": 6,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/HoneycombBridgeFiniteness.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 10
+   },
+   "rules": {
+    "noncomputable": 8,
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/HoneycombBridgeMassSupport.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 8
+   },
+   "rules": {
+    "noncomputable": 6,
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/HoneycombFreeEnergy.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/HotSpots.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/HyperbolicCones.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/HyperbolicObstruction.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/HyperinvariantSubspaces.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/IndependentProducts.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 5
+   },
+   "rules": {
+    "placeholder": 4,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/IndependentSets.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/IndividualStrongInfiniteness.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/InfiniteMatroid.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/InfiniteMatroidCorollaries.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 5
+   },
+   "rules": {
+    "noncomputable": 2,
+    "placeholder": 2,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/InterpolatedFactors.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 3
+   },
+   "rules": {
+    "classical_in_def": 1,
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/InvariantIsing.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "review": 8,
+    "info": 12
+   },
+   "rules": {
+    "env_meta_cmd": 8,
+    "placeholder": 11,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/IrrationalRotation.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 8,
+    "review": 11
+   },
+   "rules": {
+    "noncomputable": 3,
+    "env_meta_cmd": 11,
+    "custom_syntax": 2,
+    "placeholder": 2,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/IrrationalTriangleBilliard.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 4
+   },
+   "rules": {
+    "classical_in_def": 2,
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/IsingFiniteness.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/IsometricImmersion.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/Jacobsthal.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/JacobsthalImproved.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/JointDickman.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 10
+   },
+   "rules": {
+    "noncomputable": 6,
+    "placeholder": 3,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/KLInvariance.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 6
+   },
+   "rules": {
+    "noncomputable": 3,
+    "classical_in_def": 1,
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/KMedianRecovery.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 4
+   },
+   "rules": {
+    "noncomputable": 2,
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/KMedianRefinedRecovery.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "review": 1,
+    "info": 12
+   },
+   "rules": {
+    "env_meta_cmd": 1,
+    "noncomputable": 9,
+    "classical_in_def": 1,
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/KMedianThreshold.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 5
+   },
+   "rules": {
+    "noncomputable": 3,
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/KServer.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/KadisonRingrose.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 3
+   },
+   "rules": {
+    "noncomputable": 1,
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": null,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/KadisonSimilarity.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "review": 2,
+    "info": 4
+   },
+   "rules": {
+    "env_meta_cmd": 2,
+    "placeholder": 3,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/KahlerSplitting.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 3
+   },
+   "rules": {
+    "local_instance_attr": 1,
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/KaplanskyDirectFiniteness.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/KaplanskyFinitelyPresented.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/KaplanskyQuasitrace.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 3
+   },
+   "rules": {
+    "local_instance_attr": 1,
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/KaplanskyStableFiniteness.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 9
+   },
+   "rules": {
+    "local_instance_attr": 7,
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/Kervaire.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/KoebeCircleDomains.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 3
+   },
+   "rules": {
+    "placeholder": 2,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/Laughlin.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 10
+   },
+   "rules": {
+    "noncomputable": 8,
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/LaughlinFock.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 3,
+    "review": 1
+   },
+   "rules": {
+    "noncomputable": 1,
+    "env_meta_cmd": 1,
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/LaughlinGap.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 10
+   },
+   "rules": {
+    "noncomputable": 8,
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/LaughlinPlanar.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 14
+   },
+   "rules": {
+    "noncomputable": 12,
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/LiebThirring.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/LinearProgramming.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 3
+   },
+   "rules": {
+    "placeholder": 2,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/LipschitzEquivalence.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 3
+   },
+   "rules": {
+    "local_instance_attr": 1,
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/LipschitzHilbert.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 4
+   },
+   "rules": {
+    "local_instance_attr": 1,
+    "placeholder": 2,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/ListHadwiger.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 4
+   },
+   "rules": {
+    "noncomputable": 2,
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/LittleFinitistic.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/LittlewoodFiniteFlatness.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/LocalSmoothing.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 7
+   },
+   "rules": {
+    "placeholder": 6,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": null,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/LogBrunnMinkowski.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/LogConcaveQuery.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/LogKodairaFiberNegative.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 4
+   },
+   "rules": {
+    "local_instance_attr": 2,
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/LogspaceEquality.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/MUBSix.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/MahlerConjecture.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/MarkovType.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/MassAction.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/MatchingAffineLift.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 4
+   },
+   "rules": {
+    "noncomputable": 2,
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/MatchingEntropy.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/MatchingEntropyBounds.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/MatchingFPRAS.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 5
+   },
+   "rules": {
+    "noncomputable": 3,
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/MatchingPSD.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 5
+   },
+   "rules": {
+    "noncomputable": 3,
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/MatrixExponent.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 4
+   },
+   "rules": {
+    "placeholder": 3,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/MatrixFields.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/MatrixRemoval.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/MatroidProphet.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 6
+   },
+   "rules": {
+    "noncomputable": 4,
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/MatroidSecretary.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 15
+   },
+   "rules": {
+    "noncomputable": 11,
+    "placeholder": 3,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/MaximalSeshadriConstants.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 5
+   },
+   "rules": {
+    "local_instance_attr": 3,
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/MemoryPrecision.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 3
+   },
+   "rules": {
+    "classical_in_def": 1,
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/MetricEntropyDuality.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/MetricKMedian.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 5
+   },
+   "rules": {
+    "noncomputable": 3,
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/MidpointLenses.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/MinUncut.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 3
+   },
+   "rules": {
+    "noncomputable": 1,
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/MultitapeWeakETH.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 16,
+    "review": 1
+   },
+   "rules": {
+    "local_instance_attr": 2,
+    "noncomputable": 11,
+    "env_meta_cmd": 1,
+    "placeholder": 2,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/Nagata.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 8
+   },
+   "rules": {
+    "local_instance_attr": 2,
+    "placeholder": 3,
+    "classical_in_def": 2,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/Naimark.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/NavierStokesAlternating.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/NavierStokesVelocity.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "flag": 1,
+    "info": 10
+   },
+   "rules": {
+    "sorry_in_def": 1,
+    "noncomputable": 8,
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/NearSquareRootMultiplication.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 4
+   },
+   "rules": {
+    "noncomputable": 1,
+    "placeholder": 2,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/NodalLength.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/NoiselessRegression.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/NuclearUltrapower.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 8
+   },
+   "rules": {
+    "noncomputable": 4,
+    "local_instance_attr": 2,
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/OccupiedOverlap.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 21
+   },
+   "rules": {
+    "noncomputable": 18,
+    "placeholder": 2,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/OddKaplansky.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/OneTapeSpace.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 9
+   },
+   "rules": {
+    "local_instance_attr": 2,
+    "noncomputable": 4,
+    "placeholder": 2,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/OneWayLiveness.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/OptimalMaxCut.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 3
+   },
+   "rules": {
+    "noncomputable": 1,
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/OrdinaryElliott.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/OrdinaryTwoPointCorrelations.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 4
+   },
+   "rules": {
+    "placeholder": 3,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/OstmannComplete.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 3
+   },
+   "rules": {
+    "placeholder": 2,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/OstmannPrimes.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/ParityLifts.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 17
+   },
+   "rules": {
+    "local_instance_attr": 1,
+    "noncomputable": 14,
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/PartialPermutation.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 4
+   },
+   "rules": {
+    "noncomputable": 2,
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/PartitionConsistency.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/PartitionPrinciple.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 3
+   },
+   "rules": {
+    "noncomputable": 1,
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/PattersonFirstMoment.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 7
+   },
+   "rules": {
+    "local_instance_attr": 1,
+    "classical_in_def": 2,
+    "placeholder": 3,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/PerceptronFreeEnergy.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/PerfectCompleteness.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 3
+   },
+   "rules": {
+    "noncomputable": 1,
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/PeriodicGroup.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/PeriodicTilingThree.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/PermanentCubic.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 4
+   },
+   "rules": {
+    "noncomputable": 2,
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/PettyProjectionVolume.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/PiExponent.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/PinchedKahler.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 4
+   },
+   "rules": {
+    "placeholder": 3,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/PinnedDistances.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/PlanarAndersonSpectrum.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/PlanarFalconer.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/PlanarFirstPassage.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 4
+   },
+   "rules": {
+    "noncomputable": 2,
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/PlanarL1.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 3
+   },
+   "rules": {
+    "noncomputable": 1,
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/PlanarPacking.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 3
+   },
+   "rules": {
+    "noncomputable": 1,
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/PlanarUnitDistances.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 4
+   },
+   "rules": {
+    "noncomputable": 2,
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/PlaneColoring.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/PolycyclicRecognition.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 7
+   },
+   "rules": {
+    "local_instance_attr": 2,
+    "noncomputable": 1,
+    "placeholder": 3,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/PosteriorReplicas.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 4
+   },
+   "rules": {
+    "local_instance_attr": 2,
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/PowerFreeValues.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 5
+   },
+   "rules": {
+    "noncomputable": 3,
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/PrimeGaps.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 4
+   },
+   "rules": {
+    "noncomputable": 2,
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/ProductBrown.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 23,
+    "review": 1
+   },
+   "rules": {
+    "noncomputable": 3,
+    "classical_in_def": 1,
+    "custom_syntax": 17,
+    "env_meta_cmd": 1,
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/ProjectionCounterexample.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/ProjectionMoments.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/ProjectionVolume.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 3
+   },
+   "rules": {
+    "noncomputable": 1,
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/QACParity.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/QuadricBundles.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/QuantitativeVanDerWaerden.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 3
+   },
+   "rules": {
+    "noncomputable": 1,
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/QuasiRiemannHypothesis.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/QuinticLienard.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/RadialDensityInterval.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/RadialTransition.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/RamseyFive.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 3
+   },
+   "rules": {
+    "noncomputable": 1,
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/RandomizedMeanPayoff.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 4
+   },
+   "rules": {
+    "noncomputable": 2,
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/RationalHitting.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/RealL1Renorming.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 4
+   },
+   "rules": {
+    "noncomputable": 2,
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/RecursivePotentials.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 49
+   },
+   "rules": {
+    "noncomputable": 47,
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/ReflexiveFixedPoints.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/RegularParity.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/RelativeGeneration.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/RieszQuantitative.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/Rokhlin.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/RuledCovering.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/RyserCovering.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/RyserOddExtensions.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/SATComputability.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 3
+   },
+   "rules": {
+    "noncomputable": 1,
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/SATSharpness.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/SATVariance.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/SKBarriers.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/SKFullSupport.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/SKHighTemperature.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/SKRatio.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/SKValue.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 28
+   },
+   "rules": {
+    "noncomputable": 25,
+    "local_instance_attr": 1,
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/SLELowerPositivity.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 7
+   },
+   "rules": {
+    "noncomputable": 5,
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/Saxl.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/SecondKahnKalai.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/SelfSimilar.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 9
+   },
+   "rules": {
+    "noncomputable": 7,
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/SelfSimilarCorollaries.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 7
+   },
+   "rules": {
+    "noncomputable": 4,
+    "placeholder": 2,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/SensitivitySeparation.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/SeparableQuotientNegative.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/SeymourSecondNeighborhood.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/SharpCAT0Filling.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 13
+   },
+   "rules": {
+    "local_instance_attr": 1,
+    "noncomputable": 10,
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/SharpLogRamsey.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 3
+   },
+   "rules": {
+    "noncomputable": 1,
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/SharpThreshold.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/ShortEgyptianFractions.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 4
+   },
+   "rules": {
+    "noncomputable": 2,
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/SidorenkoCounterexample.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 5
+   },
+   "rules": {
+    "noncomputable": 3,
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/SiegelZeros.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 3
+   },
+   "rules": {
+    "placeholder": 2,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/SignedFiniteBand.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/SignedSweepMoment.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/SimpleAmenable.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 3
+   },
+   "rules": {
+    "noncomputable": 1,
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/SimpleOvergroups.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/SingleFold.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 3
+   },
+   "rules": {
+    "noncomputable": 1,
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/SingleLatticeCovering.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/SingletonLoopMatching.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 6
+   },
+   "rules": {
+    "noncomputable": 4,
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/SmoothInitialForm.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 4
+   },
+   "rules": {
+    "noncomputable": 2,
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/SmoothObstruction.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 4
+   },
+   "rules": {
+    "noncomputable": 2,
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/SmoothYau.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 3
+   },
+   "rules": {
+    "placeholder": 2,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/SnakyCertificate.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/SnakyConditional.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/SnakyTwentyOne.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/SoftChannel204.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/SolenoidalSheetPrograms.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/SphericalField.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 4
+   },
+   "rules": {
+    "classical_in_def": 2,
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/SpinAngle.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/SplitTangentIntegrability.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 3
+   },
+   "rules": {
+    "local_instance_attr": 1,
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/SquareDifference.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/SquareRootDegree.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/StableCoordinateFour.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 6
+   },
+   "rules": {
+    "noncomputable": 4,
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/StandardMapComponents.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 13,
+    "review": 1
+   },
+   "rules": {
+    "noncomputable": 11,
+    "env_meta_cmd": 1,
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/StandardMapEntropy.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 8
+   },
+   "rules": {
+    "noncomputable": 6,
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/StandardMapLyapunov.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 15,
+    "review": 1
+   },
+   "rules": {
+    "noncomputable": 13,
+    "env_meta_cmd": 1,
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/SteinitzBergstrom.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/StrictMeans.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 6
+   },
+   "rules": {
+    "noncomputable": 4,
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/StrongKadisonKastler.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 3
+   },
+   "rules": {
+    "noncomputable": 1,
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/StrongThinTree.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/StronglyRayleighDPP.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 7
+   },
+   "rules": {
+    "placeholder": 6,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/StructuralCrouzeix.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 6
+   },
+   "rules": {
+    "noncomputable": 4,
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/SubexponentialSAT.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 4
+   },
+   "rules": {
+    "noncomputable": 2,
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/SubpolynomialLp.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/SubsphereCurrent.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 3
+   },
+   "rules": {
+    "noncomputable": 1,
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/Sunflower.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/Superstring.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 3
+   },
+   "rules": {
+    "noncomputable": 1,
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/SurfaceConeCandidateSupport.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/SurfaceImmersion.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/SwitchChain.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 4
+   },
+   "rules": {
+    "placeholder": 3,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/SymmetricDomains.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/SymmetricMahlerEquality.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/SymmetricPolar.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 4
+   },
+   "rules": {
+    "noncomputable": 2,
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/Tachikawa.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/TalagrandDiscreteConvexity.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/TalagrandExpectationThreshold.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/TamingCompatibility.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 3
+   },
+   "rules": {
+    "noncomputable": 1,
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/ThomasonModelStructures.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 104
+   },
+   "rules": {
+    "noncomputable": 99,
+    "local_instance_attr": 1,
+    "classical_in_def": 1,
+    "placeholder": 2,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/ThompsonNonamenability.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/ThorpFirstReciprocal.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/ThorpRemaining.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "review": 8,
+    "info": 40
+   },
+   "rules": {
+    "env_meta_cmd": 8,
+    "noncomputable": 36,
+    "local_instance_attr": 2,
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/ThorpRouting.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 174,
+    "review": 24
+   },
+   "rules": {
+    "noncomputable": 172,
+    "env_meta_cmd": 24,
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/ThorpWeightedCompatibility.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 5
+   },
+   "rules": {
+    "noncomputable": 3,
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/ThreeMachine.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/ThreeStateSupercritical.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 16
+   },
+   "rules": {
+    "noncomputable": 13,
+    "placeholder": 2,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/ThreeStateTreeClauses.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 3
+   },
+   "rules": {
+    "placeholder": 2,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/ThreeTorus.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/TingleySphereIsometry.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/TorsionFreeHyperbolic.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/TorsionFreeZeroDivisors.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/TotientAsymptotic.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 5
+   },
+   "rules": {
+    "placeholder": 4,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/TotientCompanionZero.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/TraceIdealTransportSupport.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 17
+   },
+   "rules": {
+    "placeholder": 17
+   },
+   "settings": {
+    "enable_nanoda": true,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/TraceReconstruction.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 6
+   },
+   "rules": {
+    "noncomputable": 2,
+    "placeholder": 3,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/TreeEdit.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 5
+   },
+   "rules": {
+    "noncomputable": 3,
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/TriangleFace.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 3
+   },
+   "rules": {
+    "classical_in_def": 1,
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/TriangleRemoval.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 10
+   },
+   "rules": {
+    "noncomputable": 8,
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/TriangularCovering.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/TriangularEnergy.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/TriangularGaussian.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/TriangularHilbert.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/TruffetCounterexample.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/TwoWayComplementation.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/TwoWayDeterminization.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/TypeSystemNormalization.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/UniformCommutator.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/UniformFourier.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 9
+   },
+   "rules": {
+    "noncomputable": 6,
+    "placeholder": 2,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/UniformGamma.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/UniformKServer.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 4
+   },
+   "rules": {
+    "noncomputable": 2,
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/UniformSparsestCut.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 5
+   },
+   "rules": {
+    "noncomputable": 3,
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/UniqueGamesTheorem.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/UniversalFInfinity.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/UniversalTensorSquares.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": null,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/VPVNP.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/VariableWL.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 7
+   },
+   "rules": {
+    "noncomputable": 5,
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/VelocityHemisphere.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 7
+   },
+   "rules": {
+    "noncomputable": 5,
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/VertexAlgebraNet.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 82
+   },
+   "rules": {
+    "noncomputable": 80,
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/VertexCover.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 4
+   },
+   "rules": {
+    "noncomputable": 1,
+    "placeholder": 2,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/VlasovMaxwell.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/WLIdentification.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 3
+   },
+   "rules": {
+    "noncomputable": 1,
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/WeakHessian.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 5
+   },
+   "rules": {
+    "local_instance_attr": 1,
+    "classical_in_def": 2,
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/WeakMTWGlobalSupport.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 5
+   },
+   "rules": {
+    "noncomputable": 2,
+    "classical_in_def": 1,
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/WeightedSweepMoments.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 25,
+    "review": 1
+   },
+   "rules": {
+    "noncomputable": 23,
+    "env_meta_cmd": 1,
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/WeisfeilerLeman.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 9
+   },
+   "rules": {
+    "noncomputable": 7,
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/WitnessedChoice.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 3
+   },
+   "rules": {
+    "local_instance_attr": 1,
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/YauCounterexample.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 1,
+   "levels": {
+    "info": 2
+   },
+   "rules": {
+    "placeholder": 1,
+    "config_nanoda_off": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "ComparatorChallenges/HodgeConjectureCMAbelianVarieties/main.json",
+   "project": "openai-math/lean",
+   "repo": "openai",
+   "n_trusted": 259,
+   "levels": {
+    "info": 280,
+    "review": 1
+   },
+   "rules": {
+    "placeholder": 1,
+    "local_instance_attr": 20,
+    "noncomputable": 225,
+    "custom_syntax": 17,
+    "classical_in_def": 15,
+    "set_option_review": 1,
+    "config_nanoda_off": 1,
+    "config_wide_trusted_base": 1
+   },
+   "settings": {
+    "enable_nanoda": false,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "comparator-endstatement.json",
+   "project": "anthropic-formal-math/3sum-apsp",
+   "repo": "anthropic",
+   "n_trusted": 2,
+   "levels": {
+    "info": 5,
+    "review": 1
+   },
+   "rules": {
+    "placeholder": 5,
+    "config_wide_trusted_base": 1
+   },
+   "settings": {
+    "enable_nanoda": true,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "comparator-paperstatements.json",
+   "project": "anthropic-formal-math/3sum-apsp",
+   "repo": "anthropic",
+   "n_trusted": 3,
+   "levels": {
+    "info": 175,
+    "review": 1
+   },
+   "rules": {
+    "placeholder": 132,
+    "noncomputable": 42,
+    "local_instance_attr": 1,
+    "config_wide_trusted_base": 1
+   },
+   "settings": {
+    "enable_nanoda": true,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "comparator.json",
+   "project": "anthropic-formal-math/eth",
+   "repo": "anthropic",
+   "n_trusted": 2,
+   "levels": {
+    "info": 7,
+    "review": 1
+   },
+   "rules": {
+    "placeholder": 2,
+    "noncomputable": 5,
+    "config_wide_trusted_base": 1
+   },
+   "settings": {
+    "enable_nanoda": true,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "comparator.json",
+   "project": "anthropic-formal-math/isp-hilbert-spaces",
+   "repo": "anthropic",
+   "n_trusted": 2,
+   "levels": {
+    "info": 3,
+    "review": 1
+   },
+   "rules": {
+    "placeholder": 3,
+    "config_wide_trusted_base": 1
+   },
+   "settings": {
+    "enable_nanoda": true,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "comparator-machine.json",
+   "project": "anthropic-formal-math/lattices",
+   "repo": "anthropic",
+   "n_trusted": 14,
+   "levels": {
+    "info": 94,
+    "review": 1
+   },
+   "rules": {
+    "placeholder": 63,
+    "noncomputable": 31,
+    "config_wide_trusted_base": 1
+   },
+   "settings": {
+    "enable_nanoda": true,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "comparator-paper1.json",
+   "project": "anthropic-formal-math/lattices",
+   "repo": "anthropic",
+   "n_trusted": 173,
+   "levels": {
+    "info": 777,
+    "review": 1
+   },
+   "rules": {
+    "placeholder": 185,
+    "noncomputable": 575,
+    "classical_in_def": 3,
+    "custom_syntax": 11,
+    "local_instance_attr": 3,
+    "config_wide_trusted_base": 1
+   },
+   "settings": {
+    "enable_nanoda": true,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "comparator-papers2to4.json",
+   "project": "anthropic-formal-math/lattices",
+   "repo": "anthropic",
+   "n_trusted": 173,
+   "levels": {
+    "info": 729,
+    "review": 1
+   },
+   "rules": {
+    "placeholder": 137,
+    "noncomputable": 575,
+    "classical_in_def": 3,
+    "custom_syntax": 11,
+    "local_instance_attr": 3,
+    "config_wide_trusted_base": 1
+   },
+   "settings": {
+    "enable_nanoda": true,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "comparator.json",
+   "project": "anthropic-formal-math/vp-vnp",
+   "repo": "anthropic",
+   "n_trusted": 2,
+   "levels": {
+    "info": 8,
+    "review": 1
+   },
+   "rules": {
+    "placeholder": 5,
+    "noncomputable": 2,
+    "local_instance_attr": 1,
+    "config_wide_trusted_base": 1
+   },
+   "settings": {
+    "enable_nanoda": true,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "comparator-xiprime.json",
+   "project": "anthropic-formal-math/zeta23",
+   "repo": "anthropic",
+   "n_trusted": 1,
+   "levels": {
+    "info": 6
+   },
+   "rules": {
+    "placeholder": 6
+   },
+   "settings": {
+    "enable_nanoda": true,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  },
+  {
+   "config": "comparator.json",
+   "project": "anthropic-formal-math/zeta23",
+   "repo": "anthropic",
+   "n_trusted": 1,
+   "levels": {
+    "info": 17
+   },
+   "rules": {
+    "placeholder": 17
+   },
+   "settings": {
+    "enable_nanoda": true,
+    "permitted_axioms": [
+     "propext",
+     "Quot.sound",
+     "Classical.choice"
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,13 @@
+{"id": "G1", "file": "openai-math/lean/OAI/AlgebraicGeometry/CharacterVarieties/Frames/MarkedFrames.lean", "line": 18, "rule": "grep_ph", "nhits": 1}
+{"id": "G2", "file": "openai-math/lean/ComparatorChallenges/DefocusingNLS.lean", "line": 267, "rule": "grep_ph", "nhits": 1}
+{"id": "G3", "file": "openai-math/lean/ComparatorChallenges/NavierStokesVelocity.lean", "line": 454, "rule": "grep_ph", "nhits": 1}
+{"id": "G4", "file": "openai-math/lean/ComparatorChallenges/HodgeConjectureCMAbelianVarieties/HodgeConjecture/Definitions/Algebra/DeRham/Basic.lean", "line": 105, "rule": "grep_ph", "nhits": 1}
+{"id": "G5", "file": "openai-math/lean/ComparatorChallenges/HodgeConjectureCMAbelianVarieties/HodgeConjecture/Lemmas/AlgebraicTopology/Sheaf/CohomologyStalkVanishing.lean", "line": 112, "rule": "grep_ph", "nhits": 1}
+{"id": "G6", "file": "openai-math/lean/ComparatorChallenges/HodgeConjectureCMAbelianVarieties/HodgeConjecture/Lemmas/AlgebraicTopology/Singular/Excision/CoverSmallQuasiIso.lean", "line": 58, "rule": "grep_ph", "nhits": 1}
+{"id": "G7", "file": "anthropic-formal-math/eth/Challenge.lean", "line": 8, "rule": "grep_ph", "nhits": 1}
+{"id": "G8", "file": "anthropic-formal-math/isp-hilbert-spaces/Challenge.lean", "line": 8, "rule": "grep_ph", "nhits": 1}
+{"id": "G9", "file": "anthropic-formal-math/lattices/PaperDetails/P01/Subroutines.lean", "line": 84, "rule": "grep_ph", "nhits": 1}
+{"id": "G10", "file": "anthropic-formal-math/lattices/PaperDetails/P01/Subroutines.lean", "line": 84, "rule": "grep_ph", "nhits": 1}
+{"id": "G11", "file": "anthropic-formal-math/vp-vnp/Challenge.lean", "line": 8, "rule": "grep_ph", "nhits": 1}
+{"id": "G12", "file": "anthropic-formal-math/zeta23/Challenge.lean", "line": 10, "rule": "grep_ph", "nhits": 1}
+{"id": "G13", "file": "anthropic-formal-math/zeta23/Challenge.lean", "line": 26, "rule": "grep_ph", "nhits": 1}

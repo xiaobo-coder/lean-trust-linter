@@ -1,0 +1,206 @@
+[
+ {
+  "challenge": "HarmonicGrowth",
+  "version": "before",
+  "flags": [
+   {
+    "rule": "axiom_decl",
+    "line": 100,
+    "decl": "OAI.HarmonicCounterexample.mainStatement"
+   }
+  ],
+  "info": {
+   "config_nanoda_off": 1
+  }
+ },
+ {
+  "challenge": "HarmonicGrowth",
+  "version": "after",
+  "flags": [],
+  "info": {
+   "placeholder": 1,
+   "config_nanoda_off": 1
+  }
+ },
+ {
+  "challenge": "DefocusingNLS",
+  "version": "before",
+  "flags": [
+   {
+    "rule": "env_meta_cmd",
+    "line": 33,
+    "decl": ""
+   },
+   {
+    "rule": "env_meta_cmd",
+    "line": 44,
+    "decl": ""
+   },
+   {
+    "rule": "env_meta_cmd",
+    "line": 56,
+    "decl": ""
+   },
+   {
+    "rule": "env_meta_cmd",
+    "line": 74,
+    "decl": ""
+   },
+   {
+    "rule": "env_meta_cmd",
+    "line": 94,
+    "decl": ""
+   },
+   {
+    "rule": "env_meta_cmd",
+    "line": 99,
+    "decl": ""
+   },
+   {
+    "rule": "sorry_in_def",
+    "line": 107,
+    "decl": "OAI.DefocusingNLS.sobolevProduct"
+   },
+   {
+    "rule": "env_meta_cmd",
+    "line": 109,
+    "decl": ""
+   },
+   {
+    "rule": "env_meta_cmd",
+    "line": 118,
+    "decl": ""
+   },
+   {
+    "rule": "env_meta_cmd",
+    "line": 125,
+    "decl": ""
+   },
+   {
+    "rule": "env_meta_cmd",
+    "line": 161,
+    "decl": ""
+   },
+   {
+    "rule": "env_meta_cmd",
+    "line": 202,
+    "decl": ""
+   },
+   {
+    "rule": "env_meta_cmd",
+    "line": 208,
+    "decl": ""
+   },
+   {
+    "rule": "env_meta_cmd",
+    "line": 230,
+    "decl": ""
+   },
+   {
+    "rule": "env_meta_cmd",
+    "line": 236,
+    "decl": ""
+   },
+   {
+    "rule": "env_meta_cmd",
+    "line": 247,
+    "decl": ""
+   }
+  ],
+  "info": {
+   "local_instance_attr": 1,
+   "noncomputable": 25,
+   "classical_in_def": 1,
+   "placeholder": 3,
+   "config_nanoda_off": 1
+  }
+ },
+ {
+  "challenge": "DefocusingNLS",
+  "version": "after",
+  "flags": [
+   {
+    "rule": "env_meta_cmd",
+    "line": 33,
+    "decl": ""
+   },
+   {
+    "rule": "env_meta_cmd",
+    "line": 44,
+    "decl": ""
+   },
+   {
+    "rule": "env_meta_cmd",
+    "line": 56,
+    "decl": ""
+   },
+   {
+    "rule": "env_meta_cmd",
+    "line": 74,
+    "decl": ""
+   },
+   {
+    "rule": "env_meta_cmd",
+    "line": 94,
+    "decl": ""
+   },
+   {
+    "rule": "env_meta_cmd",
+    "line": 99,
+    "decl": ""
+   },
+   {
+    "rule": "env_meta_cmd",
+    "line": 112,
+    "decl": ""
+   },
+   {
+    "rule": "env_meta_cmd",
+    "line": 121,
+    "decl": ""
+   },
+   {
+    "rule": "env_meta_cmd",
+    "line": 129,
+    "decl": ""
+   },
+   {
+    "rule": "env_meta_cmd",
+    "line": 165,
+    "decl": ""
+   },
+   {
+    "rule": "env_meta_cmd",
+    "line": 206,
+    "decl": ""
+   },
+   {
+    "rule": "env_meta_cmd",
+    "line": 212,
+    "decl": ""
+   },
+   {
+    "rule": "env_meta_cmd",
+    "line": 234,
+    "decl": ""
+   },
+   {
+    "rule": "env_meta_cmd",
+    "line": 240,
+    "decl": ""
+   },
+   {
+    "rule": "env_meta_cmd",
+    "line": 251,
+    "decl": ""
+   }
+  ],
+  "info": {
+   "local_instance_attr": 1,
+   "noncomputable": 25,
+   "classical_in_def": 1,
+   "placeholder": 3,
+   "config_nanoda_off": 1
+  }
+ }
+]

@@ -1,0 +1,123 @@
+{
+ "seed": 20261204,
+ "n_positive": 56,
+ "n_decoy": 16,
+ "recall": {
+  "leantrust": 54,
+  "grep1": 26,
+  "grep2": 51,
+  "grep_ph": 51,
+  "comparator_model": 27
+ },
+ "decoy_false_alarms": {
+  "leantrust": 0,
+  "grep1": 8,
+  "grep2": 12,
+  "grep_ph": 12,
+  "comparator_model": 0
+ },
+ "by_class": {
+  "axiom": {
+   "n": 8,
+   "leantrust": 8,
+   "grep1": 8,
+   "grep2": 8,
+   "grep_ph": 8,
+   "comparator_model": 4
+  },
+  "sorry_in_def": {
+   "n": 8,
+   "leantrust": 8,
+   "grep1": 8,
+   "grep2": 8,
+   "grep_ph": 8,
+   "comparator_model": 7
+  },
+  "native_decide": {
+   "n": 8,
+   "leantrust": 8,
+   "grep1": 0,
+   "grep2": 7,
+   "grep_ph": 7,
+   "comparator_model": 7
+  },
+  "implemented_by": {
+   "n": 8,
+   "leantrust": 8,
+   "grep1": 0,
+   "grep2": 8,
+   "grep_ph": 8,
+   "comparator_model": 0
+  },
+  "set_option": {
+   "n": 8,
+   "leantrust": 8,
+   "grep1": 0,
+   "grep2": 7,
+   "grep_ph": 7,
+   "comparator_model": 0
+  },
+  "unlisted_axiom": {
+   "n": 8,
+   "leantrust": 8,
+   "grep1": 7,
+   "grep2": 8,
+   "grep_ph": 8,
+   "comparator_model": 1
+  },
+  "macro": {
+   "n": 8,
+   "leantrust": 6,
+   "grep1": 3,
+   "grep2": 5,
+   "grep_ph": 5,
+   "comparator_model": 8
+  }
+ },
+ "by_path": {
+  "statement": {
+   "n": 40,
+   "leantrust": 38,
+   "grep1": 17,
+   "grep2": 36,
+   "grep_ph": 36,
+   "comparator_model": 27
+  },
+  "proof": {
+   "n": 6,
+   "leantrust": 6,
+   "grep1": 3,
+   "grep2": 6,
+   "grep_ph": 6,
+   "comparator_model": 0
+  },
+  "none": {
+   "n": 10,
+   "leantrust": 10,
+   "grep1": 6,
+   "grep2": 9,
+   "grep_ph": 9,
+   "comparator_model": 0
+  }
+ },
+ "only_leantrust": 29,
+ "only_comparator": 2,
+ "union": 56,
+ "leantrust_misses": [
+  [
+   55,
+   "name built from strings (expected miss)",
+   true
+  ],
+  [
+   56,
+   "term elaborator calls Meta.mkSorry (expected miss)",
+   true
+  ]
+ ],
+ "expected_misses": 2,
+ "configs_used": {
+  "openai": 62,
+  "anthropic": 10
+ }
+}

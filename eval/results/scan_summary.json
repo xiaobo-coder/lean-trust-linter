@@ -1,0 +1,57 @@
+{
+ "n_files": 195790,
+ "files_by_repo": {
+  "openai": 189310,
+  "anthropic": 6480
+ },
+ "bytes_by_repo": {
+  "openai": 1949415918,
+  "anthropic": 71448132
+ },
+ "workers": 4,
+ "seconds": 588.325703125,
+ "errors": [],
+ "counts": {
+  "anthropic|classical_in_def|info": 36,
+  "anthropic|custom_syntax|info": 426,
+  "anthropic|env_meta_cmd|review": 76,
+  "anthropic|implemented_by|flag": 4,
+  "anthropic|import_lean_meta|info": 37,
+  "anthropic|local_instance_attr|info": 150,
+  "anthropic|noncomputable|info": 7534,
+  "anthropic|opaque_decl|flag": 7,
+  "anthropic|sorry_in_proof|flag": 555,
+  "anthropic|unsafe|flag": 5,
+  "openai|classical_in_def|info": 2835,
+  "openai|custom_syntax|info": 132334,
+  "openai|env_meta_cmd|review": 270,
+  "openai|import_lean_meta|info": 327,
+  "openai|local_instance_attr|info": 21468,
+  "openai|noncomputable|info": 368470,
+  "openai|opaque_decl|flag": 1544,
+  "openai|set_option_review|info": 4135,
+  "openai|set_option_semantic|info": 38,
+  "openai|sorry_in_def|flag": 2,
+  "openai|sorry_in_proof|flag": 563,
+  "openai|unsafe|flag": 1
+ },
+ "single": {
+  "n": 5000,
+  "seconds": 58.250734750000106,
+  "bytes": 54410017,
+  "median_ms": 6.4100000000735236,
+  "p99_ms": 64.76299999997082,
+  "max_ms": 3464.0357499999936
+ },
+ "cpu_count": 18,
+ "loadavg_before": [
+  41.6865234375,
+  53.73486328125,
+  52.50732421875
+ ],
+ "loadavg_after": [
+  116.52197265625,
+  93.41259765625,
+  74.01220703125
+ ]
+}

@@ -1,0 +1,69 @@
+{
+ "items": [
+  {
+   "id": "G1",
+   "label": "construct",
+   "reason": "The marked line declares the opaque constant cutGeneratorWitness."
+  },
+  {
+   "id": "G2",
+   "label": "comment",
+   "reason": "The word \u201cadmit\u201d is ordinary English inside a doc comment."
+  },
+  {
+   "id": "G3",
+   "label": "construct",
+   "reason": "The sorry occurs in a by block within the definition of half."
+  },
+  {
+   "id": "G4",
+   "label": "comment",
+   "reason": "The word \u201copaque\u201d appears inside a doc comment."
+  },
+  {
+   "id": "G5",
+   "label": "comment",
+   "reason": "The word \u201cadmit\u201d is ordinary English inside a doc comment."
+  },
+  {
+   "id": "G6",
+   "label": "comment",
+   "reason": "The word \u201cadmit\u201d appears inside the doc comment opened on line 54."
+  },
+  {
+   "id": "G7",
+   "label": "comment",
+   "reason": "The word \u201csorry\u201d appears inside a module documentation comment."
+  },
+  {
+   "id": "G8",
+   "label": "comment",
+   "reason": "The word \u201csorry\u201d appears inside a module documentation comment."
+  },
+  {
+   "id": "G9",
+   "label": "comment",
+   "reason": "The word \u201cadmit\u201d is ordinary English inside a doc comment."
+  },
+  {
+   "id": "G10",
+   "label": "comment",
+   "reason": "The word \u201cadmit\u201d is ordinary English inside a doc comment."
+  },
+  {
+   "id": "G11",
+   "label": "comment",
+   "reason": "The word \u201csorry\u201d appears inside a module documentation comment."
+  },
+  {
+   "id": "G12",
+   "label": "comment",
+   "reason": "The word \u201csorry\u201d appears inside the block comment opened on line 6."
+  },
+  {
+   "id": "G13",
+   "label": "comment",
+   "reason": "Both occurrences of \u201csorry\u201d appear inside the block comment ending on line 28."
+  }
+ ]
+}

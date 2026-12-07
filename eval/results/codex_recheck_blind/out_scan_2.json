@@ -1,0 +1,144 @@
+{
+ "items": [
+  {
+   "id": "S30",
+   "construct_ok": "yes",
+   "reason": "The marked line declares fixedRecovery using opaque."
+  },
+  {
+   "id": "S31",
+   "construct_ok": "yes",
+   "reason": "The marked line declares program using noncomputable opaque."
+  },
+  {
+   "id": "S32",
+   "construct_ok": "yes",
+   "reason": "The marked line declares bondsProgram using noncomputable opaque."
+  },
+  {
+   "id": "S33",
+   "construct_ok": "yes",
+   "reason": "The marked line declares termWellProgram using noncomputable opaque."
+  },
+  {
+   "id": "S34",
+   "construct_ok": "yes",
+   "reason": "The marked line declares listsProgram using noncomputable opaque."
+  },
+  {
+   "id": "S35",
+   "construct_ok": "yes",
+   "reason": "The sorry occurs in the by block defining elementaryPositivityWitness."
+  },
+  {
+   "id": "S36",
+   "construct_ok": "yes",
+   "reason": "The sorry occurs in a proof argument within the definition of half."
+  },
+  {
+   "id": "S37",
+   "construct_ok": "yes",
+   "reason": "The theorem boundedSampling has a by sorry proof on the marked line."
+  },
+  {
+   "id": "S38",
+   "construct_ok": "yes",
+   "reason": "The marked sorry is the proof of theorem rectangular_exponent."
+  },
+  {
+   "id": "S39",
+   "construct_ok": "yes",
+   "reason": "The marked sorry supplies the proof of actualRowSourceMain."
+  },
+  {
+   "id": "S40",
+   "construct_ok": "yes",
+   "reason": "The marked sorry is the proof of theorem weak_implies_strong."
+  },
+  {
+   "id": "S41",
+   "construct_ok": "yes",
+   "reason": "The marked sorry supplies the proof of exact_count_and_sat."
+  },
+  {
+   "id": "S42",
+   "construct_ok": "yes",
+   "reason": "The theorem abstract_densestSubmodule has a by sorry proof on the marked line."
+  },
+  {
+   "id": "S43",
+   "construct_ok": "yes",
+   "reason": "The marked sorry is the proof of theorem binary_coulomb_qmaHard."
+  },
+  {
+   "id": "S44",
+   "construct_ok": "yes",
+   "reason": "The marked sorry is the proof of theorem dirichlet_montgomery_taylor_simple_on_critical_line_mult."
+  },
+  {
+   "id": "S45",
+   "construct_ok": "yes",
+   "reason": "The marked sorry is the proof of theorem uniform_sharpness."
+  },
+  {
+   "id": "S46",
+   "construct_ok": "yes",
+   "reason": "The marked sorry is the proof of theorem main_consistency."
+  },
+  {
+   "id": "S47",
+   "construct_ok": "yes",
+   "reason": "The marked sorry is the proof of theorem all_partitions."
+  },
+  {
+   "id": "S48",
+   "construct_ok": "yes",
+   "reason": "The marked sorry is the proof of theorem euclidean_local_smoothing."
+  },
+  {
+   "id": "S49",
+   "construct_ok": "yes",
+   "reason": "The marked sorry is the proof of theorem decreasing_order."
+  },
+  {
+   "id": "S50",
+   "construct_ok": "yes",
+   "reason": "The theorem statement_searchBoundFails has a by sorry proof on the marked line."
+  },
+  {
+   "id": "S51",
+   "construct_ok": "yes",
+   "reason": "The marked sorry is the proof of theorem regular_supercritical."
+  },
+  {
+   "id": "S52",
+   "construct_ok": "yes",
+   "reason": "The marked line explicitly declares memoImpl as unsafe."
+  },
+  {
+   "id": "S53",
+   "construct_ok": "yes",
+   "reason": "The marked line explicitly declares countLeaves as unsafe."
+  },
+  {
+   "id": "S54",
+   "construct_ok": "yes",
+   "reason": "The marked line explicitly declares rememberImpl as unsafe."
+  },
+  {
+   "id": "S55",
+   "construct_ok": "yes",
+   "reason": "The marked line explicitly declares leafNumberImpl as unsafe."
+  },
+  {
+   "id": "S56",
+   "construct_ok": "yes",
+   "reason": "The marked line explicitly declares Key.address as unsafe."
+  },
+  {
+   "id": "S57",
+   "construct_ok": "yes",
+   "reason": "The marked line uses an unsafe term around env.evalConstCheck."
+  }
+ ]
+}

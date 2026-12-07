@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "leantrust"
+version = "1.0.0"
+description = "Trust-layer linter for Lean 4 comparator challenges (lexical, read-only)"
+readme = "README.md"
+license = {text = "Apache-2.0"}
+requires-python = ">=3.9"
+dependencies = []
+
+[project.scripts]
+leantrust = "leantrust.cli:main"

@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this software or data, please cite it as below."
+title: "lean-trust-linter: artifact for the paper Configuration-Aware Source Auditing of Lean 4 Proof Challenges"
+type: software
+version: "1.0"
+date-released: "2026-12-06"
+license: Apache-2.0
+repository-code: "https://github.com/xiaobo-coder/lean-trust-linter"
+authors:
+  - family-names: Chen
+    given-names: Xiaobo
+    orcid: "https://orcid.org/0009-0008-7235-6205"
+    affiliation: "University of Massachusetts Amherst"
+preferred-citation:
+  type: article
+  title: "Configuration-Aware Source Auditing of Lean 4 Proof Challenges"
+  year: 2026
+  authors:
+    - family-names: Chen
+      given-names: Xiaobo
+      orcid: "https://orcid.org/0009-0008-7235-6205"
+      affiliation: "University of Massachusetts Amherst"
+    - family-names: Ma
+      given-names: Danqing
+      affiliation: "Northeastern University"
+keywords:
+  - Lean 4
+  - interactive theorem proving
+  - trusted computing base
+  - static analysis
+  - linter
