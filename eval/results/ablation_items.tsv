@@ -1,0 +1,1234 @@
+variant	project	config	file	line	family	text
+strict	openai-math/lean	ComparatorChallenges/CartierChartCompactnessSupport.json	OAI/AlgebraicGeometry/CartierSections/ChartRetraction.lean	35	section_hypothesis	include R
+strict	openai-math/lean	ComparatorChallenges/CartierChartCompactnessSupport.json	OAI/AlgebraicGeometry/CartierSections/ClosedCharts.lean	89	section_hypothesis	include R
+strict	openai-math/lean	ComparatorChallenges/CharacterVarietiesAllSeamsSupport.json	OAI/AlgebraicGeometry/CharacterVarieties/Cutting/BoundaryEnumeration.lean	16	section_hypothesis	include ha hcycle in
+strict	openai-math/lean	ComparatorChallenges/CharacterVarietiesAllSeamsSupport.json	OAI/AlgebraicGeometry/CharacterVarieties/Cutting/BoundaryEnumeration.lean	24	section_hypothesis	include ha hcycle in
+strict	openai-math/lean	ComparatorChallenges/CharacterVarietiesAllSeamsSupport.json	OAI/AlgebraicGeometry/CharacterVarieties/Cutting/BoundaryEnumeration.lean	27	section_hypothesis	include ha hcycle in
+strict	openai-math/lean	ComparatorChallenges/CharacterVarietiesAllSeamsSupport.json	OAI/AlgebraicGeometry/CharacterVarieties/Cutting/BoundaryEnumeration.lean	33	section_hypothesis	include ha hcycle in
+strict	openai-math/lean	ComparatorChallenges/CharacterVarietiesAllSeamsSupport.json	OAI/AlgebraicGeometry/CharacterVarieties/Cutting/BoundaryEnumeration.lean	37	section_hypothesis	include ha hcycle in
+strict	openai-math/lean	ComparatorChallenges/CharacterVarietiesAllSeamsSupport.json	OAI/AlgebraicGeometry/CharacterVarieties/Cutting/BoundaryEnumeration.lean	46	section_hypothesis	include ha hcycle hdisj hcover in
+strict	openai-math/lean	ComparatorChallenges/CharacterVarietiesAllSeamsSupport.json	OAI/AlgebraicGeometry/CharacterVarieties/Cutting/BoundarySurgery.lean	247	section_hypothesis	include hs hx hy hdis in
+strict	openai-math/lean	ComparatorChallenges/CharacterVarietiesAllSeamsSupport.json	OAI/AlgebraicGeometry/CharacterVarieties/Cutting/BoundarySurgery.lean	256	section_hypothesis	include hs ht hx hy hdis in
+strict	openai-math/lean	ComparatorChallenges/CharacterVarietiesAllSeamsSupport.json	OAI/AlgebraicGeometry/CharacterVarieties/Cutting/BoundarySurgery.lean	268	section_hypothesis	include hs hx in
+strict	openai-math/lean	ComparatorChallenges/CharacterVarietiesAllSeamsSupport.json	OAI/AlgebraicGeometry/CharacterVarieties/Cutting/BoundarySurgery.lean	278	section_hypothesis	include hs ht hx hy hdis in
+strict	openai-math/lean	ComparatorChallenges/CharacterVarietiesAllSeamsSupport.json	OAI/AlgebraicGeometry/CharacterVarieties/Cutting/BoundarySurgery.lean	309	section_hypothesis	include hs ht hx hy hdis in
+strict	openai-math/lean	ComparatorChallenges/CharacterVarietiesAllSeamsSupport.json	OAI/AlgebraicGeometry/CharacterVarieties/Cutting/BoundarySurgery.lean	314	section_hypothesis	include hs hx hy hdis in
+strict	openai-math/lean	ComparatorChallenges/CharacterVarietiesAllSeamsSupport.json	OAI/AlgebraicGeometry/CharacterVarieties/Cutting/BoundarySurgery.lean	320	section_hypothesis	include hs hx hy hdis in
+strict	openai-math/lean	ComparatorChallenges/CharacterVarietiesAllSeamsSupport.json	OAI/AlgebraicGeometry/CharacterVarieties/Cutting/BoundarySurgery.lean	329	section_hypothesis	include ht hx hy hdis in
+strict	openai-math/lean	ComparatorChallenges/CharacterVarietiesAllSeamsSupport.json	OAI/AlgebraicGeometry/CharacterVarieties/Cutting/BoundarySurgery.lean	337	section_hypothesis	include hs ht hx hy hdis in
+strict	openai-math/lean	ComparatorChallenges/CharacterVarietiesAllSeamsSupport.json	OAI/AlgebraicGeometry/CharacterVarieties/Cutting/BoundarySurgery.lean	408	section_hypothesis	include hs ht hv hx hy hz hst hsv htv in
+strict	openai-math/lean	ComparatorChallenges/CharacterVarietiesAllSeamsSupport.json	OAI/AlgebraicGeometry/CharacterVarieties/Cutting/BoundarySurgery.lean	419	section_hypothesis	include hs ht hv hx hy hz hst hsv htv in
+strict	openai-math/lean	ComparatorChallenges/CharacterVarietiesAllSeamsSupport.json	OAI/AlgebraicGeometry/CharacterVarieties/Cutting/BoundarySurgery.lean	454	section_hypothesis	include hs ht hx hy hdis in
+strict	openai-math/lean	ComparatorChallenges/CharacterVarietiesAllSeamsSupport.json	OAI/AlgebraicGeometry/CharacterVarieties/Cutting/BoundarySurgery.lean	479	section_hypothesis	include hs ht hx hy hdis in
+strict	openai-math/lean	ComparatorChallenges/CharacterVarietiesAllSeamsSupport.json	OAI/AlgebraicGeometry/CharacterVarieties/Cutting/BoundarySurgery.lean	646	section_hypothesis	include hst hsu in
+strict	openai-math/lean	ComparatorChallenges/CharacterVarietiesAllSeamsSupport.json	OAI/AlgebraicGeometry/CharacterVarieties/Cutting/BoundarySurgery.lean	659	section_hypothesis	include hst hsu in
+strict	openai-math/lean	ComparatorChallenges/CharacterVarietiesAllSeamsSupport.json	OAI/AlgebraicGeometry/CharacterVarieties/Cutting/GraftCircuits.lean	638	section_hypothesis	include he in
+strict	openai-math/lean	ComparatorChallenges/CharacterVarietiesAllSeamsSupport.json	OAI/AlgebraicGeometry/CharacterVarieties/Cutting/GraftCircuits.lean	646	section_hypothesis	include he in
+strict	openai-math/lean	ComparatorChallenges/CharacterVarietiesAllSeamsSupport.json	OAI/AlgebraicGeometry/CharacterVarieties/Cutting/GraftCircuits.lean	698	section_hypothesis	include hs hq hold in
+strict	openai-math/lean	ComparatorChallenges/CharacterVarietiesAllSeamsSupport.json	OAI/AlgebraicGeometry/CharacterVarieties/Cutting/GraftCircuits.lean	711	section_hypothesis	include hs hq hold in
+strict	openai-math/lean	ComparatorChallenges/CharacterVarietiesAllSeamsSupport.json	OAI/AlgebraicGeometry/CharacterVarieties/Cutting/GraftCircuits.lean	722	section_hypothesis	include hstep in
+strict	openai-math/lean	ComparatorChallenges/CharacterVarietiesAllSeamsSupport.json	OAI/AlgebraicGeometry/CharacterVarieties/Cutting/GraftCircuits.lean	730	section_hypothesis	include hs hq hold hstep hlast in
+strict	openai-math/lean	ComparatorChallenges/CharacterVarietiesAllSeamsSupport.json	OAI/AlgebraicGeometry/CharacterVarieties/Cutting/GraftCircuits.lean	736	section_hypothesis	include hs hq hold hstep hlast in
+strict	openai-math/lean	ComparatorChallenges/CharacterVarietiesAllSeamsSupport.json	OAI/AlgebraicGeometry/CharacterVarieties/Cutting/GraftCircuits.lean	783	section_hypothesis	include hs hq hold in
+strict	openai-math/lean	ComparatorChallenges/CharacterVarietiesAllSeamsSupport.json	OAI/AlgebraicGeometry/CharacterVarieties/Cutting/GraftCircuits.lean	793	section_hypothesis	include hstep in
+strict	openai-math/lean	ComparatorChallenges/CharacterVarietiesAllSeamsSupport.json	OAI/AlgebraicGeometry/CharacterVarieties/Cutting/GraftCircuits.lean	805	section_hypothesis	include hs hq hold hstep in
+strict	openai-math/lean	ComparatorChallenges/CharacterVarietiesAllSeamsSupport.json	OAI/AlgebraicGeometry/CharacterVarieties/Cutting/GraftCircuits.lean	814	section_hypothesis	include hs hq hold hstep in
+strict	openai-math/lean	ComparatorChallenges/CharacterVarietiesAllSeamsSupport.json	OAI/AlgebraicGeometry/CharacterVarieties/Cutting/GraftCircuits.lean	833	section_hypothesis	include hs hq hno in
+strict	openai-math/lean	ComparatorChallenges/CharacterVarietiesAllSeamsSupport.json	OAI/AlgebraicGeometry/CharacterVarieties/Cutting/GraftCircuits.lean	850	section_hypothesis	include hs hq hno in
+strict	openai-math/lean	ComparatorChallenges/CharacterVarietiesAllSeamsSupport.json	OAI/AlgebraicGeometry/CharacterVarieties/Cutting/GraftCircuits.lean	870	section_hypothesis	include hs hq hno in
+strict	openai-math/lean	ComparatorChallenges/CharacterVarietiesAllSeamsSupport.json	OAI/AlgebraicGeometry/CharacterVarieties/Cutting/GraftCircuits.lean	888	section_hypothesis	include hs hq hno in
+strict	openai-math/lean	ComparatorChallenges/CharacterVarietiesAllSeamsSupport.json	OAI/AlgebraicGeometry/CharacterVarieties/Cutting/PortSurgery.lean	347	section_hypothesis	include hp hm in
+strict	openai-math/lean	ComparatorChallenges/CharacterVarietiesAllSeamsSupport.json	OAI/AlgebraicGeometry/CharacterVarieties/Cutting/PortSurgery.lean	386	section_hypothesis	include hi in
+strict	openai-math/lean	ComparatorChallenges/CharacterVarietiesAllSeamsSupport.json	OAI/AlgebraicGeometry/CharacterVarieties/Cutting/PortSurgery.lean	416	section_hypothesis	include hs hx hy hdis in
+strict	openai-math/lean	ComparatorChallenges/CharacterVarietiesAllSeamsSupport.json	OAI/AlgebraicGeometry/CharacterVarieties/Cutting/PortSurgery.lean	435	section_hypothesis	include hs hx hy hdis in
+strict	openai-math/lean	ComparatorChallenges/CharacterVarietiesAllSeamsSupport.json	OAI/AlgebraicGeometry/CharacterVarieties/Cutting/PortSurgery.lean	445	section_hypothesis	include hs ht hx hy hdis in
+strict	openai-math/lean	ComparatorChallenges/CharacterVarietiesAllSeamsSupport.json	OAI/AlgebraicGeometry/CharacterVarieties/Cutting/RefinedDiagram.lean	22	section_hypothesis	include hp hc hc' in
+strict	openai-math/lean	ComparatorChallenges/CharacterVarietiesAllSeamsSupport.json	OAI/AlgebraicGeometry/CharacterVarieties/Foundation/BoundaryCycles.lean	66	section_hypothesis	include hfacet in
+strict	openai-math/lean	ComparatorChallenges/CharacterVarietiesAllSeamsSupport.json	OAI/AlgebraicGeometry/CharacterVarieties/Foundation/BoundaryCycles.lean	75	section_hypothesis	include hfacet in
+strict	openai-math/lean	ComparatorChallenges/CharacterVarietiesAllSeamsSupport.json	OAI/AlgebraicGeometry/CharacterVarieties/Foundation/BoundaryCycles.lean	108	section_hypothesis	include hfacet in
+strict	openai-math/lean	ComparatorChallenges/CharacterVarietiesAllSeamsSupport.json	OAI/AlgebraicGeometry/CharacterVarieties/Foundation/BoundaryCycles.lean	257	section_hypothesis	include h
+strict	openai-math/lean	ComparatorChallenges/CharacterVarietiesAllSeamsSupport.json	OAI/AlgebraicGeometry/CharacterVarieties/Foundation/ComplementaryPatches.lean	648	section_hypothesis	include C in
+strict	openai-math/lean	ComparatorChallenges/CharacterVarietiesAllSeamsSupport.json	OAI/AlgebraicGeometry/CharacterVarieties/Foundation/DiskGauge.lean	193	section_hypothesis	include hcycle
+strict	openai-math/lean	ComparatorChallenges/CharacterVarietiesAllSeamsSupport.json	OAI/AlgebraicGeometry/CharacterVarieties/Foundation/PatchCycles.lean	381	section_hypothesis	include hd in
+strict	openai-math/lean	ComparatorChallenges/CharacterVarietiesAllSeamsSupport.json	OAI/AlgebraicGeometry/CharacterVarieties/Foundation/PatchCycles.lean	436	section_hypothesis	include hm ru in
+strict	openai-math/lean	ComparatorChallenges/CharacterVarietiesAllSeamsSupport.json	OAI/AlgebraicGeometry/CharacterVarieties/Foundation/PatchCycles.lean	490	section_hypothesis	include hm rq in
+strict	openai-math/lean	ComparatorChallenges/CharacterVarietiesAllSeamsSupport.json	OAI/AlgebraicGeometry/CharacterVarieties/Foundation/RoutedFamilies.lean	28	section_hypothesis	include route in
+strict	openai-math/lean	ComparatorChallenges/CharacterVarietiesAllSeamsSupport.json	OAI/AlgebraicGeometry/CharacterVarieties/Foundation/RoutedFamilies.lean	48	section_hypothesis	include route in
+strict	openai-math/lean	ComparatorChallenges/CharacterVarietiesAllSeamsSupport.json	OAI/AlgebraicGeometry/CharacterVarieties/Foundation/RoutedFamilies.lean	63	section_hypothesis	include route in
+strict	openai-math/lean	ComparatorChallenges/CharacterVarietiesAllSeamsSupport.json	OAI/AlgebraicGeometry/CharacterVarieties/Foundation/RoutedFamilies.lean	155	section_hypothesis	include hd in
+strict	openai-math/lean	ComparatorChallenges/CharacterVarietiesAllSeamsSupport.json	OAI/AlgebraicGeometry/CharacterVarieties/Foundation/RoutedFamilies.lean	166	section_hypothesis	include route in
+strict	openai-math/lean	ComparatorChallenges/CharacterVarietiesAllSeamsSupport.json	OAI/AlgebraicGeometry/CharacterVarieties/Foundation/RoutedFamilies.lean	303	section_hypothesis	include hd in
+strict	openai-math/lean	ComparatorChallenges/CharacterVarietiesAllSeamsSupport.json	OAI/AlgebraicGeometry/CharacterVarieties/Foundation/RoutedFamilies.lean	312	section_hypothesis	include route in
+strict	openai-math/lean	ComparatorChallenges/CharacterVarietiesAllSeamsSupport.json	OAI/AlgebraicGeometry/CharacterVarieties/Foundation/RoutedFamilies.lean	418	section_hypothesis	include route in
+strict	openai-math/lean	ComparatorChallenges/CharacterVarietiesAllSeamsSupport.json	OAI/AlgebraicGeometry/CharacterVarieties/Foundation/RoutedFamilies.lean	425	section_hypothesis	include route in
+strict	openai-math/lean	ComparatorChallenges/CharacterVarietiesAllSeamsSupport.json	OAI/AlgebraicGeometry/CharacterVarieties/Foundation/SplitFlags.lean	240	section_hypothesis	include h in
+strict	openai-math/lean	ComparatorChallenges/CharacterVarietiesAllSeamsSupport.json	OAI/AlgebraicGeometry/CharacterVarieties/Foundation/SplitFlags.lean	290	section_hypothesis	include h in
+strict	openai-math/lean	ComparatorChallenges/CharacterVarietiesAllSeamsSupport.json	OAI/AlgebraicGeometry/CharacterVarieties/Foundation/SplitFlags.lean	309	section_hypothesis	include h in
+strict	openai-math/lean	ComparatorChallenges/CharacterVarietiesAllSeamsSupport.json	OAI/AlgebraicGeometry/CharacterVarieties/Foundation/SplitFlags.lean	341	section_hypothesis	include h in
+strict	openai-math/lean	ComparatorChallenges/CharacterVarietiesAllSeamsSupport.json	OAI/AlgebraicGeometry/CharacterVarieties/Frames/BandBases.lean	67	section_hypothesis	include h in
+strict	openai-math/lean	ComparatorChallenges/CharacterVarietiesAllSeamsSupport.json	OAI/AlgebraicGeometry/CharacterVarieties/Seams/BoundaryWords.lean	104	section_hypothesis	include hs hq hold in
+strict	openai-math/lean	ComparatorChallenges/CharacterVarietiesAllSeamsSupport.json	OAI/AlgebraicGeometry/CharacterVarieties/Seams/BoundaryWords.lean	113	section_hypothesis	include hs hq hold hstep hlast in
+strict	openai-math/lean	ComparatorChallenges/CharacterVarietiesAllSeamsSupport.json	OAI/AlgebraicGeometry/CharacterVarieties/Seams/BoundaryWords.lean	152	section_hypothesis	include hs hq hno in
+strict	openai-math/lean	ComparatorChallenges/CharacterVarietiesAllSeamsSupport.json	OAI/AlgebraicGeometry/CharacterVarieties/Seams/BoundaryWords.lean	294	section_hypothesis	include he in
+strict	openai-math/lean	ComparatorChallenges/CharacterVarietiesAllSeamsSupport.json	OAI/AlgebraicGeometry/CharacterVarieties/Seams/CutWords.lean	319	section_hypothesis	include hb
+strict	openai-math/lean	ComparatorChallenges/CharacterVarietiesAllSeamsSupport.json	OAI/AlgebraicGeometry/CharacterVarieties/Seams/Handles.lean	75	section_hypothesis	include hb
+strict	openai-math/lean	ComparatorChallenges/CharacterVarietiesAllSeamsSupport.json	OAI/AlgebraicGeometry/CharacterVarieties/Seams/InverseSolution.lean	50	section_hypothesis	include hb
+strict	openai-math/lean	ComparatorChallenges/CharacterVarietiesAllSeamsSupport.json	OAI/AlgebraicGeometry/CharacterVarieties/Seams/InverseSolution.lean	141	section_hypothesis	include hb
+strict	openai-math/lean	ComparatorChallenges/CharacterVarietiesAllSeamsSupport.json	OAI/AlgebraicGeometry/CharacterVarieties/Seams/InverseSolution.lean	224	section_hypothesis	include hb
+strict	openai-math/lean	ComparatorChallenges/CharacterVarietiesAllSeamsSupport.json	OAI/AlgebraicGeometry/CharacterVarieties/Seams/InverseSolution.lean	334	section_hypothesis	include hb
+strict	openai-math/lean	ComparatorChallenges/CharacterVarietiesAllSeamsSupport.json	OAI/AlgebraicGeometry/CharacterVarieties/Seams/MarkedSurface.lean	241	section_hypothesis	include hb in
+strict	openai-math/lean	ComparatorChallenges/HodgeConjectureCMAbelianVarieties/main.json	ComparatorChallenges/HodgeConjectureCMAbelianVarieties/HodgeConjecture/Definitions/AlgebraicGeometry/Cycle/Component/SmoothSupportCoclassSection.lean	41	section_hypothesis	include hx in
+strict	openai-math/lean	ComparatorChallenges/HodgeConjectureCMAbelianVarieties/main.json	ComparatorChallenges/HodgeConjectureCMAbelianVarieties/HodgeConjecture/Definitions/AlgebraicGeometry/Cycle/Component/SmoothSupportCoclassSection.lean	47	section_hypothesis	include X hx in
+strict	openai-math/lean	ComparatorChallenges/HodgeConjectureCMAbelianVarieties/main.json	ComparatorChallenges/HodgeConjectureCMAbelianVarieties/HodgeConjecture/Definitions/AlgebraicGeometry/Cycle/Component/SmoothSupportPurity.lean	49	section_hypothesis	include hx in
+strict	openai-math/lean	ComparatorChallenges/HodgeConjectureCMAbelianVarieties/main.json	ComparatorChallenges/HodgeConjectureCMAbelianVarieties/HodgeConjecture/Definitions/AlgebraicGeometry/Cycle/Component/SmoothSupportPurity.lean	88	section_hypothesis	include hx in
+strict	openai-math/lean	ComparatorChallenges/HodgeConjectureCMAbelianVarieties/main.json	ComparatorChallenges/HodgeConjectureCMAbelianVarieties/HodgeConjecture/Definitions/AlgebraicGeometry/Cycle/Component/SmoothSupportPurity.lean	159	section_hypothesis	include hx in
+strict	openai-math/lean	ComparatorChallenges/HodgeConjectureCMAbelianVarieties/main.json	ComparatorChallenges/HodgeConjectureCMAbelianVarieties/HodgeConjecture/Definitions/AlgebraicGeometry/Cycle/Component/SupportExtension.lean	39	section_hypothesis	include hx in
+strict	openai-math/lean	ComparatorChallenges/HodgeConjectureCMAbelianVarieties/main.json	ComparatorChallenges/HodgeConjectureCMAbelianVarieties/HodgeConjecture/Definitions/AlgebraicGeometry/Cycle/Component/SupportExtension.lean	71	section_hypothesis	include hx in
+strict	openai-math/lean	ComparatorChallenges/HodgeConjectureCMAbelianVarieties/main.json	ComparatorChallenges/HodgeConjectureCMAbelianVarieties/HodgeConjecture/Definitions/AlgebraicGeometry/Cycle/Component/SupportExtension.lean	88	section_hypothesis	include hx in
+strict	openai-math/lean	ComparatorChallenges/HodgeConjectureCMAbelianVarieties/main.json	ComparatorChallenges/HodgeConjectureCMAbelianVarieties/HodgeConjecture/Definitions/AlgebraicGeometry/Cycle/Component/SupportExtension.lean	105	section_hypothesis	include hx in
+strict	openai-math/lean	ComparatorChallenges/HodgeConjectureCMAbelianVarieties/main.json	ComparatorChallenges/HodgeConjectureCMAbelianVarieties/HodgeConjecture/Definitions/AlgebraicGeometry/Cycle/Component/SupportExtension.lean	161	section_hypothesis	include hx in
+strict	openai-math/lean	ComparatorChallenges/HodgeConjectureCMAbelianVarieties/main.json	ComparatorChallenges/HodgeConjectureCMAbelianVarieties/HodgeConjecture/Definitions/AlgebraicTopology/Support/CohomologyFlasqueModel.lean	114	section_hypothesis	include hK in
+strict	openai-math/lean	ComparatorChallenges/HodgeConjectureCMAbelianVarieties/main.json	ComparatorChallenges/HodgeConjectureCMAbelianVarieties/HodgeConjecture/Lemmas/AlgebraicGeometry/Cycle/Component/ClosedPointDimension.lean	65	section_hypothesis	include k
+strict	openai-math/lean	ComparatorChallenges/HodgeConjectureCMAbelianVarieties/main.json	ComparatorChallenges/HodgeConjectureCMAbelianVarieties/HodgeConjecture/Lemmas/AlgebraicGeometry/Cycle/Local/LocalHomology.lean	53	section_hypothesis	include hzV in
+strict	openai-math/lean	ComparatorChallenges/HodgeConjectureCMAbelianVarieties/main.json	ComparatorChallenges/HodgeConjectureCMAbelianVarieties/HodgeConjecture/Lemmas/AlgebraicGeometry/Stratification/LocalSupportVanishing.lean	43	section_hypothesis	include hx in
+strict	openai-math/lean	ComparatorChallenges/HodgeConjectureCMAbelianVarieties/main.json	ComparatorChallenges/HodgeConjectureCMAbelianVarieties/HodgeConjecture/Lemmas/AlgebraicGeometry/Stratification/LocalSupportVanishing.lean	95	section_hypothesis	include hx in
+strict	openai-math/lean	ComparatorChallenges/HodgeConjectureCMAbelianVarieties/main.json	ComparatorChallenges/HodgeConjectureCMAbelianVarieties/HodgeConjecture/Lemmas/AlgebraicGeometry/Stratification/LocalSupportVanishing.lean	139	section_hypothesis	include hx in
+strict	openai-math/lean	ComparatorChallenges/HodgeConjectureCMAbelianVarieties/main.json	ComparatorChallenges/HodgeConjectureCMAbelianVarieties/HodgeConjecture/Lemmas/AlgebraicTopology/LocalHomology/FlattenedSupport.lean	37	section_hypothesis	include hx
+strict	openai-math/lean	ComparatorChallenges/HodgeConjectureCMAbelianVarieties/main.json	ComparatorChallenges/HodgeConjectureCMAbelianVarieties/HodgeConjecture/Lemmas/AlgebraicTopology/LocalHomology/FlattenedSupport.lean	58	section_hypothesis	include hx
+strict	openai-math/lean	ComparatorChallenges/HodgeConjectureCMAbelianVarieties/main.json	ComparatorChallenges/HodgeConjectureCMAbelianVarieties/HodgeConjecture/Lemmas/AlgebraicTopology/LocalHomology/FlattenedSupport.lean	120	section_hypothesis	include hS h0
+strict	openai-math/lean	ComparatorChallenges/HodgeConjectureCMAbelianVarieties/main.json	ComparatorChallenges/HodgeConjectureCMAbelianVarieties/HodgeConjecture/Lemmas/AlgebraicTopology/LocalHomology/FlattenedSupport.lean	207	section_hypothesis	include hx
+strict	openai-math/lean	ComparatorChallenges/HodgeConjectureCMAbelianVarieties/main.json	ComparatorChallenges/HodgeConjectureCMAbelianVarieties/HodgeConjecture/Lemmas/AlgebraicTopology/LocalHomology/FlattenedSupport.lean	226	section_hypothesis	include hS h0
+strict	openai-math/lean	ComparatorChallenges/HodgeConjectureCMAbelianVarieties/main.json	ComparatorChallenges/HodgeConjectureCMAbelianVarieties/HodgeConjecture/Lemmas/AlgebraicTopology/LocalHomology/HolomorphicNormalTransition.lean	74	section_hypothesis	include ha hplane in
+strict	openai-math/lean	ComparatorChallenges/HodgeConjectureCMAbelianVarieties/main.json	ComparatorChallenges/HodgeConjectureCMAbelianVarieties/HodgeConjecture/Lemmas/AlgebraicTopology/LocalHomology/HolomorphicNormalTransition.lean	78	section_hypothesis	include ha hplane he in
+strict	openai-math/lean	ComparatorChallenges/HodgeConjectureCMAbelianVarieties/main.json	ComparatorChallenges/HodgeConjectureCMAbelianVarieties/HodgeConjecture/Lemmas/AlgebraicTopology/LocalHomology/HolomorphicNormalTransition.lean	86	section_hypothesis	include ha hplane hei in
+strict	openai-math/lean	ComparatorChallenges/HodgeConjectureCMAbelianVarieties/main.json	ComparatorChallenges/HodgeConjectureCMAbelianVarieties/HodgeConjecture/Lemmas/AlgebraicTopology/LocalHomology/HolomorphicNormalTransition.lean	102	section_hypothesis	include ha he hei in
+strict	openai-math/lean	ComparatorChallenges/HodgeConjectureCMAbelianVarieties/main.json	ComparatorChallenges/HodgeConjectureCMAbelianVarieties/HodgeConjecture/Lemmas/AlgebraicTopology/LocalHomology/HolomorphicNormalTransition.lean	110	section_hypothesis	include ha he hei in
+strict	openai-math/lean	ComparatorChallenges/HodgeConjectureCMAbelianVarieties/main.json	ComparatorChallenges/HodgeConjectureCMAbelianVarieties/HodgeConjecture/Lemmas/AlgebraicTopology/LocalHomology/HolomorphicNormalTransition.lean	175	section_hypothesis	include ha hplane in
+strict	openai-math/lean	ComparatorChallenges/HodgeConjectureCMAbelianVarieties/main.json	ComparatorChallenges/HodgeConjectureCMAbelianVarieties/HodgeConjecture/Lemmas/AlgebraicTopology/LocalHomology/HolomorphicNormalTransition.lean	185	section_hypothesis	include ha hplane he hei in
+strict	openai-math/lean	ComparatorChallenges/HodgeConjectureCMAbelianVarieties/main.json	ComparatorChallenges/HodgeConjectureCMAbelianVarieties/HodgeConjecture/Lemmas/AlgebraicTopology/LocalHomology/NormalProjectionCoclass.lean	128	section_hypothesis	include h0 in
+strict	openai-math/lean	ComparatorChallenges/HodgeConjectureCMAbelianVarieties/main.json	ComparatorChallenges/HodgeConjectureCMAbelianVarieties/HodgeConjecture/Lemmas/AlgebraicTopology/LocalHomology/NormalProjectionOverlap.lean	36	section_hypothesis	include ha hp ht hti in
+strict	openai-math/lean	ComparatorChallenges/HodgeConjectureCMAbelianVarieties/main.json	ComparatorChallenges/HodgeConjectureCMAbelianVarieties/HodgeConjecture/Lemmas/AlgebraicTopology/LocalHomology/NormalProjectionOverlap.lean	128	section_hypothesis	include hS hS' in
+strict	openai-math/lean	ComparatorChallenges/HodgeConjectureCMAbelianVarieties/main.json	ComparatorChallenges/HodgeConjectureCMAbelianVarieties/HodgeConjecture/Lemmas/AlgebraicTopology/LocalHomology/NormalProjectionOverlap.lean	138	section_hypothesis	include h0 in
+strict	openai-math/lean	ComparatorChallenges/HodgeConjectureCMAbelianVarieties/main.json	ComparatorChallenges/HodgeConjectureCMAbelianVarieties/HodgeConjecture/Lemmas/AlgebraicTopology/LocalHomology/NormalProjectionOverlap.lean	202	section_hypothesis	include hx h0 in
+strict	openai-math/lean	ComparatorChallenges/HodgeConjectureCMAbelianVarieties/main.json	ComparatorChallenges/HodgeConjectureCMAbelianVarieties/HodgeConjecture/Lemmas/AlgebraicTopology/Support/FiniteFiltrationVanishing.lean	108	section_hypothesis	include h in
+strict	openai-math/lean	ComparatorChallenges/HodgeConjectureCMAbelianVarieties/main.json	ComparatorChallenges/HodgeConjectureCMAbelianVarieties/HodgeConjecture/Lemmas/RingTheory/TranscendenceDegreeKrullDimension.lean	102	section_hypothesis	include k in
+strict	openai-math/lean	ComparatorChallenges/NavierStokesVelocity.json	ComparatorChallenges/NavierStokesVelocity.lean	406	section_hypothesis	include hb in
+strict	openai-math/lean	ComparatorChallenges/NavierStokesVelocity.json	ComparatorChallenges/NavierStokesVelocity.lean	411	section_hypothesis	include hb in
+no_config	anthropic-formal-math/3sum-apsp	comparator-endstatement.json	Challenge/EndStatement.lean	59	sorry	sorry
+no_config	anthropic-formal-math/3sum-apsp	comparator-endstatement.json	Challenge/EndStatement.lean	64	sorry	sorry
+no_config	anthropic-formal-math/3sum-apsp	comparator-endstatement.json	Challenge/EndStatement.lean	69	sorry	sorry
+no_config	anthropic-formal-math/3sum-apsp	comparator-endstatement.json	Challenge/EndStatement.lean	74	sorry	sorry
+no_config	anthropic-formal-math/3sum-apsp	comparator-endstatement.json	Challenge/EndStatement.lean	80	sorry	sorry
+no_config	anthropic-formal-math/3sum-apsp	comparator-paperstatements.json	Challenge/PaperStatements.lean	23	sorry	theorem eq_1 : Eq_1 := by sorry
+no_config	anthropic-formal-math/3sum-apsp	comparator-paperstatements.json	Challenge/PaperStatements.lean	24	sorry	theorem lemma_6 : Lemma_6 := by sorry
+no_config	anthropic-formal-math/3sum-apsp	comparator-paperstatements.json	Challenge/PaperStatements.lean	25	sorry	theorem figure_3 : Figure_3 := by sorry
+no_config	anthropic-formal-math/3sum-apsp	comparator-paperstatements.json	Challenge/PaperStatements.lean	26	sorry	theorem lemma_7 : Lemma_7 := by sorry
+no_config	anthropic-formal-math/3sum-apsp	comparator-paperstatements.json	Challenge/PaperStatements.lean	27	sorry	theorem lemma_8 : Lemma_8 := by sorry
+no_config	anthropic-formal-math/3sum-apsp	comparator-paperstatements.json	Challenge/PaperStatements.lean	28	sorry	theorem figure_4 : Figure_4 := by sorry
+no_config	anthropic-formal-math/3sum-apsp	comparator-paperstatements.json	Challenge/PaperStatements.lean	29	sorry	theorem lemma_9 : Lemma_9 := by sorry
+no_config	anthropic-formal-math/3sum-apsp	comparator-paperstatements.json	Challenge/PaperStatements.lean	30	sorry	theorem lemma_10 : Lemma_10 := by sorry
+no_config	anthropic-formal-math/3sum-apsp	comparator-paperstatements.json	Challenge/PaperStatements.lean	31	sorry	theorem sec2_card_contributing_of_order : Sec2_card_contributing_of_order := by sorry
+no_config	anthropic-formal-math/3sum-apsp	comparator-paperstatements.json	Challenge/PaperStatements.lean	32	sorry	theorem sec2_card_outStr_of_leaf : Sec2_card_outStr_of_leaf := by sorry
+no_config	anthropic-formal-math/3sum-apsp	comparator-paperstatements.json	Challenge/PaperStatements.lean	33	sorry	theorem eq_5_ratio : Eq_5_ratio := by sorry
+no_config	anthropic-formal-math/3sum-apsp	comparator-paperstatements.json	Challenge/PaperStatements.lean	34	sorry	theorem eq_5_bound : Eq_5_bound := by sorry
+no_config	anthropic-formal-math/3sum-apsp	comparator-paperstatements.json	Challenge/PaperStatements.lean	35	sorry	theorem eq_5 : Eq_5 := by sorry
+no_config	anthropic-formal-math/3sum-apsp	comparator-paperstatements.json	Challenge/PaperStatements.lean	36	sorry	theorem figure_6 : Figure_6 := by sorry
+no_config	anthropic-formal-math/3sum-apsp	comparator-paperstatements.json	Challenge/PaperStatements.lean	37	sorry	theorem lemma_11 : Lemma_11 := by sorry
+no_config	anthropic-formal-math/3sum-apsp	comparator-paperstatements.json	Challenge/PaperStatements.lean	38	sorry	theorem eq_6 : Eq_6 := by sorry
+no_config	anthropic-formal-math/3sum-apsp	comparator-paperstatements.json	Challenge/PaperStatements.lean	42	sorry	theorem theorem_17_hashing_sum_sq_le : Theorem_17_hashing_sum_sq_le := by sorry
+no_config	anthropic-formal-math/3sum-apsp	comparator-paperstatements.json	Challenge/PaperStatements.lean	43	sorry	theorem theorem_17_write_cost : Theorem_17_write_cost := by sorry
+no_config	anthropic-formal-math/3sum-apsp	comparator-paperstatements.json	Challenge/PaperStatements.lean	44	sorry	theorem theorem_17_scanOrder_exists : Theorem_17_scanOrder_exists := by sorry
+no_config	anthropic-formal-math/3sum-apsp	comparator-paperstatements.json	Challenge/PaperStatements.lean	45	sorry	theorem theorem_17 : Theorem_17 := by sorry
+no_config	anthropic-formal-math/3sum-apsp	comparator-paperstatements.json	Challenge/PaperStatements.lean	46	sorry	theorem remark_18_block : Remark_18_block := by sorry
+no_config	anthropic-formal-math/3sum-apsp	comparator-paperstatements.json	Challenge/PaperStatements.lean	47	sorry	theorem remark_20_balance : Remark_20_balance := by sorry
+no_config	anthropic-formal-math/3sum-apsp	comparator-paperstatements.json	Challenge/PaperStatements.lean	48	sorry	theorem remark_20_brute_force : Remark_20_brute_force := by sorry
+no_config	anthropic-formal-math/3sum-apsp	comparator-paperstatements.json	Challenge/PaperStatements.lean	49	sorry	theorem theorem_21b_repeated_squaring : Theorem_21b_repeated_squaring := by sorry
+no_config	anthropic-formal-math/3sum-apsp	comparator-paperstatements.json	Challenge/PaperStatements.lean	50	sorry	theorem theorem_21b_entries_bounded : Theorem_21b_entries_bounded := by sorry
+no_config	anthropic-formal-math/3sum-apsp	comparator-paperstatements.json	Challenge/PaperStatements.lean	51	sorry	theorem theorem_21b_log_factors : Theorem_21b_log_factors := by sorry
+no_config	anthropic-formal-math/3sum-apsp	comparator-paperstatements.json	Challenge/PaperStatements.lean	52	sorry	theorem theorem_21b_negative_to_exact : Theorem_21b_negative_to_exact := by sorry
+no_config	anthropic-formal-math/3sum-apsp	comparator-paperstatements.json	Challenge/PaperStatements.lean	53	sorry	theorem theorem_21a_convolution_to_exact : Theorem_21a_convolution_to_exact := by sorry
+no_config	anthropic-formal-math/3sum-apsp	comparator-paperstatements.json	Challenge/PaperStatements.lean	54	sorry	theorem theorem_21a_compose : Theorem_21a_compose := by sorry
+no_config	anthropic-formal-math/3sum-apsp	comparator-paperstatements.json	Challenge/PaperStatements.lean	55	sorry	theorem theorem_21a_threeSum_to_convolution : Theorem_21a_threeSum_to_convolution := by sorry
+no_config	anthropic-formal-math/3sum-apsp	comparator-paperstatements.json	Challenge/PaperStatements.lean	56	sorry	theorem theorem_21a_threeSum_to_exact : Theorem_21a_threeSum_to_exact := by sorry
+no_config	anthropic-formal-math/3sum-apsp	comparator-paperstatements.json	Challenge/PaperStatements.lean	60	sorry	theorem lemma_27 : Lemma_27 := by sorry
+no_config	anthropic-formal-math/3sum-apsp	comparator-paperstatements.json	Challenge/PaperStatements.lean	61	sorry	theorem lemma_28_leaves : Lemma_28_leaves := by sorry
+no_config	anthropic-formal-math/3sum-apsp	comparator-paperstatements.json	Challenge/PaperStatements.lean	62	sorry	theorem lemma_28_unique : Lemma_28_unique := by sorry
+no_config	anthropic-formal-math/3sum-apsp	comparator-paperstatements.json	Challenge/PaperStatements.lean	63	sorry	theorem lemma_28 : Lemma_28 := by sorry
+no_config	anthropic-formal-math/3sum-apsp	comparator-paperstatements.json	Challenge/PaperStatements.lean	64	sorry	theorem lemma_28_counts : Lemma_28_counts := by sorry
+no_config	anthropic-formal-math/3sum-apsp	comparator-paperstatements.json	Challenge/PaperStatements.lean	65	sorry	theorem lemma_28_boxes : Lemma_28_boxes := by sorry
+no_config	anthropic-formal-math/3sum-apsp	comparator-paperstatements.json	Challenge/PaperStatements.lean	66	sorry	theorem figure_10_counts : Figure_10_counts := by sorry
+no_config	anthropic-formal-math/3sum-apsp	comparator-paperstatements.json	Challenge/PaperStatements.lean	67	sorry	theorem figure_10_rows : Figure_10_rows := by sorry
+no_config	anthropic-formal-math/3sum-apsp	comparator-paperstatements.json	Challenge/PaperStatements.lean	68	sorry	theorem figure_10_Vof : Figure_10_Vof := by sorry
+no_config	anthropic-formal-math/3sum-apsp	comparator-paperstatements.json	Challenge/PaperStatements.lean	69	sorry	theorem lemma_29_count : Lemma_29_count := by sorry
+no_config	anthropic-formal-math/3sum-apsp	comparator-paperstatements.json	Challenge/PaperStatements.lean	70	sorry	theorem lemma_29_values : Lemma_29_values := by sorry
+no_config	anthropic-formal-math/3sum-apsp	comparator-paperstatements.json	Challenge/PaperStatements.lean	71	sorry	theorem lemma_29_split : Lemma_29_split := by sorry
+no_config	anthropic-formal-math/3sum-apsp	comparator-paperstatements.json	Challenge/PaperStatements.lean	72	sorry	theorem sec4_rho_lt_one : Sec4_rho_lt_one := by sorry
+no_config	anthropic-formal-math/3sum-apsp	comparator-paperstatements.json	Challenge/PaperStatements.lean	73	sorry	theorem eq_7_ratio : Eq_7_ratio := by sorry
+no_config	anthropic-formal-math/3sum-apsp	comparator-paperstatements.json	Challenge/PaperStatements.lean	74	sorry	theorem eq_7 : Eq_7 := by sorry
+no_config	anthropic-formal-math/3sum-apsp	comparator-paperstatements.json	Challenge/PaperStatements.lean	75	sorry	theorem eq_10_corollary_26 : Eq_10_corollary_26 := by sorry
+no_config	anthropic-formal-math/3sum-apsp	comparator-paperstatements.json	Challenge/PaperStatements.lean	76	sorry	theorem eq_10 : Eq_10 := by sorry
+no_config	anthropic-formal-math/3sum-apsp	comparator-paperstatements.json	Challenge/PaperStatements.lean	77	sorry	theorem eq_11_iff : Eq_11_iff := by sorry
+no_config	anthropic-formal-math/3sum-apsp	comparator-paperstatements.json	Challenge/PaperStatements.lean	78	sorry	theorem corollary_31_gamma_pos : Corollary_31_gamma_pos := by sorry
+no_config	anthropic-formal-math/3sum-apsp	comparator-paperstatements.json	Challenge/PaperStatements.lean	79	sorry	theorem sec4_Rc_strictAntiOn : Sec4_Rc_strictAntiOn := by sorry
+no_config	anthropic-formal-math/3sum-apsp	comparator-paperstatements.json	Challenge/PaperStatements.lean	80	sorry	theorem sec4_Rc_zero_tendsto : Sec4_Rc_zero_tendsto := by sorry
+no_config	anthropic-formal-math/3sum-apsp	comparator-paperstatements.json	Challenge/PaperStatements.lean	81	sorry	theorem sec4_epsStar_numeric : Sec4_epsStar_numeric := by sorry
+no_config	anthropic-formal-math/3sum-apsp	comparator-paperstatements.json	Challenge/PaperStatements.lean	82	sorry	theorem sec4_Rc_lt_epsStar : Sec4_Rc_lt_epsStar := by sorry
+no_config	anthropic-formal-math/3sum-apsp	comparator-paperstatements.json	Challenge/PaperStatements.lean	83	sorry	theorem corollary_32_saving : Corollary_32_saving := by sorry
+no_config	anthropic-formal-math/3sum-apsp	comparator-paperstatements.json	Challenge/PaperStatements.lean	84	sorry	theorem table_2_query_valid : Table_2_query_valid := by sorry
+no_config	anthropic-formal-math/3sum-apsp	comparator-paperstatements.json	Challenge/PaperStatements.lean	85	sorry	theorem table_2_ninth_valid : Table_2_ninth_valid := by sorry
+no_config	anthropic-formal-math/3sum-apsp	comparator-paperstatements.json	Challenge/PaperStatements.lean	86	sorry	theorem table_2_density_valid : Table_2_density_valid := by sorry
+no_config	anthropic-formal-math/3sum-apsp	comparator-paperstatements.json	Challenge/PaperStatements.lean	87	sorry	theorem table_2_c40 : Table_2_c40 := by sorry
+no_config	anthropic-formal-math/3sum-apsp	comparator-paperstatements.json	Challenge/PaperStatements.lean	88	sorry	theorem table_2_c21 : Table_2_c21 := by sorry
+no_config	anthropic-formal-math/3sum-apsp	comparator-paperstatements.json	Challenge/PaperStatements.lean	89	sorry	theorem table_2_c19 : Table_2_c19 := by sorry
+no_config	anthropic-formal-math/3sum-apsp	comparator-paperstatements.json	Challenge/PaperStatements.lean	90	sorry	theorem table_2_c15 : Table_2_c15 := by sorry
+no_config	anthropic-formal-math/3sum-apsp	comparator-paperstatements.json	Challenge/PaperStatements.lean	91	sorry	theorem table_2_c12 : Table_2_c12 := by sorry
+no_config	anthropic-formal-math/3sum-apsp	comparator-paperstatements.json	Challenge/PaperStatements.lean	92	sorry	theorem table_2_c10_5 : Table_2_c10_5 := by sorry
+no_config	anthropic-formal-math/3sum-apsp	comparator-paperstatements.json	Challenge/PaperStatements.lean	93	sorry	theorem table_2_larger_c : Table_2_larger_c := by sorry
+no_config	anthropic-formal-math/3sum-apsp	comparator-paperstatements.json	Challenge/PaperStatements.lean	94	sorry	theorem table_1_section_2_column : Table_1_section_2_column := by sorry
+no_config	anthropic-formal-math/3sum-apsp	comparator-paperstatements.json	Challenge/PaperStatements.lean	95	sorry	theorem corollary_26_W : Corollary_26_W := by sorry
+no_config	anthropic-formal-math/3sum-apsp	comparator-paperstatements.json	Challenge/PaperStatements.lean	99	sorry	theorem theorem_34_blocks : Theorem_34_blocks := by sorry
+no_config	anthropic-formal-math/3sum-apsp	comparator-paperstatements.json	Challenge/PaperStatements.lean	100	sorry	theorem theorem_34_entries : Theorem_34_entries := by sorry
+no_config	anthropic-formal-math/3sum-apsp	comparator-paperstatements.json	Challenge/PaperStatements.lean	101	sorry	theorem theorem_34_total : Theorem_34_total := by sorry
+no_config	anthropic-formal-math/3sum-apsp	comparator-paperstatements.json	Challenge/PaperStatements.lean	102	sorry	theorem theorem_34_absorb : Theorem_34_absorb := by sorry
+no_config	anthropic-formal-math/3sum-apsp	comparator-paperstatements.json	Challenge/PaperStatements.lean	103	sorry	theorem lemma_36a_exact_triangle : Lemma_36a_exact_triangle := by sorry
+no_config	anthropic-formal-math/3sum-apsp	comparator-paperstatements.json	Challenge/PaperStatements.lean	104	sorry	theorem lemma_36a_min_plus_below : Lemma_36a_min_plus_below := by sorry
+no_config	anthropic-formal-math/3sum-apsp	comparator-paperstatements.json	Challenge/PaperStatements.lean	105	sorry	theorem lemma_36a_min_plus_successor : Lemma_36a_min_plus_successor := by sorry
+no_config	anthropic-formal-math/3sum-apsp	comparator-paperstatements.json	Challenge/PaperStatements.lean	106	sorry	theorem lemma_36a_min_plus_blocks : Lemma_36a_min_plus_blocks := by sorry
+no_config	anthropic-formal-math/3sum-apsp	comparator-paperstatements.json	Challenge/PaperStatements.lean	107	sorry	theorem lemma_36a_count : Lemma_36a_count := by sorry
+no_config	anthropic-formal-math/3sum-apsp	comparator-paperstatements.json	Challenge/PaperStatements.lean	108	sorry	theorem lemma_36a_valid : Lemma_36a_valid := by sorry
+no_config	anthropic-formal-math/3sum-apsp	comparator-paperstatements.json	Challenge/PaperStatements.lean	109	sorry	theorem lemma_36a_colors : Lemma_36a_colors := by sorry
+no_config	anthropic-formal-math/3sum-apsp	comparator-paperstatements.json	Challenge/PaperStatements.lean	110	sorry	theorem lemma_36a_pairs : Lemma_36a_pairs := by sorry
+no_config	anthropic-formal-math/3sum-apsp	comparator-paperstatements.json	Challenge/PaperStatements.lean	111	sorry	theorem lemma_36a_subtractions : Lemma_36a_subtractions := by sorry
+no_config	anthropic-formal-math/3sum-apsp	comparator-paperstatements.json	Challenge/PaperStatements.lean	112	sorry	theorem lemma_36b_count : Lemma_36b_count := by sorry
+no_config	anthropic-formal-math/3sum-apsp	comparator-paperstatements.json	Challenge/PaperStatements.lean	113	sorry	theorem lemma_36b_lists : Lemma_36b_lists := by sorry
+no_config	anthropic-formal-math/3sum-apsp	comparator-paperstatements.json	Challenge/PaperStatements.lean	114	sorry	theorem lemma_36b_subtractions : Lemma_36b_subtractions := by sorry
+no_config	anthropic-formal-math/3sum-apsp	comparator-paperstatements.json	Challenge/PaperStatements.lean	115	sorry	theorem lemma_37_order_exists : Lemma_37_order_exists := by sorry
+no_config	anthropic-formal-math/3sum-apsp	comparator-paperstatements.json	Challenge/PaperStatements.lean	116	sorry	theorem lemma_37_index_exists : Lemma_37_index_exists := by sorry
+no_config	anthropic-formal-math/3sum-apsp	comparator-paperstatements.json	Challenge/PaperStatements.lean	117	sorry	theorem lemma_37 : Lemma_37 := by sorry
+no_config	anthropic-formal-math/3sum-apsp	comparator-paperstatements.json	Challenge/PaperStatements.lean	118	sorry	theorem lemma_37_enumerated : Lemma_37_enumerated := by sorry
+no_config	anthropic-formal-math/3sum-apsp	comparator-paperstatements.json	Challenge/PaperStatements.lean	119	sorry	theorem corollary_38_bound : Corollary_38_bound := by sorry
+no_config	anthropic-formal-math/3sum-apsp	comparator-paperstatements.json	Challenge/PaperStatements.lean	120	sorry	theorem corollary_38_correct : Corollary_38_correct := by sorry
+no_config	anthropic-formal-math/3sum-apsp	comparator-paperstatements.json	Challenge/PaperStatements.lean	121	sorry	theorem theorem_35_d : Theorem_35_d := by sorry
+no_config	anthropic-formal-math/3sum-apsp	comparator-paperstatements.json	Challenge/PaperStatements.lean	122	sorry	theorem theorem_35_counting_call : Theorem_35_counting_call := by sorry
+no_config	anthropic-formal-math/3sum-apsp	comparator-paperstatements.json	Challenge/PaperStatements.lean	123	sorry	theorem theorem_35_forming_lists : Theorem_35_forming_lists := by sorry
+no_config	anthropic-formal-math/3sum-apsp	comparator-paperstatements.json	Challenge/PaperStatements.lean	124	sorry	theorem theorem_35_min_plus_total : Theorem_35_min_plus_total := by sorry
+no_config	anthropic-formal-math/3sum-apsp	comparator-paperstatements.json	Challenge/PaperStatements.lean	125	sorry	theorem theorem_35_further_time : Theorem_35_further_time := by sorry
+no_config	anthropic-formal-math/3sum-apsp	comparator-paperstatements.json	Challenge/PaperStatements.lean	126	sorry	theorem theorem_35_three_sum_count : Theorem_35_three_sum_count := by sorry
+no_config	anthropic-formal-math/3sum-apsp	comparator-paperstatements.json	Challenge/PaperStatements.lean	127	sorry	theorem theorem_35_three_sum_total : Theorem_35_three_sum_total := by sorry
+no_config	anthropic-formal-math/3sum-apsp	comparator-paperstatements.json	Challenge/PaperStatements.lean	128	sorry	theorem theorem_35_one_run : Theorem_35_one_run := by sorry
+no_config	anthropic-formal-math/3sum-apsp	comparator-paperstatements.json	Challenge/PaperStatements.lean	129	sorry	theorem theorem_35_restarts : Theorem_35_restarts := by sorry
+no_config	anthropic-formal-math/3sum-apsp	comparator-paperstatements.json	Challenge/PaperStatements.lean	133	sorry	theorem agreement_exactTriangle : Agreement_exactTriangle := by sorry
+no_config	anthropic-formal-math/3sum-apsp	comparator-paperstatements.json	Challenge/PaperStatements.lean	134	sorry	theorem agreement_minPlusProduct : Agreement_minPlusProduct := by sorry
+no_config	anthropic-formal-math/3sum-apsp	comparator-paperstatements.json	Challenge/PaperStatements.lean	135	sorry	theorem agreement_apsp_noNegativeCycle : Agreement_apsp_noNegativeCycle := by sorry
+no_config	anthropic-formal-math/3sum-apsp	comparator-paperstatements.json	Challenge/PaperStatements.lean	136	sorry	theorem agreement_apsp_output : Agreement_apsp_output := by sorry
+no_config	anthropic-formal-math/3sum-apsp	comparator-paperstatements.json	Challenge/PaperStatements.lean	137	sorry	theorem agreement_rowByRow : Agreement_rowByRow := by sorry
+no_config	anthropic-formal-math/3sum-apsp	comparator-paperstatements.json	Challenge/PaperStatements.lean	138	sorry	theorem agreement_cliqueWeight : Agreement_cliqueWeight := by sorry
+no_config	anthropic-formal-math/3sum-apsp	comparator-paperstatements.json	Challenge/PaperStatements.lean	139	sorry	theorem agreement_solves : Agreement_solves := by sorry
+no_config	anthropic-formal-math/3sum-apsp	comparator-paperstatements.json	Challenge/PaperStatements.lean	140	sorry	theorem agreement_bigO : Agreement_bigO := by sorry
+no_config	anthropic-formal-math/3sum-apsp	comparator-paperstatements.json	Challenge/PaperStatements.lean	141	sorry	theorem agreement_solvedInTime : Agreement_solvedInTime := by sorry
+no_config	anthropic-formal-math/3sum-apsp	comparator-paperstatements.json	Challenge/PaperStatements.lean	162	sorry	sorry
+no_config	anthropic-formal-math/3sum-apsp	comparator-paperstatements.json	Challenge/PaperStatements.lean	166	sorry	sorry
+no_config	anthropic-formal-math/3sum-apsp	comparator-paperstatements.json	Challenge/PaperStatements.lean	170	sorry	sorry
+no_config	anthropic-formal-math/3sum-apsp	comparator-paperstatements.json	Challenge/PaperStatements.lean	174	sorry	sorry
+no_config	anthropic-formal-math/3sum-apsp	comparator-paperstatements.json	Challenge/PaperStatements.lean	178	sorry	sorry
+no_config	anthropic-formal-math/3sum-apsp	comparator-paperstatements.json	Challenge/PaperStatements.lean	182	sorry	sorry
+no_config	anthropic-formal-math/3sum-apsp	comparator-paperstatements.json	Challenge/PaperStatements.lean	187	sorry	sorry
+no_config	anthropic-formal-math/3sum-apsp	comparator-paperstatements.json	Challenge/PaperStatements.lean	191	sorry	sorry
+no_config	anthropic-formal-math/3sum-apsp	comparator-paperstatements.json	Challenge/PaperStatements.lean	195	sorry	sorry
+no_config	anthropic-formal-math/3sum-apsp	comparator-paperstatements.json	Challenge/PaperStatements.lean	199	sorry	sorry
+no_config	anthropic-formal-math/3sum-apsp	comparator-paperstatements.json	Challenge/PaperStatements.lean	203	sorry	sorry
+no_config	anthropic-formal-math/3sum-apsp	comparator-paperstatements.json	Challenge/PaperStatements.lean	207	sorry	sorry
+no_config	anthropic-formal-math/3sum-apsp	comparator-paperstatements.json	Challenge/PaperStatements.lean	211	sorry	sorry
+no_config	anthropic-formal-math/3sum-apsp	comparator-paperstatements.json	Challenge/PaperStatements.lean	215	sorry	sorry
+no_config	anthropic-formal-math/3sum-apsp	comparator-paperstatements.json	Challenge/PaperStatements.lean	219	sorry	sorry
+no_config	anthropic-formal-math/3sum-apsp	comparator-paperstatements.json	Challenge/PaperStatements.lean	223	sorry	sorry
+no_config	anthropic-formal-math/3sum-apsp	comparator-paperstatements.json	Challenge/PaperStatements.lean	227	sorry	sorry
+no_config	anthropic-formal-math/3sum-apsp	comparator-paperstatements.json	Challenge/PaperStatements.lean	231	sorry	sorry
+no_config	anthropic-formal-math/3sum-apsp	comparator-paperstatements.json	Challenge/PaperStatements.lean	236	sorry	sorry
+no_config	anthropic-formal-math/3sum-apsp	comparator-paperstatements.json	Challenge/PaperStatements.lean	242	sorry	sorry
+no_config	anthropic-formal-math/3sum-apsp	comparator-paperstatements.json	Challenge/PaperStatements.lean	246	sorry	sorry
+no_config	anthropic-formal-math/3sum-apsp	comparator-paperstatements.json	Challenge/PaperStatements.lean	250	sorry	sorry
+no_config	anthropic-formal-math/3sum-apsp	comparator-paperstatements.json	Challenge/PaperStatements.lean	254	sorry	sorry
+no_config	anthropic-formal-math/3sum-apsp	comparator-paperstatements.json	Challenge/PaperStatements.lean	258	sorry	sorry
+no_config	anthropic-formal-math/3sum-apsp	comparator-paperstatements.json	Challenge/PaperStatements.lean	262	sorry	sorry
+no_config	anthropic-formal-math/eth	comparator.json	Challenge.lean	13	sorry	sorry
+no_config	anthropic-formal-math/eth	comparator.json	Challenge.lean	17	sorry	sorry
+no_config	anthropic-formal-math/isp-hilbert-spaces	comparator.json	Challenge.lean	16	sorry	sorry
+no_config	anthropic-formal-math/isp-hilbert-spaces	comparator.json	Challenge.lean	19	sorry	sorry
+no_config	anthropic-formal-math/isp-hilbert-spaces	comparator.json	Challenge.lean	22	sorry	sorry
+no_config	anthropic-formal-math/lattices	comparator-machine.json	Challenge/Machine.lean	32	sorry	(C * (x.length + S + y.length + 1) ^ 2) := by sorry
+no_config	anthropic-formal-math/lattices	comparator-machine.json	Challenge/Machine.lean	37	sorry	TM2.Outputs A x y (C * (x.length + T + 1) ^ 4) (C * (x.length + T + 1) ^ 2) := by sorry
+no_config	anthropic-formal-math/lattices	comparator-machine.json	Challenge/Machine.lean	44	sorry	theorem polyTimeStr_iff {f : List Bool → List Bool} : Machine.PolyTimeStr f ↔ TM2.PolyTimeStr f := by sorry
+no_config	anthropic-formal-math/lattices	comparator-machine.json	Challenge/Machine.lean	47	sorry	theorem polySpaceStr_iff {f : List Bool → List Bool} : Machine.PolySpaceStr f ↔ TM2.PolySpaceStr f := by sorry
+no_config	anthropic-formal-math/lattices	comparator-machine.json	Challenge/Machine.lean	51	sorry	PolyComputable m f ↔ TM2.PolyTimeStr (strFn m f) := by sorry
+no_config	anthropic-formal-math/lattices	comparator-machine.json	Challenge/Machine.lean	57	sorry	∀ x, C.result .empty (Empty.rec _) [n] (toWords x) (m.eval n) (poly c n) = f n x := by sorry
+no_config	anthropic-formal-math/lattices	comparator-machine.json	Challenge/Machine.lean	74	sorry	theorem mem_P_iff_polyTimeStr : L ∈ Machine.P ↔ Machine.PolyTimeStr fun x => [decide (x ∈ L)] := by sorry
+no_config	anthropic-formal-math/lattices	comparator-machine.json	Challenge/Machine.lean	77	sorry	theorem P_eq : Machine.P = TM2.P := by sorry
+no_config	anthropic-formal-math/lattices	comparator-machine.json	Challenge/Machine.lean	80	sorry	theorem BPP_eq : Machine.BPP = TM2.BPP := by sorry
+no_config	anthropic-formal-math/lattices	comparator-machine.json	Challenge/Machine.lean	84	sorry	theorem mem_PSPACE_iff_polySpaceStr : L ∈ Machine.PSPACE ↔ Machine.PolySpaceStr fun x => [decide (x ∈ L)] := by sorry
+no_config	anthropic-formal-math/lattices	comparator-machine.json	Challenge/Machine.lean	87	sorry	theorem PSPACE_eq : Machine.PSPACE = TM2.PSPACE := by sorry
+no_config	anthropic-formal-math/lattices	comparator-machine.json	Challenge/Machine.lean	92	sorry	∀ x, 2 / 3 ≤ Machine.outProb P (poly c x.length) x (verdictBit L x) := by sorry
+no_config	anthropic-formal-math/lattices	comparator-machine.json	Challenge/Machine.lean	95	sorry	theorem BQP_eq : Machine.BQP = TM2.BQP := by sorry
+no_config	anthropic-formal-math/lattices	comparator-machine.json	Challenge/Machine.lean	99	sorry	Machine.P = TM2.P ∧ Machine.BPP = TM2.BPP ∧ Machine.PSPACE = TM2.PSPACE ∧ Machine.BQP = TM2.BQP := by sorry
+no_config	anthropic-formal-math/lattices	comparator-machine.json	Challenge/Machine.lean	102	sorry	theorem startsWithOne_mem_P : ({x | x.head? = some true} : Language Bool) ∈ Machine.P := by sorry
+no_config	anthropic-formal-math/lattices	comparator-machine.json	Challenge/Machine.lean	107	sorry	theorem polyTime_eq_two_thirds (half : 1 / 2 < p) (one : p < 1) : PolyTime k p = PolyTime k (2 / 3) := by sorry
+no_config	anthropic-formal-math/lattices	comparator-machine.json	Challenge/Machine.lean	111	sorry	SolvedBy k (fun n => 1 - 1 / (poly e n : ℕ)) (decision L) := by sorry
+no_config	anthropic-formal-math/lattices	comparator-machine.json	Challenge/Machine.lean	116	sorry	theorem P_subset_BPP : Machine.P ⊆ Machine.BPP := by sorry
+no_config	anthropic-formal-math/lattices	comparator-machine.json	Challenge/Machine.lean	119	sorry	theorem BPP_subset_BQP : Machine.BPP ⊆ Machine.BQP := by sorry
+no_config	anthropic-formal-math/lattices	comparator-machine.json	Challenge/Machine.lean	122	sorry	theorem polyTime_subset_polySpace : PolyTime k p ⊆ PolySpace k p := by sorry
+no_config	anthropic-formal-math/lattices	comparator-machine.json	Challenge/Machine.lean	125	sorry	theorem P_subset_PSPACE : Machine.P ⊆ Machine.PSPACE := by sorry
+no_config	anthropic-formal-math/lattices	comparator-machine.json	Challenge/Machine.lean	140	sorry	theorem polyTime_subset_onAllAnswers : PolyTime k p ⊆ PolyTime k p (.onAllAnswers L) := by sorry
+no_config	anthropic-formal-math/lattices	comparator-machine.json	Challenge/Machine.lean	144	sorry	PolyTime k p (.onAllAnswers L) ⊆ PolyTime k p (.onTrueAnswers L) := by sorry
+no_config	anthropic-formal-math/lattices	comparator-machine.json	Challenge/Machine.lean	147	sorry	theorem polySpace_subset_onAllAnswers : PolySpace k p ⊆ PolySpace k p (.onAllAnswers L) := by sorry
+no_config	anthropic-formal-math/lattices	comparator-machine.json	Challenge/Machine.lean	151	sorry	PolySpace k p (.onAllAnswers L) ⊆ PolySpace k p (.onTrueAnswers L) := by sorry
+no_config	anthropic-formal-math/lattices	comparator-machine.json	Challenge/Machine.lean	156	sorry	theorem relative_P (hL : L ∈ P) : P (.onTrueAnswers L) = P ∧ P (.onAllAnswers L) = P := by sorry
+no_config	anthropic-formal-math/lattices	comparator-machine.json	Challenge/Machine.lean	159	sorry	theorem relative_BPP (hL : L ∈ BPP) : BPP (.onTrueAnswers L) = BPP ∧ BPP (.onAllAnswers L) = BPP := by sorry
+no_config	anthropic-formal-math/lattices	comparator-machine.json	Challenge/Machine.lean	162	sorry	theorem relative_BQP (hL : L ∈ BQP) : BQP (.onTrueAnswers L) = BQP ∧ BQP (.onAllAnswers L) = BQP := by sorry
+no_config	anthropic-formal-math/lattices	comparator-machine.json	Challenge/Machine.lean	166	sorry	PSPACE (.onTrueAnswers L) = PSPACE ∧ PSPACE (.onAllAnswers L) = PSPACE := by sorry
+no_config	anthropic-formal-math/lattices	comparator-machine.json	Challenge/Machine.lean	172	sorry	r.halted ∧ r.space ≤ poly c x.length ∧ r.out = verdictBit K x) : K ∈ PSPACE := by sorry
+no_config	anthropic-formal-math/lattices	comparator-machine.json	Challenge/Machine.lean	177	sorry	theorem iUnion_P_P : ⋃ L ∈ P, P (.onTrueAnswers L) = P := by sorry
+no_config	anthropic-formal-math/lattices	comparator-machine.json	Challenge/Machine.lean	180	sorry	theorem iUnion_BPP_BPP : ⋃ L ∈ BPP, BPP (.onTrueAnswers L) = BPP := by sorry
+no_config	anthropic-formal-math/lattices	comparator-machine.json	Challenge/Machine.lean	183	sorry	theorem iUnion_BQP_BQP : ⋃ L ∈ BQP, BQP (.onTrueAnswers L) = BQP := by sorry
+no_config	anthropic-formal-math/lattices	comparator-machine.json	Challenge/Machine.lean	186	sorry	theorem iUnion_PSPACE_PSPACE : ⋃ L ∈ PSPACE, PSPACE (.onTrueAnswers L) = PSPACE := by sorry
+no_config	anthropic-formal-math/lattices	comparator-machine.json	Challenge/Machine.lean	189	sorry	theorem iUnion_BQP_P : ⋃ L ∈ P, BQP (.onTrueAnswers L) = BQP := by sorry
+no_config	anthropic-formal-math/lattices	comparator-machine.json	Challenge/Machine.lean	195	sorry	Kᶜ ∈ PolyTime k p (.onTrueAnswers L) := by sorry
+no_config	anthropic-formal-math/lattices	comparator-machine.json	Challenge/Machine.lean	199	sorry	Kᶜ ∈ PolyTime k p (.onAllAnswers L) := by sorry
+no_config	anthropic-formal-math/lattices	comparator-machine.json	Challenge/Machine.lean	202	sorry	theorem compl_mem_P (h : K ∈ P) : Kᶜ ∈ P := by sorry
+no_config	anthropic-formal-math/lattices	comparator-machine.json	Challenge/Machine.lean	205	sorry	theorem compl_mem_BPP (h : K ∈ BPP) : Kᶜ ∈ BPP := by sorry
+no_config	anthropic-formal-math/lattices	comparator-machine.json	Challenge/Machine.lean	208	sorry	theorem compl_mem_BQP (h : K ∈ BQP) : Kᶜ ∈ BQP := by sorry
+no_config	anthropic-formal-math/lattices	comparator-machine.json	Challenge/Machine.lean	213	sorry	theorem exists_spelled {w : ℕ} {x : List Bool} (h : x.length < w) : ∃ q : BitVec w, spelled q = x := by sorry
+no_config	anthropic-formal-math/lattices	comparator-machine.json	Challenge/Machine.lean	221	sorry	sorry
+no_config	anthropic-formal-math/lattices	comparator-machine.json	Challenge/Machine.lean	224	sorry	theorem mem_polyTime_onAllAnswers (hp : p ≤ 1) : L ∈ PolyTime k p (.onAllAnswers L) := by sorry
+no_config	anthropic-formal-math/lattices	comparator-machine.json	Challenge/Machine.lean	227	sorry	theorem mem_polySpace_onAllAnswers (hp : p ≤ 1) : L ∈ PolySpace k p (.onAllAnswers L) := by sorry
+no_config	anthropic-formal-math/lattices	comparator-machine.json	Challenge/Machine.lean	234	sorry	(P.run (askArity (poly 1 n)) O (fun _ => member L () []) [n] (poly c n) (inputWords x) 1) = 1 := by sorry
+no_config	anthropic-formal-math/lattices	comparator-machine.json	Challenge/Machine.lean	243	sorry	theorem QCirc.sum_outProb (C : QCirc) (x : List Bool) {m : ℕ} : ∑ y : BitVec m, C.outProb x y = 1 := by sorry
+no_config	anthropic-formal-math/lattices	comparator-machine.json	Challenge/Machine.lean	246	sorry	theorem TM2.Uniform.size_le {C : ℕ → QCirc} (h : TM2.Uniform C) : ∃ c, ∀ n, (C n).size ≤ poly c n := by sorry
+no_config	anthropic-formal-math/lattices	comparator-machine.json	Challenge/Machine.lean	256	sorry	∀ y : BitVec (m.eval x.length), Machine.outProb P T x y ≤ (C (2 ^ k + x.length)).outProb x y := by sorry
+no_config	anthropic-formal-math/lattices	comparator-machine.json	Challenge/Machine.lean	261	sorry	Machine.outProb P (poly c x.length) x y = (C x.length).outProb x y := by sorry
+no_config	anthropic-formal-math/lattices	comparator-machine.json	Challenge/Machine.lean	270	sorry	(x ∈ yes → 2 / 3 ≤ (C x.length).prob x true) ∧ (x ∈ no → (C x.length).prob x true ≤ 1 / 3) := by sorry
+no_config	anthropic-formal-math/lattices	comparator-machine.json	Challenge/Machine.lean	287	sorry	∀ r ∈ P.run ar O R ps T input m, r.space ≤ r.cost := by sorry
+no_config	anthropic-formal-math/lattices	comparator-machine.json	Challenge/Machine.lean	291	sorry	∀ r ∈ P.run ar O R ps T input m, r.halted → r.depth = ⊤ ∨ r.depth ≤ (r.cost * D : ℕ) := by sorry
+no_config	anthropic-formal-math/lattices	comparator-machine.json	Challenge/Machine.lean	295	sorry	∀ r ∈ P.run ar O R ps T input m, r.halted → r.depth = 0 := by sorry
+no_config	anthropic-formal-math/lattices	comparator-machine.json	Challenge/Machine.lean	298	sorry	theorem qubitsWithin_zero_of_classical (hP : P.classical) : P.QubitsWithin ar ps 0 := by sorry
+no_config	anthropic-formal-math/lattices	comparator-machine.json	Challenge/Machine.lean	302	sorry	onQubits g.mat q ∈ Matrix.unitaryGroup (BitVec n) ℂ := by sorry
+no_config	anthropic-formal-math/lattices	comparator-machine.json	Challenge/Machine.lean	306	sorry	((P.run ar O R ps T input m).map (·.weight)).sum ≤ 1 := by sorry
+no_config	anthropic-formal-math/lattices	comparator-machine.json	Challenge/Machine.lean	314	sorry	∑ o, callCost ar o * r.calls (.inl o) + ∑ o, callCost ar.sub o * r.calls (.inr o) ≤ r.cost := by sorry
+no_config	anthropic-formal-math/lattices	comparator-machine.json	Challenge/Machine.lean	318	sorry	((P.run ar O R ps B.time input m).map (·.weight)).sum = 1 := by sorry
+no_config	anthropic-formal-math/lattices	comparator-machine.json	Challenge/Machine.lean	321	sorry	theorem qubitsWithin_space (h : P.Uses ar ps B counted) : P.QubitsWithin ar ps B.space := by sorry
+no_config	anthropic-formal-math/lattices	comparator-machine.json	Challenge/Machine.lean	325	sorry	P.Uses ar ps { B with qubits := B.time, space := B.time, queries := B.time } counted := by sorry
+no_config	anthropic-formal-math/lattices	comparator-machine.json	Challenge/Machine.lean	340	sorry	(c.1.C.guest (c.1.C.aregs a) (c.1.C.aregs fr.ℓ) (c.1.C.aregs fr.lv)) B.time := by sorry
+no_config	anthropic-formal-math/lattices	comparator-machine.json	Challenge/Machine.lean	345	sorry	c.1.a.prog.at? c.1.a.pc ≠ some (.call (.text wid emb (.cons (.jmp 0) .nil) h hq fr) a) := by sorry
+no_config	anthropic-formal-math/lattices	comparator-machine.json	Challenge/Machine.lean	355	sorry	∀ x, (H.plug A).result .empty (Empty.rec _) [n] (toWords x) (m.eval n) (poly d n) = f n x := by sorry
+no_config	anthropic-formal-math/lattices	comparator-paper1.json	Challenge/Paper1.lean	15	sorry	theorem QL.P01.theorem_1_1 : _root_.QL.P01.Theorem_1_1 := by sorry
+no_config	anthropic-formal-math/lattices	comparator-paper1.json	Challenge/Paper1.lean	18	sorry	theorem QL.P01.theorem_1_4a : _root_.QL.P01.Theorem_1_4a := by sorry
+no_config	anthropic-formal-math/lattices	comparator-paper1.json	Challenge/Paper1.lean	22	sorry	theorem QL.P01.theorem_1_4b : _root_.QL.P01.Theorem_1_4b := by sorry
+no_config	anthropic-formal-math/lattices	comparator-paper1.json	Challenge/Paper1.lean	25	sorry	theorem QL.P01.theorem_1_4c : _root_.QL.P01.Theorem_1_4c := by sorry
+no_config	anthropic-formal-math/lattices	comparator-paper1.json	Challenge/Paper1.lean	28	sorry	theorem QL.P01.theorem_1_4d : _root_.QL.P01.Theorem_1_4d := by sorry
+no_config	anthropic-formal-math/lattices	comparator-paper1.json	Challenge/Paper1.lean	32	sorry	theorem QL.P01.corollary_1_5 : _root_.QL.P01.Corollary_1_5 := by sorry
+no_config	anthropic-formal-math/lattices	comparator-paper1.json	Challenge/Paper1.lean	37	sorry	theorem QL.P01.remark_1_6b : _root_.QL.P01.Remark_1_6b := by sorry
+no_config	anthropic-formal-math/lattices	comparator-paper1.json	Challenge/Paper1.lean	40	sorry	theorem QL.P01.theorem_A : _root_.QL.P01.Theorem_A := by sorry
+no_config	anthropic-formal-math/lattices	comparator-paper1.json	Challenge/Paper1.lean	43	sorry	theorem QL.P01.gaussianOraclesExist : _root_.QL.P01.GaussianOraclesExist := by sorry
+no_config	anthropic-formal-math/lattices	comparator-paper1.json	Challenge/Paper1.lean	47	sorry	theorem QL.P01.corollary_9_9 : _root_.QL.P01.Corollary_9_9 := by sorry
+no_config	anthropic-formal-math/lattices	comparator-paper1.json	Challenge/Paper1.lean	51	sorry	theorem QL.P01.corollary_24_8 : _root_.QL.P01.Corollary_24_8 := by sorry
+no_config	anthropic-formal-math/lattices	comparator-paper1.json	Challenge/Paper1.lean	55	sorry	theorem QL.P01.corollary_24_9 : _root_.QL.P01.Corollary_24_9 := by sorry
+no_config	anthropic-formal-math/lattices	comparator-paper1.json	Challenge/Paper1.lean	59	sorry	theorem QL.P01.theorem_Ba : _root_.QL.P01.Theorem_Ba := by sorry
+no_config	anthropic-formal-math/lattices	comparator-paper1.json	Challenge/Paper1.lean	62	sorry	theorem QL.P01.theorem_Bb : _root_.QL.P01.Theorem_Bb := by sorry
+no_config	anthropic-formal-math/lattices	comparator-paper1.json	Challenge/Paper1.lean	65	sorry	theorem QL.P01.theorem_Bc : _root_.QL.P01.Theorem_Bc := by sorry
+no_config	anthropic-formal-math/lattices	comparator-paper1.json	Challenge/Paper1.lean	68	sorry	theorem QL.P01.theorem_Bd : _root_.QL.P01.Theorem_Bd := by sorry
+no_config	anthropic-formal-math/lattices	comparator-paper1.json	Challenge/Paper1.lean	73	sorry	theorem QL.P01.theorem_9_1 : _root_.QL.P01.Theorem_9_1 := by sorry
+no_config	anthropic-formal-math/lattices	comparator-paper1.json	Challenge/Paper1.lean	84	sorry	theorem QL.P01.theorem_C : _root_.QL.P01.Theorem_C := by sorry
+no_config	anthropic-formal-math/lattices	comparator-paper1.json	Challenge/Paper1.lean	88	sorry	theorem QL.P01.theorem_C_invertible : _root_.QL.P01.Theorem_C_invertible := by sorry
+no_config	anthropic-formal-math/lattices	comparator-paper1.json	Challenge/Paper1.lean	93	sorry	theorem QL.P01.theorem_Da : _root_.QL.P01.Theorem_Da := by sorry
+no_config	anthropic-formal-math/lattices	comparator-paper1.json	Challenge/Paper1.lean	96	sorry	theorem QL.P01.theorem_Db : _root_.QL.P01.Theorem_Db := by sorry
+no_config	anthropic-formal-math/lattices	comparator-paper1.json	Challenge/Paper1.lean	102	sorry	theorem QL.P01.theorem_D_NTRU : _root_.QL.P01.Theorem_D_NTRU := by sorry
+no_config	anthropic-formal-math/lattices	comparator-paper1.json	Challenge/Paper1.lean	105	sorry	theorem QL.P01.abstract_smallRanks : _root_.QL.P01.Abstract_smallRanks := by sorry
+no_config	anthropic-formal-math/lattices	comparator-paper1.json	Challenge/Paper1.lean	109	sorry	theorem QL.P01.abstract_allNoiseRates : _root_.QL.P01.Abstract_allNoiseRates := by sorry
+no_config	anthropic-formal-math/lattices	comparator-paper1.json	Challenge/Paper1.lean	114	sorry	theorem QL.P01.abstract_densestSubmodule : _root_.QL.P01.Abstract_densestSubmodule := by sorry
+no_config	anthropic-formal-math/lattices	comparator-paper1.json	Challenge/Paper1.lean	119	sorry	theorem QL.P01.abstract_moduleLWE : _root_.QL.P01.Abstract_moduleLWE := by sorry
+no_config	anthropic-formal-math/lattices	comparator-paper1.json	Challenge/Paper1.lean	123	sorry	theorem QL.P01.abstract_moduleSIS : _root_.QL.P01.Abstract_moduleSIS := by sorry
+no_config	anthropic-formal-math/lattices	comparator-paper1.json	Challenge/Paper1.lean	128	sorry	theorem QL.P01.theorem_10_1 : _root_.QL.P01.Theorem_10_1 := by sorry
+no_config	anthropic-formal-math/lattices	comparator-paper1.json	Challenge/Paper1.lean	132	sorry	theorem QL.P01.corollary_11_4c : _root_.QL.P01.Corollary_11_4c := by sorry
+no_config	anthropic-formal-math/lattices	comparator-paper1.json	Challenge/Paper1.lean	135	sorry	theorem QL.P01.exists_filtrationOracle : _root_.QL.P01.FiltrationOraclesExist := by sorry
+no_config	anthropic-formal-math/lattices	comparator-paper1.json	Challenge/Paper1.lean	142	sorry	theorem QL.P01.statement_listDecoding : _root_.QL.P01.Statement_listDecoding := by sorry
+no_config	anthropic-formal-math/lattices	comparator-paper1.json	Challenge/Paper1.lean	148	sorry	theorem QL.P01.corollary_12_2 : _root_.QL.P01.Corollary_12_2 := by sorry
+no_config	anthropic-formal-math/lattices	comparator-paper1.json	Challenge/Paper1.lean	154	sorry	theorem QL.P01.proposition_13_5a : _root_.QL.P01.Proposition_13_5a := by sorry
+no_config	anthropic-formal-math/lattices	comparator-paper1.json	Challenge/Paper1.lean	159	sorry	theorem QL.P01.proposition_13_5b : _root_.QL.P01.Proposition_13_5b := by sorry
+no_config	anthropic-formal-math/lattices	comparator-paper1.json	Challenge/Paper1.lean	169	sorry	theorem QL.P01.theorem_14_1 : _root_.QL.P01.Theorem_14_1 := by sorry
+no_config	anthropic-formal-math/lattices	comparator-paper1.json	Challenge/Paper1.lean	174	sorry	theorem QL.P01.theorem_25_1a : _root_.QL.P01.Theorem_25_1a := by sorry
+no_config	anthropic-formal-math/lattices	comparator-paper1.json	Challenge/Paper1.lean	178	sorry	theorem QL.P01.theorem_25_1b : _root_.QL.P01.Theorem_25_1b := by sorry
+no_config	anthropic-formal-math/lattices	comparator-paper1.json	Challenge/Paper1.lean	181	sorry	theorem QL.P01.corollary_15_14 : _root_.QL.P01.Corollary_15_14 := by sorry
+no_config	anthropic-formal-math/lattices	comparator-paper1.json	Challenge/Paper1.lean	189	sorry	theorem QL.P01.remark_24_10a : _root_.QL.P01.Remark_24_10a := by sorry
+no_config	anthropic-formal-math/lattices	comparator-paper1.json	Challenge/Paper1.lean	194	sorry	theorem QL.P01.corollary_25_17 : _root_.QL.P01.Corollary_25_17 := by sorry
+no_config	anthropic-formal-math/lattices	comparator-paper1.json	Challenge/Paper1.lean	198	sorry	theorem QL.P01.theorem_26_1a : _root_.QL.P01.Theorem_26_1a := by sorry
+no_config	anthropic-formal-math/lattices	comparator-paper1.json	Challenge/Paper1.lean	204	sorry	theorem QL.P01.theorem_26_1b : _root_.QL.P01.Theorem_26_1b := by sorry
+no_config	anthropic-formal-math/lattices	comparator-paper1.json	Challenge/Paper1.lean	207	sorry	theorem QL.P01.elementaryGatesExist : _root_.QL.P01.ElementaryGatesExist := by sorry
+no_config	anthropic-formal-math/lattices	comparator-paper1.json	Challenge/Paper1.lean	214	sorry	theorem QL.P01.theorem_26_3 : _root_.QL.P01.Theorem_26_3 := by sorry
+no_config	anthropic-formal-math/lattices	comparator-paper1.json	Challenge/Paper1.lean	219	sorry	theorem QL.P01.abstract_ideals : _root_.QL.P01.Abstract_ideals := by sorry
+no_config	anthropic-formal-math/lattices	comparator-paper1.json	Challenge/Paper1.lean	223	sorry	theorem QL.P01.proposition_30_5 : _root_.QL.P01.Proposition_30_5 := by sorry
+no_config	anthropic-formal-math/lattices	comparator-paper1.json	Challenge/Paper1.lean	228	sorry	theorem QL.P01.proposition_30_6 : _root_.QL.P01.Proposition_30_6 := by sorry
+no_config	anthropic-formal-math/lattices	comparator-paper1.json	Challenge/Paper1.lean	233	sorry	theorem QL.P01.theorem_31_1 : _root_.QL.P01.Theorem_31_1 := by sorry
+no_config	anthropic-formal-math/lattices	comparator-paper1.json	Challenge/Paper1.lean	237	sorry	theorem QL.P01.theorem_31_2a : _root_.QL.P01.Theorem_31_2a := by sorry
+no_config	anthropic-formal-math/lattices	comparator-paper1.json	Challenge/Paper1.lean	240	sorry	theorem QL.P01.theorem_31_2b : _root_.QL.P01.Theorem_31_2b := by sorry
+no_config	anthropic-formal-math/lattices	comparator-paper1.json	Challenge/Paper1.lean	244	sorry	theorem QL.P01.theorem_31_4 : _root_.QL.P01.Theorem_31_4 := by sorry
+no_config	anthropic-formal-math/lattices	comparator-paper1.json	Challenge/Paper1.lean	248	sorry	theorem QL.P01.theorem_31_5 : _root_.QL.P01.Theorem_31_5 := by sorry
+no_config	anthropic-formal-math/lattices	comparator-paper1.json	Challenge/Paper1.lean	253	sorry	theorem QL.P01.abstract_moduleIsometries : _root_.QL.P01.Abstract_moduleIsometries := by sorry
+no_config	anthropic-formal-math/lattices	comparator-paper1.json	Challenge/Paper1.lean	259	sorry	theorem QL.P01.corollary_39_8 : _root_.QL.P01.Corollary_39_8 := by sorry
+no_config	anthropic-formal-math/lattices	comparator-paper1.json	Challenge/Paper1.lean	263	sorry	theorem QL.P01.theorem_31_7a : _root_.QL.P01.Theorem_31_7a := by sorry
+no_config	anthropic-formal-math/lattices	comparator-paper1.json	Challenge/Paper1.lean	266	sorry	theorem QL.P01.theorem_31_7b : _root_.QL.P01.Theorem_31_7b := by sorry
+no_config	anthropic-formal-math/lattices	comparator-paper1.json	Challenge/Paper1.lean	270	sorry	theorem QL.P01.theorem_31_7c : _root_.QL.P01.Theorem_31_7c := by sorry
+no_config	anthropic-formal-math/lattices	comparator-paper1.json	Challenge/Paper1.lean	273	sorry	theorem QL.P01.barnesWallLatticesExist : _root_.QL.P01.BarnesWallLatticesExist := by sorry
+no_config	anthropic-formal-math/lattices	comparator-paper1.json	Challenge/Paper1.lean	277	sorry	theorem QL.P01.abstract_barnesWall : _root_.QL.P01.Abstract_barnesWall := by sorry
+no_config	anthropic-formal-math/lattices	comparator-paper1.json	Challenge/Paper1.lean	280	sorry	theorem QL.P01.theorem_38_3a : _root_.QL.P01.Theorem_38_3a := by sorry
+no_config	anthropic-formal-math/lattices	comparator-paper1.json	Challenge/Paper1.lean	283	sorry	theorem QL.P01.theorem_38_3b : _root_.QL.P01.Theorem_38_3b := by sorry
+no_config	anthropic-formal-math/lattices	comparator-paper1.json	Challenge/Paper1.lean	287	sorry	theorem QL.P01.theorem_38_3c : _root_.QL.P01.Theorem_38_3c := by sorry
+no_config	anthropic-formal-math/lattices	comparator-paper1.json	Challenge/Paper1.lean	291	sorry	theorem QL.P01.theorem_38_3d : _root_.QL.P01.Theorem_38_3d := by sorry
+no_config	anthropic-formal-math/lattices	comparator-paper1.json	Challenge/Paper1.lean	295	sorry	theorem QL.P01.corollary_38_4 : _root_.QL.P01.Corollary_38_4 := by sorry
+no_config	anthropic-formal-math/lattices	comparator-paper1.json	Challenge/Paper1.lean	304	sorry	theorem QL.P01.theorem_38_5 : _root_.QL.P01.Theorem_38_5 := by sorry
+no_config	anthropic-formal-math/lattices	comparator-paper1.json	Challenge/Paper1.lean	309	sorry	theorem QL.P01.abstract_lowerBoundsFail : _root_.QL.P01.Abstract_lowerBoundsFail := by sorry
+no_config	anthropic-formal-math/lattices	comparator-paper1.json	Challenge/Paper1.lean	313	sorry	theorem QL.P01.statement_smallerBounds : _root_.QL.P01.Statement_smallerBounds := by sorry
+no_config	anthropic-formal-math/lattices	comparator-paper1.json	Challenge/Paper1.lean	317	sorry	theorem QL.P01.theorem_40_3a : _root_.QL.P01.Theorem_40_3a := by sorry
+no_config	anthropic-formal-math/lattices	comparator-paper1.json	Challenge/Paper1.lean	322	sorry	theorem QL.P01.theorem_40_3b : _root_.QL.P01.Theorem_40_3b := by sorry
+no_config	anthropic-formal-math/lattices	comparator-paper1.json	Challenge/Paper1.lean	326	sorry	theorem QL.P01.theorem_40_3c : _root_.QL.P01.Theorem_40_3c := by sorry
+no_config	anthropic-formal-math/lattices	comparator-paper1.json	Challenge/Paper1.lean	331	sorry	theorem QL.P01.proposition_42_1 : _root_.QL.P01.Proposition_42_1 := by sorry
+no_config	anthropic-formal-math/lattices	comparator-paper1.json	Challenge/Paper1.lean	335	sorry	theorem QL.P01.corollary_42_4 : _root_.QL.P01.Corollary_42_4 := by sorry
+no_config	anthropic-formal-math/lattices	comparator-paper1.json	Challenge/Paper1.lean	339	sorry	theorem QL.P01.corollary_42_6a : _root_.QL.P01.Corollary_42_6a := by sorry
+no_config	anthropic-formal-math/lattices	comparator-paper1.json	Challenge/Paper1.lean	343	sorry	theorem QL.Minimal.rotation : _root_.QL.Minimal.RotationTheorem := by sorry
+no_config	anthropic-formal-math/lattices	comparator-paper1.json	Challenge/Paper1.lean	347	sorry	theorem QL.Minimal.unitVectorsFromGram : _root_.QL.Minimal.UnitVectorsFromGramTheorem := by sorry
+no_config	anthropic-formal-math/lattices	comparator-paper1.json	Challenge/Paper1.lean	352	sorry	theorem QL.Minimal.moduleSIS_exists : _root_.QL.Minimal.ModuleSISTheorem := by sorry
+no_config	anthropic-formal-math/lattices	comparator-paper1.json	Challenge/Paper1.lean	357	sorry	theorem QL.Minimal.ModuleLWEGeneral.allRanks : _root_.QL.Minimal.ModuleLWEGeneral.AllRanksTheorem := by sorry
+no_config	anthropic-formal-math/lattices	comparator-paper1.json	Challenge/Paper1.lean	362	sorry	theorem QL.Minimal.moduleLWE_exists : _root_.QL.Minimal.ModuleLWETheorem := by sorry
+no_config	anthropic-formal-math/lattices	comparator-paper1.json	Challenge/Paper1.lean	367	sorry	theorem QL.Minimal.MLDSALike.keyRecoveryInFamilies : _root_.QL.Minimal.MLDSALike.KeyRecoveryInFamiliesTheorem := by sorry
+no_config	anthropic-formal-math/lattices	comparator-paper1.json	Challenge/Paper1.lean	372	sorry	theorem QL.Minimal.MLKEMLike.keyRecoveryInFamilies : _root_.QL.Minimal.MLKEMLike.KeyRecoveryInFamiliesTheorem := by sorry
+no_config	anthropic-formal-math/lattices	comparator-paper1.json	Challenge/Paper1.lean	377	sorry	theorem QL.Minimal.MLKEMLike.messageRecoveryInFamilies : _root_.QL.Minimal.MLKEMLike.MessageRecoveryInFamiliesTheorem := by sorry
+no_config	anthropic-formal-math/lattices	comparator-paper1.json	Challenge/Paper1.lean	381	sorry	theorem QL.P01.proposition_2_1 : _root_.QL.P01.Proposition_2_1 := by sorry
+no_config	anthropic-formal-math/lattices	comparator-paper1.json	Challenge/Paper1.lean	382	sorry	theorem QL.P01.proposition_2_3 : _root_.QL.P01.Proposition_2_3 := by sorry
+no_config	anthropic-formal-math/lattices	comparator-paper1.json	Challenge/Paper1.lean	383	sorry	theorem QL.P01.theorem_3_5 : _root_.QL.P01.Theorem_3_5 := by sorry
+no_config	anthropic-formal-math/lattices	comparator-paper1.json	Challenge/Paper1.lean	384	sorry	theorem QL.P01.proposition_3_8 : _root_.QL.P01.Proposition_3_8 := by sorry
+no_config	anthropic-formal-math/lattices	comparator-paper1.json	Challenge/Paper1.lean	385	sorry	theorem QL.P01.theorem_4_11 : _root_.QL.P01.Theorem_4_11 := by sorry
+no_config	anthropic-formal-math/lattices	comparator-paper1.json	Challenge/Paper1.lean	386	sorry	theorem QL.P01.theorem_5_2 : _root_.QL.P01.Theorem_5_2 := by sorry
+no_config	anthropic-formal-math/lattices	comparator-paper1.json	Challenge/Paper1.lean	387	sorry	theorem QL.P01.proposition_6_3 : _root_.QL.P01.Proposition_6_3 := by sorry
+no_config	anthropic-formal-math/lattices	comparator-paper1.json	Challenge/Paper1.lean	388	sorry	theorem QL.P01.proposition_7_3 : _root_.QL.P01.Proposition_7_3 := by sorry
+no_config	anthropic-formal-math/lattices	comparator-paper1.json	Challenge/Paper1.lean	389	sorry	theorem QL.P01.proposition_7_4 : _root_.QL.P01.Proposition_7_4 := by sorry
+no_config	anthropic-formal-math/lattices	comparator-paper1.json	Challenge/Paper1.lean	390	sorry	theorem QL.P01.proposition_7_5 : _root_.QL.P01.Proposition_7_5 := by sorry
+no_config	anthropic-formal-math/lattices	comparator-paper1.json	Challenge/Paper1.lean	391	sorry	theorem QL.P01.section_1_4_iterativeStep : _root_.QL.P01.Section_1_4_iterativeStep := by sorry
+no_config	anthropic-formal-math/lattices	comparator-paper1.json	Challenge/Paper1.lean	392	sorry	theorem QL.P01.statement_countedQubits : _root_.QL.P01.Statement_countedQubits := by sorry
+no_config	anthropic-formal-math/lattices	comparator-paper1.json	Challenge/Paper1.lean	393	sorry	theorem QL.P01.theorem_10_1_detailed : _root_.QL.P01.Theorem_10_1_detailed := by sorry
+no_config	anthropic-formal-math/lattices	comparator-paper1.json	Challenge/Paper1.lean	394	sorry	theorem QL.P01.theorem_10_7 : _root_.QL.P01.Theorem_10_7 := by sorry
+no_config	anthropic-formal-math/lattices	comparator-paper1.json	Challenge/Paper1.lean	395	sorry	theorem QL.P01.corollary_10_8 : _root_.QL.P01.Corollary_10_8 := by sorry
+no_config	anthropic-formal-math/lattices	comparator-paper1.json	Challenge/Paper1.lean	396	sorry	theorem QL.P01.equation_11_1 : _root_.QL.P01.Equation_11_1 := by sorry
+no_config	anthropic-formal-math/lattices	comparator-paper1.json	Challenge/Paper1.lean	397	sorry	theorem QL.P01.proposition_11_11 : _root_.QL.P01.Proposition_11_11 := by sorry
+no_config	anthropic-formal-math/lattices	comparator-paper1.json	Challenge/Paper1.lean	398	sorry	theorem QL.P01.proposition_12_7 : _root_.QL.P01.Proposition_12_7 := by sorry
+no_config	anthropic-formal-math/lattices	comparator-paper1.json	Challenge/Paper1.lean	399	sorry	theorem QL.P01.corollary_9_9_detailed : _root_.QL.P01.Corollary_9_9_detailed := by sorry
+no_config	anthropic-formal-math/lattices	comparator-paper1.json	Challenge/Paper1.lean	400	sorry	theorem QL.P01.corollary_24_8_detailed : _root_.QL.P01.Corollary_24_8_detailed := by sorry
+no_config	anthropic-formal-math/lattices	comparator-paper1.json	Challenge/Paper1.lean	401	sorry	theorem QL.P01.corollary_9_11 : _root_.QL.P01.Corollary_9_11 := by sorry
+no_config	anthropic-formal-math/lattices	comparator-paper1.json	Challenge/Paper1.lean	402	sorry	theorem QL.P01.theorem_11_14 : _root_.QL.P01.Theorem_11_14 := by sorry
+no_config	anthropic-formal-math/lattices	comparator-paper1.json	Challenge/Paper1.lean	403	sorry	theorem QL.P01.corollary_11_15 : _root_.QL.P01.Corollary_11_15 := by sorry
+no_config	anthropic-formal-math/lattices	comparator-paper1.json	Challenge/Paper1.lean	404	sorry	theorem QL.P01.corollary_11_17 : _root_.QL.P01.Corollary_11_17 := by sorry
+no_config	anthropic-formal-math/lattices	comparator-paper1.json	Challenge/Paper1.lean	405	sorry	theorem QL.P01.theorem_Ba_detailed : _root_.QL.P01.Theorem_Ba_detailed := by sorry
+no_config	anthropic-formal-math/lattices	comparator-paper1.json	Challenge/Paper1.lean	406	sorry	theorem QL.P01.corollary_12_2_detailed : _root_.QL.P01.Corollary_12_2_detailed := by sorry
+no_config	anthropic-formal-math/lattices	comparator-paper1.json	Challenge/Paper1.lean	407	sorry	theorem QL.P01.theorem_C_detailed : _root_.QL.P01.Theorem_C_detailed := by sorry
+no_config	anthropic-formal-math/lattices	comparator-paper1.json	Challenge/Paper1.lean	408	sorry	theorem QL.P01.remark_9_2_inequalities : _root_.QL.P01.Remark_9_2_inequalities := by sorry
+no_config	anthropic-formal-math/lattices	comparator-paper1.json	Challenge/Paper1.lean	409	sorry	theorem QL.P01.remark_9_2_probability : _root_.QL.P01.Remark_9_2_probability := by sorry
+no_config	anthropic-formal-math/lattices	comparator-paper1.json	Challenge/Paper1.lean	410	sorry	theorem QL.P01.corollary_12_10 : _root_.QL.P01.Corollary_12_10 := by sorry
+no_config	anthropic-formal-math/lattices	comparator-paper1.json	Challenge/Paper1.lean	411	sorry	theorem QL.P01.lemma_12_13 : _root_.QL.P01.Lemma_12_13 := by sorry
+no_config	anthropic-formal-math/lattices	comparator-paper1.json	Challenge/Paper1.lean	412	sorry	theorem QL.P01.statement_parameterFamilies : _root_.QL.P01.Statement_parameterFamilies := by sorry
+no_config	anthropic-formal-math/lattices	comparator-paper1.json	Challenge/Paper1.lean	413	sorry	theorem QL.P01.statement_parameterSets : _root_.QL.P01.Statement_parameterSets := by sorry
+no_config	anthropic-formal-math/lattices	comparator-paper1.json	Challenge/Paper1.lean	414	sorry	theorem QL.P01.statement_familiesBeyondNormalForm : _root_.QL.P01.Statement_familiesBeyondNormalForm := by sorry
+no_config	anthropic-formal-math/lattices	comparator-paper1.json	Challenge/Paper1.lean	415	sorry	theorem QL.P01.corollary_13_2a : _root_.QL.P01.Corollary_13_2a := by sorry
+no_config	anthropic-formal-math/lattices	comparator-paper1.json	Challenge/Paper1.lean	416	sorry	theorem QL.P01.corollary_13_2b : _root_.QL.P01.Corollary_13_2b := by sorry
+no_config	anthropic-formal-math/lattices	comparator-paper1.json	Challenge/Paper1.lean	417	sorry	theorem QL.P01.proposition_13_5a_detailed : _root_.QL.P01.Proposition_13_5a_detailed := by sorry
+no_config	anthropic-formal-math/lattices	comparator-paper1.json	Challenge/Paper1.lean	418	sorry	theorem QL.P01.corollary_13_6 : _root_.QL.P01.Corollary_13_6 := by sorry
+no_config	anthropic-formal-math/lattices	comparator-paper1.json	Challenge/Paper1.lean	419	sorry	theorem QL.P01.corollary_13_6c : _root_.QL.P01.Corollary_13_6c := by sorry
+no_config	anthropic-formal-math/lattices	comparator-paper1.json	Challenge/Paper1.lean	420	sorry	theorem QL.P01.corollary_13_8 : _root_.QL.P01.Corollary_13_8 := by sorry
+no_config	anthropic-formal-math/lattices	comparator-paper1.json	Challenge/Paper1.lean	421	sorry	theorem QL.P01.theorem_Db_detailed : _root_.QL.P01.Theorem_Db_detailed := by sorry
+no_config	anthropic-formal-math/lattices	comparator-paper1.json	Challenge/Paper1.lean	422	sorry	theorem QL.P01.theorem_D_NTRU_detailed : _root_.QL.P01.Theorem_D_NTRU_detailed := by sorry
+no_config	anthropic-formal-math/lattices	comparator-paper1.json	Challenge/Paper1.lean	423	sorry	theorem QL.P01.abstract_moduleSIS_detailed : _root_.QL.P01.Abstract_moduleSIS_detailed := by sorry
+no_config	anthropic-formal-math/lattices	comparator-paper1.json	Challenge/Paper1.lean	424	sorry	theorem QL.P01.statement_afterEveryHistory : _root_.QL.P01.Statement_afterEveryHistory := by sorry
+no_config	anthropic-formal-math/lattices	comparator-paper1.json	Challenge/Paper1.lean	425	sorry	theorem QL.P01.corollary_10_8_terms : _root_.QL.P01.Corollary_10_8_terms := by sorry
+no_config	anthropic-formal-math/lattices	comparator-paper1.json	Challenge/Paper1.lean	426	sorry	theorem QL.P01.statement_flagSpace : _root_.QL.P01.Statement_flagSpace := by sorry
+no_config	anthropic-formal-math/lattices	comparator-paper1.json	Challenge/Paper1.lean	427	sorry	theorem QL.P01.theorem_15_12 : _root_.QL.P01.Theorem_15_12 := by sorry
+no_config	anthropic-formal-math/lattices	comparator-paper1.json	Challenge/Paper1.lean	428	sorry	theorem QL.P01.proposition_16_6 : _root_.QL.P01.Proposition_16_6 := by sorry
+no_config	anthropic-formal-math/lattices	comparator-paper1.json	Challenge/Paper1.lean	429	sorry	theorem QL.P01.theorem_17_16 : _root_.QL.P01.Theorem_17_16 := by sorry
+no_config	anthropic-formal-math/lattices	comparator-paper1.json	Challenge/Paper1.lean	430	sorry	theorem QL.P01.theorem_20_16 : _root_.QL.P01.Theorem_20_16 := by sorry
+no_config	anthropic-formal-math/lattices	comparator-paper1.json	Challenge/Paper1.lean	431	sorry	theorem QL.P01.theorem_21_2a : _root_.QL.P01.Theorem_21_2a := by sorry
+no_config	anthropic-formal-math/lattices	comparator-paper1.json	Challenge/Paper1.lean	432	sorry	theorem QL.P01.theorem_21_2b : _root_.QL.P01.Theorem_21_2b := by sorry
+no_config	anthropic-formal-math/lattices	comparator-paper1.json	Challenge/Paper1.lean	433	sorry	theorem QL.P01.theorem_21_2c : _root_.QL.P01.Theorem_21_2c := by sorry
+no_config	anthropic-formal-math/lattices	comparator-paper1.json	Challenge/Paper1.lean	434	sorry	theorem QL.P01.proposition_21_14 : _root_.QL.P01.Proposition_21_14 := by sorry
+no_config	anthropic-formal-math/lattices	comparator-paper1.json	Challenge/Paper1.lean	435	sorry	theorem QL.P01.theorem_22_4 : _root_.QL.P01.Theorem_22_4 := by sorry
+no_config	anthropic-formal-math/lattices	comparator-paper1.json	Challenge/Paper1.lean	436	sorry	theorem QL.P01.proposition_23_5 : _root_.QL.P01.Proposition_23_5 := by sorry
+no_config	anthropic-formal-math/lattices	comparator-paper1.json	Challenge/Paper1.lean	437	sorry	theorem QL.P01.theorem_24_5 : _root_.QL.P01.Theorem_24_5 := by sorry
+no_config	anthropic-formal-math/lattices	comparator-paper1.json	Challenge/Paper1.lean	438	sorry	theorem QL.P01.remark_24_10b : _root_.QL.P01.Remark_24_10b := by sorry
+no_config	anthropic-formal-math/lattices	comparator-paper1.json	Challenge/Paper1.lean	439	sorry	theorem QL.P01.theorem_25_1a_detailed : _root_.QL.P01.Theorem_25_1a_detailed := by sorry
+no_config	anthropic-formal-math/lattices	comparator-paper1.json	Challenge/Paper1.lean	440	sorry	theorem QL.P01.statement_after_26_1 : _root_.QL.P01.Statement_after_26_1 := by sorry
+no_config	anthropic-formal-math/lattices	comparator-paper1.json	Challenge/Paper1.lean	441	sorry	theorem QL.P01.theorem_26_1b_detailed : _root_.QL.P01.Theorem_26_1b_detailed := by sorry
+no_config	anthropic-formal-math/lattices	comparator-paper1.json	Challenge/Paper1.lean	442	sorry	theorem QL.P01.theorem_38_3c_detailed : _root_.QL.P01.Theorem_38_3c_detailed := by sorry
+no_config	anthropic-formal-math/lattices	comparator-paper1.json	Challenge/Paper1.lean	443	sorry	theorem QL.P01.remark_26_4 : _root_.QL.P01.Remark_26_4 := by sorry
+no_config	anthropic-formal-math/lattices	comparator-paper1.json	Challenge/Paper1.lean	444	sorry	theorem QL.P01.abstract_ideals_detailed : _root_.QL.P01.Abstract_ideals_detailed := by sorry
+no_config	anthropic-formal-math/lattices	comparator-paper1.json	Challenge/Paper1.lean	445	sorry	theorem QL.P01.remark_26_4_fields : _root_.QL.P01.Remark_26_4_fields := by sorry
+no_config	anthropic-formal-math/lattices	comparator-paper1.json	Challenge/Paper1.lean	446	sorry	theorem QL.P01.remark_26_4b : _root_.QL.P01.Remark_26_4b := by sorry
+no_config	anthropic-formal-math/lattices	comparator-paper1.json	Challenge/Paper1.lean	447	sorry	theorem QL.P01.remark_26_4d : _root_.QL.P01.Remark_26_4d := by sorry
+no_config	anthropic-formal-math/lattices	comparator-paper1.json	Challenge/Paper1.lean	448	sorry	theorem QL.P01.remark_26_4_samples : _root_.QL.P01.Remark_26_4_samples := by sorry
+no_config	anthropic-formal-math/lattices	comparator-paper1.json	Challenge/Paper1.lean	449	sorry	theorem QL.P01.remark_26_4_widths : _root_.QL.P01.Remark_26_4_widths := by sorry
+no_config	anthropic-formal-math/lattices	comparator-paper1.json	Challenge/Paper1.lean	450	sorry	theorem QL.P01.abstract_moduleIsometries_detailed : _root_.QL.P01.Abstract_moduleIsometries_detailed := by sorry
+no_config	anthropic-formal-math/lattices	comparator-paper1.json	Challenge/Paper1.lean	451	sorry	theorem QL.P01.abstract_barnesWall_detailed : _root_.QL.P01.Abstract_barnesWall_detailed := by sorry
+no_config	anthropic-formal-math/lattices	comparator-paper1.json	Challenge/Paper1.lean	452	sorry	theorem QL.P01.abstract_conjecturesImplyBounds : _root_.QL.P01.Abstract_conjecturesImplyBounds := by sorry
+no_config	anthropic-formal-math/lattices	comparator-paper1.json	Challenge/Paper1.lean	453	sorry	theorem QL.P01.statement_searchBoundFails : _root_.QL.P01.Statement_searchBoundFails := by sorry
+no_config	anthropic-formal-math/lattices	comparator-paper1.json	Challenge/Paper1.lean	454	sorry	theorem QL.P01.statement_distinguishingBoundFails : _root_.QL.P01.Statement_distinguishingBoundFails := by sorry
+no_config	anthropic-formal-math/lattices	comparator-paper1.json	Challenge/Paper1.lean	455	sorry	theorem QL.P01.statement_randomCodes : _root_.QL.P01.Statement_randomCodes := by sorry
+no_config	anthropic-formal-math/lattices	comparator-paper1.json	Challenge/Paper1.lean	456	sorry	theorem QL.P01.statement_invariantsAreGenus : _root_.QL.P01.Statement_invariantsAreGenus := by sorry
+no_config	anthropic-formal-math/lattices	comparator-paper1.json	Challenge/Paper1.lean	457	sorry	theorem QL.P01.statement_leastScale : _root_.QL.P01.Statement_leastScale := by sorry
+no_config	anthropic-formal-math/lattices	comparator-paper1.json	Challenge/Paper1.lean	458	sorry	theorem QL.P01.theorem_32_16 : _root_.QL.P01.Theorem_32_16 := by sorry
+no_config	anthropic-formal-math/lattices	comparator-paper1.json	Challenge/Paper1.lean	459	sorry	theorem QL.P01.theorem_32_16_applications : _root_.QL.P01.Theorem_32_16_applications := by sorry
+no_config	anthropic-formal-math/lattices	comparator-paper1.json	Challenge/Paper1.lean	460	sorry	theorem QL.P01.theorem_33_2 : _root_.QL.P01.Theorem_33_2 := by sorry
+no_config	anthropic-formal-math/lattices	comparator-paper1.json	Challenge/Paper1.lean	461	sorry	theorem QL.P01.theorem_33_7 : _root_.QL.P01.Theorem_33_7 := by sorry
+no_config	anthropic-formal-math/lattices	comparator-paper1.json	Challenge/Paper1.lean	462	sorry	theorem QL.P01.lemma_A_1 : _root_.QL.P01.Lemma_A_1 := by sorry
+no_config	anthropic-formal-math/lattices	comparator-paper1.json	Challenge/Paper1.lean	463	sorry	theorem QL.P01.theorem_34_3 : _root_.QL.P01.Theorem_34_3 := by sorry
+no_config	anthropic-formal-math/lattices	comparator-paper1.json	Challenge/Paper1.lean	464	sorry	theorem QL.P01.proposition_35_3 : _root_.QL.P01.Proposition_35_3 := by sorry
+no_config	anthropic-formal-math/lattices	comparator-paper1.json	Challenge/Paper1.lean	465	sorry	theorem QL.P01.proposition_35_3_automorphisms : _root_.QL.P01.Proposition_35_3_automorphisms := by sorry
+no_config	anthropic-formal-math/lattices	comparator-paper1.json	Challenge/Paper1.lean	466	sorry	theorem QL.P01.theorem_36_3 : _root_.QL.P01.Theorem_36_3 := by sorry
+no_config	anthropic-formal-math/lattices	comparator-paper1.json	Challenge/Paper1.lean	467	sorry	theorem QL.P01.corollary_36_5 : _root_.QL.P01.Corollary_36_5 := by sorry
+no_config	anthropic-formal-math/lattices	comparator-paper1.json	Challenge/Paper1.lean	468	sorry	theorem QL.P01.theorem_37_13 : _root_.QL.P01.Theorem_37_13 := by sorry
+no_config	anthropic-formal-math/lattices	comparator-paper1.json	Challenge/Paper1.lean	469	sorry	theorem QL.P01.theorem_37_13_applications : _root_.QL.P01.Theorem_37_13_applications := by sorry
+no_config	anthropic-formal-math/lattices	comparator-paper1.json	Challenge/Paper1.lean	470	sorry	theorem QL.P01.theorem_37_14 : _root_.QL.P01.Theorem_37_14 := by sorry
+no_config	anthropic-formal-math/lattices	comparator-paper1.json	Challenge/Paper1.lean	471	sorry	theorem QL.P01.proposition_38_1a : _root_.QL.P01.Proposition_38_1a := by sorry
+no_config	anthropic-formal-math/lattices	comparator-paper1.json	Challenge/Paper1.lean	472	sorry	theorem QL.P01.proposition_38_1b : _root_.QL.P01.Proposition_38_1b := by sorry
+no_config	anthropic-formal-math/lattices	comparator-paper1.json	Challenge/Paper1.lean	473	sorry	theorem QL.P01.proposition_38_2a : _root_.QL.P01.Proposition_38_2a := by sorry
+no_config	anthropic-formal-math/lattices	comparator-paper1.json	Challenge/Paper1.lean	474	sorry	theorem QL.P01.proposition_38_2b : _root_.QL.P01.Proposition_38_2b := by sorry
+no_config	anthropic-formal-math/lattices	comparator-paper1.json	Challenge/Paper1.lean	475	sorry	theorem QL.P01.proposition_38_2c : _root_.QL.P01.Proposition_38_2c := by sorry
+no_config	anthropic-formal-math/lattices	comparator-paper1.json	Challenge/Paper1.lean	476	sorry	theorem QL.P01.proposition_39_3 : _root_.QL.P01.Proposition_39_3 := by sorry
+no_config	anthropic-formal-math/lattices	comparator-paper1.json	Challenge/Paper1.lean	477	sorry	theorem QL.P01.theorem_39_6 : _root_.QL.P01.Theorem_39_6 := by sorry
+no_config	anthropic-formal-math/lattices	comparator-paper1.json	Challenge/Paper1.lean	478	sorry	theorem QL.P01.theorem_41_3a : _root_.QL.P01.Theorem_41_3a := by sorry
+no_config	anthropic-formal-math/lattices	comparator-paper1.json	Challenge/Paper1.lean	479	sorry	theorem QL.P01.theorem_41_3b : _root_.QL.P01.Theorem_41_3b := by sorry
+no_config	anthropic-formal-math/lattices	comparator-paper1.json	Challenge/Paper1.lean	480	sorry	theorem QL.P01.corollary_41_6 : _root_.QL.P01.Corollary_41_6 := by sorry
+no_config	anthropic-formal-math/lattices	comparator-paper1.json	Challenge/Paper1.lean	481	sorry	theorem QL.P01.remark_42_2 : _root_.QL.P01.Remark_42_2 := by sorry
+no_config	anthropic-formal-math/lattices	comparator-paper1.json	Challenge/Paper1.lean	482	sorry	theorem QL.P01.corollary_42_6b : _root_.QL.P01.Corollary_42_6b := by sorry
+no_config	anthropic-formal-math/lattices	comparator-paper1.json	Challenge/Paper1.lean	483	sorry	theorem QL.Minimal.IntegralLattice.unitVectors : _root_.QL.Minimal.IntegralLattice.UnitVectorsTheorem := by sorry
+no_config	anthropic-formal-math/lattices	comparator-paper1.json	Challenge/Paper1.lean	484	sorry	theorem QL.Minimal.IntegralLattice.summands : _root_.QL.Minimal.IntegralLattice.SummandsTheorem := by sorry
+no_config	anthropic-formal-math/lattices	comparator-papers2to4.json	Challenge/Papers2to4.lean	19	sorry	theorem QL.P02.theorem_A : _root_.QL.P02.Theorem_A := by sorry
+no_config	anthropic-formal-math/lattices	comparator-papers2to4.json	Challenge/Papers2to4.lean	23	sorry	theorem QL.P02.abstract_SIS : _root_.QL.P02.Abstract_SIS := by sorry
+no_config	anthropic-formal-math/lattices	comparator-papers2to4.json	Challenge/Papers2to4.lean	28	sorry	theorem QL.P02.theorem_B : _root_.QL.P02.Theorem_B := by sorry
+no_config	anthropic-formal-math/lattices	comparator-papers2to4.json	Challenge/Papers2to4.lean	32	sorry	theorem QL.P02.abstract_random_lattices : _root_.QL.P02.Abstract_random_lattices := by sorry
+no_config	anthropic-formal-math/lattices	comparator-papers2to4.json	Challenge/Papers2to4.lean	39	sorry	theorem QL.P02.theorem_C : _root_.QL.P02.Theorem_C := by sorry
+no_config	anthropic-formal-math/lattices	comparator-papers2to4.json	Challenge/Papers2to4.lean	43	sorry	theorem QL.P02.abstract_LWE : _root_.QL.P02.Abstract_LWE := by sorry
+no_config	anthropic-formal-math/lattices	comparator-papers2to4.json	Challenge/Papers2to4.lean	49	sorry	theorem QL.P02.corollary_18_2 : _root_.QL.P02.Corollary_18_2 := by sorry
+no_config	anthropic-formal-math/lattices	comparator-papers2to4.json	Challenge/Papers2to4.lean	53	sorry	theorem QL.P02.abstract_GapSVP : _root_.QL.P02.Abstract_GapSVP := by sorry
+no_config	anthropic-formal-math/lattices	comparator-papers2to4.json	Challenge/Papers2to4.lean	57	sorry	theorem QL.P02.statement_minimaFiltrationSolves : _root_.QL.P02.Statement_minimaFiltrationSolves := by sorry
+no_config	anthropic-formal-math/lattices	comparator-papers2to4.json	Challenge/Papers2to4.lean	63	sorry	theorem QL.P02.corollary_9_1ab : _root_.QL.P02.Corollary_9_1ab := by sorry
+no_config	anthropic-formal-math/lattices	comparator-papers2to4.json	Challenge/Papers2to4.lean	69	sorry	theorem QL.P02.corollary_9_1c : _root_.QL.P02.Corollary_9_1c := by sorry
+no_config	anthropic-formal-math/lattices	comparator-papers2to4.json	Challenge/Papers2to4.lean	73	sorry	theorem QL.P02.corollary_9_1_parameters : _root_.QL.P02.Corollary_9_1_parameters := by sorry
+no_config	anthropic-formal-math/lattices	comparator-papers2to4.json	Challenge/Papers2to4.lean	77	sorry	theorem QL.P02.theorem_10_2 : _root_.QL.P02.Theorem_10_2 := by sorry
+no_config	anthropic-formal-math/lattices	comparator-papers2to4.json	Challenge/Papers2to4.lean	80	sorry	theorem QL.P02.theorem_11_1 : _root_.QL.P02.Theorem_11_1 := by sorry
+no_config	anthropic-formal-math/lattices	comparator-papers2to4.json	Challenge/Papers2to4.lean	83	sorry	theorem QL.P02.corollary_11_2 : _root_.QL.P02.Corollary_11_2 := by sorry
+no_config	anthropic-formal-math/lattices	comparator-papers2to4.json	Challenge/Papers2to4.lean	88	sorry	theorem QL.P02.corollary_11_2_parameters : _root_.QL.P02.Corollary_11_2_parameters := by sorry
+no_config	anthropic-formal-math/lattices	comparator-papers2to4.json	Challenge/Papers2to4.lean	94	sorry	theorem QL.P02.proposition_13_5 : _root_.QL.P02.Proposition_13_5 := by sorry
+no_config	anthropic-formal-math/lattices	comparator-papers2to4.json	Challenge/Papers2to4.lean	97	sorry	theorem QL.P02.corollary_16_4 : _root_.QL.P02.Corollary_16_4 := by sorry
+no_config	anthropic-formal-math/lattices	comparator-papers2to4.json	Challenge/Papers2to4.lean	101	sorry	theorem QL.P02.corollary_16_6 : _root_.QL.P02.Corollary_16_6 := by sorry
+no_config	anthropic-formal-math/lattices	comparator-papers2to4.json	Challenge/Papers2to4.lean	105	sorry	theorem QL.P02.theorem_17_2 : _root_.QL.P02.Theorem_17_2 := by sorry
+no_config	anthropic-formal-math/lattices	comparator-papers2to4.json	Challenge/Papers2to4.lean	110	sorry	theorem QL.P02.corollary_17_5 : _root_.QL.P02.Corollary_17_5 := by sorry
+no_config	anthropic-formal-math/lattices	comparator-papers2to4.json	Challenge/Papers2to4.lean	115	sorry	theorem QL.P02.theorem_18_1 : _root_.QL.P02.Theorem_18_1 := by sorry
+no_config	anthropic-formal-math/lattices	comparator-papers2to4.json	Challenge/Papers2to4.lean	120	sorry	theorem QL.P02.proposition_23_1a : _root_.QL.P02.Proposition_23_1a := by sorry
+no_config	anthropic-formal-math/lattices	comparator-papers2to4.json	Challenge/Papers2to4.lean	123	sorry	theorem QL.standardGatesExist : _root_.QL.StandardGatesExist := by sorry
+no_config	anthropic-formal-math/lattices	comparator-papers2to4.json	Challenge/Papers2to4.lean	127	sorry	theorem QL.P02.remark_3_11 : _root_.QL.P02.Remark_3_11 := by sorry
+no_config	anthropic-formal-math/lattices	comparator-papers2to4.json	Challenge/Papers2to4.lean	128	sorry	theorem QL.P02.theorem_A_detailed : _root_.QL.P02.Theorem_A_detailed := by sorry
+no_config	anthropic-formal-math/lattices	comparator-papers2to4.json	Challenge/Papers2to4.lean	129	sorry	theorem QL.P02.abstract_SIS_detailed : _root_.QL.P02.Abstract_SIS_detailed := by sorry
+no_config	anthropic-formal-math/lattices	comparator-papers2to4.json	Challenge/Papers2to4.lean	130	sorry	theorem QL.P02.remark_A : _root_.QL.P02.Remark_A := by sorry
+no_config	anthropic-formal-math/lattices	comparator-papers2to4.json	Challenge/Papers2to4.lean	131	sorry	theorem QL.P02.remark_8_6 : _root_.QL.P02.Remark_8_6 := by sorry
+no_config	anthropic-formal-math/lattices	comparator-papers2to4.json	Challenge/Papers2to4.lean	132	sorry	theorem QL.P02.corollary_9_1ab_detailed : _root_.QL.P02.Corollary_9_1ab_detailed := by sorry
+no_config	anthropic-formal-math/lattices	comparator-papers2to4.json	Challenge/Papers2to4.lean	133	sorry	theorem QL.P02.corollary_9_1c_detailed : _root_.QL.P02.Corollary_9_1c_detailed := by sorry
+no_config	anthropic-formal-math/lattices	comparator-papers2to4.json	Challenge/Papers2to4.lean	134	sorry	theorem QL.P02.theorem_10_2_detailed : _root_.QL.P02.Theorem_10_2_detailed := by sorry
+no_config	anthropic-formal-math/lattices	comparator-papers2to4.json	Challenge/Papers2to4.lean	135	sorry	theorem QL.P02.theorem_11_1_detailed : _root_.QL.P02.Theorem_11_1_detailed := by sorry
+no_config	anthropic-formal-math/lattices	comparator-papers2to4.json	Challenge/Papers2to4.lean	136	sorry	theorem QL.P02.corollary_11_2_detailed : _root_.QL.P02.Corollary_11_2_detailed := by sorry
+no_config	anthropic-formal-math/lattices	comparator-papers2to4.json	Challenge/Papers2to4.lean	137	sorry	theorem QL.P02.theorem_4_5 : _root_.QL.P02.Theorem_4_5 := by sorry
+no_config	anthropic-formal-math/lattices	comparator-papers2to4.json	Challenge/Papers2to4.lean	138	sorry	theorem QL.P02.corollary_4_6 : _root_.QL.P02.Corollary_4_6 := by sorry
+no_config	anthropic-formal-math/lattices	comparator-papers2to4.json	Challenge/Papers2to4.lean	139	sorry	theorem QL.P02.theorem_6_6 : _root_.QL.P02.Theorem_6_6 := by sorry
+no_config	anthropic-formal-math/lattices	comparator-papers2to4.json	Challenge/Papers2to4.lean	140	sorry	theorem QL.P02.theorem_8_3 : _root_.QL.P02.Theorem_8_3 := by sorry
+no_config	anthropic-formal-math/lattices	comparator-papers2to4.json	Challenge/Papers2to4.lean	141	sorry	theorem QL.P02.theorem_B_detailed : _root_.QL.P02.Theorem_B_detailed := by sorry
+no_config	anthropic-formal-math/lattices	comparator-papers2to4.json	Challenge/Papers2to4.lean	142	sorry	theorem QL.P02.remark_B_converse : _root_.QL.P02.Remark_B_converse := by sorry
+no_config	anthropic-formal-math/lattices	comparator-papers2to4.json	Challenge/Papers2to4.lean	143	sorry	theorem QL.P02.theorem_B_stateful : _root_.QL.P02.Theorem_B_stateful := by sorry
+no_config	anthropic-formal-math/lattices	comparator-papers2to4.json	Challenge/Papers2to4.lean	144	sorry	theorem QL.P02.abstract_random_lattices_detailed : _root_.QL.P02.Abstract_random_lattices_detailed := by sorry
+no_config	anthropic-formal-math/lattices	comparator-papers2to4.json	Challenge/Papers2to4.lean	145	sorry	theorem QL.P02.corollary_16_4_detailed : _root_.QL.P02.Corollary_16_4_detailed := by sorry
+no_config	anthropic-formal-math/lattices	comparator-papers2to4.json	Challenge/Papers2to4.lean	146	sorry	theorem QL.P02.proposition_16_1 : _root_.QL.P02.Proposition_16_1 := by sorry
+no_config	anthropic-formal-math/lattices	comparator-papers2to4.json	Challenge/Papers2to4.lean	147	sorry	theorem QL.P02.corollary_16_6_detailed : _root_.QL.P02.Corollary_16_6_detailed := by sorry
+no_config	anthropic-formal-math/lattices	comparator-papers2to4.json	Challenge/Papers2to4.lean	148	sorry	theorem QL.P02.theorem_17_2_detailed : _root_.QL.P02.Theorem_17_2_detailed := by sorry
+no_config	anthropic-formal-math/lattices	comparator-papers2to4.json	Challenge/Papers2to4.lean	149	sorry	theorem QL.P02.corollary_17_5_stateful : _root_.QL.P02.Corollary_17_5_stateful := by sorry
+no_config	anthropic-formal-math/lattices	comparator-papers2to4.json	Challenge/Papers2to4.lean	150	sorry	theorem QL.P02.remark_14_3 : _root_.QL.P02.Remark_14_3 := by sorry
+no_config	anthropic-formal-math/lattices	comparator-papers2to4.json	Challenge/Papers2to4.lean	151	sorry	theorem QL.P02.theorem_14_4 : _root_.QL.P02.Theorem_14_4 := by sorry
+no_config	anthropic-formal-math/lattices	comparator-papers2to4.json	Challenge/Papers2to4.lean	152	sorry	theorem QL.P02.theorem_C_detailed : _root_.QL.P02.Theorem_C_detailed := by sorry
+no_config	anthropic-formal-math/lattices	comparator-papers2to4.json	Challenge/Papers2to4.lean	153	sorry	theorem QL.P02.abstract_LWE_detailed : _root_.QL.P02.Abstract_LWE_detailed := by sorry
+no_config	anthropic-formal-math/lattices	comparator-papers2to4.json	Challenge/Papers2to4.lean	154	sorry	theorem QL.P02.theorem_18_1_detailed : _root_.QL.P02.Theorem_18_1_detailed := by sorry
+no_config	anthropic-formal-math/lattices	comparator-papers2to4.json	Challenge/Papers2to4.lean	155	sorry	theorem QL.P02.corollary_18_2_detailed : _root_.QL.P02.Corollary_18_2_detailed := by sorry
+no_config	anthropic-formal-math/lattices	comparator-papers2to4.json	Challenge/Papers2to4.lean	156	sorry	theorem QL.P02.abstract_GapSVP_detailed : _root_.QL.P02.Abstract_GapSVP_detailed := by sorry
+no_config	anthropic-formal-math/lattices	comparator-papers2to4.json	Challenge/Papers2to4.lean	157	sorry	theorem QL.P02.theorem_19_6 : _root_.QL.P02.Theorem_19_6 := by sorry
+no_config	anthropic-formal-math/lattices	comparator-papers2to4.json	Challenge/Papers2to4.lean	158	sorry	theorem QL.P02.proposition_23_1_detailed : _root_.QL.P02.Proposition_23_1_detailed := by sorry
+no_config	anthropic-formal-math/lattices	comparator-papers2to4.json	Challenge/Papers2to4.lean	159	sorry	theorem QL.P02.remark_23_2a : _root_.QL.P02.Remark_23_2a := by sorry
+no_config	anthropic-formal-math/lattices	comparator-papers2to4.json	Challenge/Papers2to4.lean	160	sorry	theorem QL.P02.remark_23_2b : _root_.QL.P02.Remark_23_2b := by sorry
+no_config	anthropic-formal-math/lattices	comparator-papers2to4.json	Challenge/Papers2to4.lean	161	sorry	theorem QL.P02.quantumStep : _root_.QL.P02.QuantumStep := by sorry
+no_config	anthropic-formal-math/lattices	comparator-papers2to4.json	Challenge/Papers2to4.lean	169	sorry	theorem QL.P03.theorem_A : _root_.QL.P03.Theorem_A := by sorry
+no_config	anthropic-formal-math/lattices	comparator-papers2to4.json	Challenge/Papers2to4.lean	174	sorry	theorem QL.P03.abstract_converse : _root_.QL.P03.Abstract_converse := by sorry
+no_config	anthropic-formal-math/lattices	comparator-papers2to4.json	Challenge/Papers2to4.lean	180	sorry	theorem QL.P03.abstract_Regev : _root_.QL.P03.Abstract_Regev := by sorry
+no_config	anthropic-formal-math/lattices	comparator-papers2to4.json	Challenge/Papers2to4.lean	185	sorry	theorem QL.P03.theorem_B : _root_.QL.P03.Theorem_B := by sorry
+no_config	anthropic-formal-math/lattices	comparator-papers2to4.json	Challenge/Papers2to4.lean	191	sorry	theorem QL.P03.theorem_C : _root_.QL.P03.Theorem_C := by sorry
+no_config	anthropic-formal-math/lattices	comparator-papers2to4.json	Challenge/Papers2to4.lean	202	sorry	theorem QL.P03.theorem_20_1 : _root_.QL.P03.Theorem_20_1 := by sorry
+no_config	anthropic-formal-math/lattices	comparator-papers2to4.json	Challenge/Papers2to4.lean	208	sorry	theorem QL.P03.corollary_18_9 : _root_.QL.P03.Corollary_18_9 := by sorry
+no_config	anthropic-formal-math/lattices	comparator-papers2to4.json	Challenge/Papers2to4.lean	214	sorry	theorem QL.P03.abstract_exponents : _root_.QL.P03.Abstract_exponents := by sorry
+no_config	anthropic-formal-math/lattices	comparator-papers2to4.json	Challenge/Papers2to4.lean	224	sorry	theorem QL.P03.theorem_5_1 : _root_.QL.P03.Theorem_5_1 := by sorry
+no_config	anthropic-formal-math/lattices	comparator-papers2to4.json	Challenge/Papers2to4.lean	229	sorry	theorem QL.P03.corollary_5_2 : _root_.QL.P03.Corollary_5_2 := by sorry
+no_config	anthropic-formal-math/lattices	comparator-papers2to4.json	Challenge/Papers2to4.lean	236	sorry	theorem QL.P03.corollary_12_1 : _root_.QL.P03.Corollary_12_1 := by sorry
+no_config	anthropic-formal-math/lattices	comparator-papers2to4.json	Challenge/Papers2to4.lean	241	sorry	theorem QL.P03.proposition_13_1 : _root_.QL.P03.Proposition_13_1 := by sorry
+no_config	anthropic-formal-math/lattices	comparator-papers2to4.json	Challenge/Papers2to4.lean	247	sorry	theorem QL.P03.proposition_16_5 : _root_.QL.P03.Proposition_16_5 := by sorry
+no_config	anthropic-formal-math/lattices	comparator-papers2to4.json	Challenge/Papers2to4.lean	251	sorry	theorem QL.P03.overview_moduli : _root_.QL.P03.Overview_moduli := by sorry
+no_config	anthropic-formal-math/lattices	comparator-papers2to4.json	Challenge/Papers2to4.lean	257	sorry	theorem QL.P03.corollary_18_10 : _root_.QL.P03.Corollary_18_10 := by sorry
+no_config	anthropic-formal-math/lattices	comparator-papers2to4.json	Challenge/Papers2to4.lean	263	sorry	theorem QL.P03.corollary_19_4 : _root_.QL.P03.Corollary_19_4 := by sorry
+no_config	anthropic-formal-math/lattices	comparator-papers2to4.json	Challenge/Papers2to4.lean	268	sorry	theorem QL.P03.proposition_20_4 : _root_.QL.P03.Proposition_20_4 := by sorry
+no_config	anthropic-formal-math/lattices	comparator-papers2to4.json	Challenge/Papers2to4.lean	273	sorry	theorem QL.P03.theorem_21_2 : _root_.QL.P03.Theorem_21_2 := by sorry
+no_config	anthropic-formal-math/lattices	comparator-papers2to4.json	Challenge/Papers2to4.lean	281	sorry	theorem QL.P03.corollary_21_3 : _root_.QL.P03.Corollary_21_3 := by sorry
+no_config	anthropic-formal-math/lattices	comparator-papers2to4.json	Challenge/Papers2to4.lean	285	sorry	theorem QL.P03.theorem_A_detailed : _root_.QL.P03.Theorem_A_detailed := by sorry
+no_config	anthropic-formal-math/lattices	comparator-papers2to4.json	Challenge/Papers2to4.lean	286	sorry	theorem QL.P03.theorem_A_amplified : _root_.QL.P03.Theorem_A_amplified := by sorry
+no_config	anthropic-formal-math/lattices	comparator-papers2to4.json	Challenge/Papers2to4.lean	287	sorry	theorem QL.P03.theorem_A_unknown_advantage : _root_.QL.P03.Theorem_A_unknown_advantage := by sorry
+no_config	anthropic-formal-math/lattices	comparator-papers2to4.json	Challenge/Papers2to4.lean	288	sorry	theorem QL.P03.elliptical_noise : _root_.QL.P03.Elliptical_noise := by sorry
+no_config	anthropic-formal-math/lattices	comparator-papers2to4.json	Challenge/Papers2to4.lean	289	sorry	theorem QL.P03.abstract_converse_detailed : _root_.QL.P03.Abstract_converse_detailed := by sorry
+no_config	anthropic-formal-math/lattices	comparator-papers2to4.json	Challenge/Papers2to4.lean	290	sorry	theorem QL.P03.theorem_5_1_detailed : _root_.QL.P03.Theorem_5_1_detailed := by sorry
+no_config	anthropic-formal-math/lattices	comparator-papers2to4.json	Challenge/Papers2to4.lean	291	sorry	theorem QL.P03.corollary_5_2_detailed : _root_.QL.P03.Corollary_5_2_detailed := by sorry
+no_config	anthropic-formal-math/lattices	comparator-papers2to4.json	Challenge/Papers2to4.lean	292	sorry	theorem QL.P03.abstract_Regev_detailed : _root_.QL.P03.Abstract_Regev_detailed := by sorry
+no_config	anthropic-formal-math/lattices	comparator-papers2to4.json	Challenge/Papers2to4.lean	293	sorry	theorem QL.P03.corollary_12_1_for_SVP : _root_.QL.P03.Corollary_12_1_for_SVP := by sorry
+no_config	anthropic-formal-math/lattices	comparator-papers2to4.json	Challenge/Papers2to4.lean	294	sorry	theorem QL.P03.corollary_12_1_polynomial_factors : _root_.QL.P03.Corollary_12_1_polynomial_factors := by sorry
+no_config	anthropic-formal-math/lattices	comparator-papers2to4.json	Challenge/Papers2to4.lean	295	sorry	theorem QL.P03.remark_12_2 : _root_.QL.P03.Remark_12_2 := by sorry
+no_config	anthropic-formal-math/lattices	comparator-papers2to4.json	Challenge/Papers2to4.lean	296	sorry	theorem QL.P03.theorem_7_3 : _root_.QL.P03.Theorem_7_3 := by sorry
+no_config	anthropic-formal-math/lattices	comparator-papers2to4.json	Challenge/Papers2to4.lean	297	sorry	theorem QL.P03.theorem_10_3 : _root_.QL.P03.Theorem_10_3 := by sorry
+no_config	anthropic-formal-math/lattices	comparator-papers2to4.json	Challenge/Papers2to4.lean	298	sorry	theorem QL.P03.remark_10_5 : _root_.QL.P03.Remark_10_5 := by sorry
+no_config	anthropic-formal-math/lattices	comparator-papers2to4.json	Challenge/Papers2to4.lean	299	sorry	theorem QL.P03.proposition_13_1_detailed : _root_.QL.P03.Proposition_13_1_detailed := by sorry
+no_config	anthropic-formal-math/lattices	comparator-papers2to4.json	Challenge/Papers2to4.lean	300	sorry	theorem QL.P03.proposition_13_3 : _root_.QL.P03.Proposition_13_3 := by sorry
+no_config	anthropic-formal-math/lattices	comparator-papers2to4.json	Challenge/Papers2to4.lean	301	sorry	theorem QL.P03.proposition_13_2a : _root_.QL.P03.Proposition_13_2a := by sorry
+no_config	anthropic-formal-math/lattices	comparator-papers2to4.json	Challenge/Papers2to4.lean	302	sorry	theorem QL.P03.proposition_13_2b : _root_.QL.P03.Proposition_13_2b := by sorry
+no_config	anthropic-formal-math/lattices	comparator-papers2to4.json	Challenge/Papers2to4.lean	303	sorry	theorem QL.P03.theorem_B_detailed : _root_.QL.P03.Theorem_B_detailed := by sorry
+no_config	anthropic-formal-math/lattices	comparator-papers2to4.json	Challenge/Papers2to4.lean	304	sorry	theorem QL.P03.theorem_B_asymptotic : _root_.QL.P03.Theorem_B_asymptotic := by sorry
+no_config	anthropic-formal-math/lattices	comparator-papers2to4.json	Challenge/Papers2to4.lean	305	sorry	theorem QL.P03.theorem_16_3 : _root_.QL.P03.Theorem_16_3 := by sorry
+no_config	anthropic-formal-math/lattices	comparator-papers2to4.json	Challenge/Papers2to4.lean	306	sorry	theorem QL.P03.proposition_16_5_detailed : _root_.QL.P03.Proposition_16_5_detailed := by sorry
+no_config	anthropic-formal-math/lattices	comparator-papers2to4.json	Challenge/Papers2to4.lean	307	sorry	theorem QL.P03.theorem_18_6 : _root_.QL.P03.Theorem_18_6 := by sorry
+no_config	anthropic-formal-math/lattices	comparator-papers2to4.json	Challenge/Papers2to4.lean	308	sorry	theorem QL.P03.corollary_18_9_detailed : _root_.QL.P03.Corollary_18_9_detailed := by sorry
+no_config	anthropic-formal-math/lattices	comparator-papers2to4.json	Challenge/Papers2to4.lean	309	sorry	theorem QL.P03.corollary_18_10_detailed : _root_.QL.P03.Corollary_18_10_detailed := by sorry
+no_config	anthropic-formal-math/lattices	comparator-papers2to4.json	Challenge/Papers2to4.lean	310	sorry	theorem QL.P03.theorem_C_detailed : _root_.QL.P03.Theorem_C_detailed := by sorry
+no_config	anthropic-formal-math/lattices	comparator-papers2to4.json	Challenge/Papers2to4.lean	311	sorry	theorem QL.P03.corollary_19_4_detailed : _root_.QL.P03.Corollary_19_4_detailed := by sorry
+no_config	anthropic-formal-math/lattices	comparator-papers2to4.json	Challenge/Papers2to4.lean	312	sorry	theorem QL.P03.theorem_20_1_detailed : _root_.QL.P03.Theorem_20_1_detailed := by sorry
+no_config	anthropic-formal-math/lattices	comparator-papers2to4.json	Challenge/Papers2to4.lean	313	sorry	theorem QL.P03.proposition_20_4_detailed : _root_.QL.P03.Proposition_20_4_detailed := by sorry
+no_config	anthropic-formal-math/lattices	comparator-papers2to4.json	Challenge/Papers2to4.lean	314	sorry	theorem QL.P03.equivalence_of_LWE_and_SIVP : _root_.QL.P03.Equivalence_of_LWE_and_SIVP := by sorry
+no_config	anthropic-formal-math/lattices	comparator-papers2to4.json	Challenge/Papers2to4.lean	315	sorry	theorem QL.P03.corollary_21_3_detailed : _root_.QL.P03.Corollary_21_3_detailed := by sorry
+no_config	anthropic-formal-math/lattices	comparator-papers2to4.json	Challenge/Papers2to4.lean	316	sorry	theorem QL.P03.abstract_exponents_detailed : _root_.QL.P03.Abstract_exponents_detailed := by sorry
+no_config	anthropic-formal-math/lattices	comparator-papers2to4.json	Challenge/Papers2to4.lean	317	sorry	theorem QL.P03.reduction_in_the_same_rank : _root_.QL.P03.Reduction_in_the_same_rank := by sorry
+no_config	anthropic-formal-math/lattices	comparator-papers2to4.json	Challenge/Papers2to4.lean	318	sorry	theorem QL.P03.abstract_exponents_linearInGates : _root_.QL.P03.Abstract_exponents_linearInGates := by sorry
+no_config	anthropic-formal-math/lattices	comparator-papers2to4.json	Challenge/Papers2to4.lean	319	sorry	theorem QL.P03.factor_cannot_be_lowered : _root_.QL.P03.Factor_cannot_be_lowered := by sorry
+no_config	anthropic-formal-math/lattices	comparator-papers2to4.json	Challenge/Papers2to4.lean	326	sorry	theorem QL.P04.theorem_1_2 : _root_.QL.P04.Theorem_1_2 := by sorry
+no_config	anthropic-formal-math/lattices	comparator-papers2to4.json	Challenge/Papers2to4.lean	330	sorry	theorem QL.P04.theorem_1_3 : _root_.QL.P04.Theorem_1_3 := by sorry
+no_config	anthropic-formal-math/lattices	comparator-papers2to4.json	Challenge/Papers2to4.lean	335	sorry	theorem QL.P04.corollary_1_4a : _root_.QL.P04.Corollary_1_4a := by sorry
+no_config	anthropic-formal-math/lattices	comparator-papers2to4.json	Challenge/Papers2to4.lean	339	sorry	theorem QL.P04.corollary_1_4b : _root_.QL.P04.Corollary_1_4b := by sorry
+no_config	anthropic-formal-math/lattices	comparator-papers2to4.json	Challenge/Papers2to4.lean	344	sorry	theorem QL.P04.corollary_8_3 : _root_.QL.P04.Corollary_8_3 := by sorry
+no_config	anthropic-formal-math/lattices	comparator-papers2to4.json	Challenge/Papers2to4.lean	349	sorry	theorem QL.P04.abstract_polynomialModuli : _root_.QL.P04.Abstract_polynomialModuli := by sorry
+no_config	anthropic-formal-math/lattices	comparator-papers2to4.json	Challenge/Papers2to4.lean	353	sorry	theorem QL.P04.statement_secondReduction : _root_.QL.P04.Statement_secondReduction := by sorry
+no_config	anthropic-formal-math/lattices	comparator-papers2to4.json	Challenge/Papers2to4.lean	357	sorry	theorem QL.P04.corollary_8_4 : _root_.QL.P04.Corollary_8_4 := by sorry
+no_config	anthropic-formal-math/lattices	comparator-papers2to4.json	Challenge/Papers2to4.lean	361	sorry	theorem QL.P04.theorem_1_2_detailed : _root_.QL.P04.Theorem_1_2_detailed := by sorry
+no_config	anthropic-formal-math/lattices	comparator-papers2to4.json	Challenge/Papers2to4.lean	362	sorry	theorem QL.P04.theorem_1_3_detailed : _root_.QL.P04.Theorem_1_3_detailed := by sorry
+no_config	anthropic-formal-math/lattices	comparator-papers2to4.json	Challenge/Papers2to4.lean	363	sorry	theorem QL.P04.statement_secondReduction_detailed : _root_.QL.P04.Statement_secondReduction_detailed := by sorry
+no_config	anthropic-formal-math/lattices	comparator-papers2to4.json	Challenge/Papers2to4.lean	364	sorry	theorem QL.P04.statement_toldNumber : _root_.QL.P04.Statement_toldNumber := by sorry
+no_config	anthropic-formal-math/lattices	comparator-papers2to4.json	Challenge/Papers2to4.lean	365	sorry	theorem QL.P04.theorem_1_2_sharper : _root_.QL.P04.Theorem_1_2_sharper := by sorry
+no_config	anthropic-formal-math/lattices	comparator-papers2to4.json	Challenge/Papers2to4.lean	366	sorry	theorem QL.P04.theorem_1_3_sharper : _root_.QL.P04.Theorem_1_3_sharper := by sorry
+no_config	anthropic-formal-math/lattices	comparator-papers2to4.json	Challenge/Papers2to4.lean	367	sorry	theorem QL.P04.theorem_1_2_general : _root_.QL.P04.Theorem_1_2_general := by sorry
+no_config	anthropic-formal-math/lattices	comparator-papers2to4.json	Challenge/Papers2to4.lean	368	sorry	theorem QL.P04.theorem_1_3_general : _root_.QL.P04.Theorem_1_3_general := by sorry
+no_config	anthropic-formal-math/lattices	comparator-papers2to4.json	Challenge/Papers2to4.lean	369	sorry	theorem QL.P04.theorem_6_3 : _root_.QL.P04.Theorem_6_3 := by sorry
+no_config	anthropic-formal-math/lattices	comparator-papers2to4.json	Challenge/Papers2to4.lean	370	sorry	theorem QL.P04.theorem_7_15 : _root_.QL.P04.Theorem_7_15 := by sorry
+no_config	anthropic-formal-math/lattices	comparator-papers2to4.json	Challenge/Papers2to4.lean	371	sorry	theorem QL.P04.theorem_7_15_densest : _root_.QL.P04.Theorem_7_15_densest := by sorry
+no_config	anthropic-formal-math/lattices	comparator-papers2to4.json	Challenge/Papers2to4.lean	372	sorry	theorem QL.P04.proposition_A_1_first : _root_.QL.P04.Proposition_A_1_first := by sorry
+no_config	anthropic-formal-math/lattices	comparator-papers2to4.json	Challenge/Papers2to4.lean	373	sorry	theorem QL.P04.proposition_A_1_second : _root_.QL.P04.Proposition_A_1_second := by sorry
+no_config	anthropic-formal-math/lattices	comparator-papers2to4.json	Challenge/Papers2to4.lean	374	sorry	theorem QL.P04.corollary_8_4_detailed : _root_.QL.P04.Corollary_8_4_detailed := by sorry
+no_config	anthropic-formal-math/lattices	comparator-papers2to4.json	Challenge/Papers2to4.lean	375	sorry	theorem QL.P04.corollary_1_4b_sharper : _root_.QL.P04.Corollary_1_4b_sharper := by sorry
+no_config	anthropic-formal-math/lattices	comparator-papers2to4.json	Challenge/Papers2to4.lean	376	sorry	theorem QL.P04.choicesExist : _root_.QL.P04.ChoicesExist := by sorry
+no_config	anthropic-formal-math/vp-vnp	comparator.json	Challenge.lean	18	sorry	sorry
+no_config	anthropic-formal-math/vp-vnp	comparator.json	Challenge.lean	21	sorry	sorry
+no_config	anthropic-formal-math/vp-vnp	comparator.json	Challenge.lean	24	sorry	sorry
+no_config	anthropic-formal-math/vp-vnp	comparator.json	Challenge.lean	27	sorry	sorry
+no_config	anthropic-formal-math/vp-vnp	comparator.json	Challenge.lean	31	sorry	sorry
+no_config	anthropic-formal-math/zeta23	comparator-xiprime.json	Challenge/XiPrime.lean	69	sorry	sorry
+no_config	anthropic-formal-math/zeta23	comparator-xiprime.json	Challenge/XiPrime.lean	74	sorry	sorry
+no_config	anthropic-formal-math/zeta23	comparator-xiprime.json	Challenge/XiPrime.lean	83	sorry	sorry
+no_config	anthropic-formal-math/zeta23	comparator-xiprime.json	Challenge/XiPrime.lean	90	sorry	sorry
+no_config	anthropic-formal-math/zeta23	comparator-xiprime.json	Challenge/XiPrime.lean	98	sorry	sorry
+no_config	anthropic-formal-math/zeta23	comparator-xiprime.json	Challenge/XiPrime.lean	106	sorry	sorry
+no_config	anthropic-formal-math/zeta23	comparator.json	Challenge.lean	133	sorry	sorry
+no_config	anthropic-formal-math/zeta23	comparator.json	Challenge.lean	138	sorry	sorry
+no_config	anthropic-formal-math/zeta23	comparator.json	Challenge.lean	144	sorry	sorry
+no_config	anthropic-formal-math/zeta23	comparator.json	Challenge.lean	149	sorry	sorry
+no_config	anthropic-formal-math/zeta23	comparator.json	Challenge.lean	154	sorry	sorry
+no_config	anthropic-formal-math/zeta23	comparator.json	Challenge.lean	159	sorry	sorry
+no_config	anthropic-formal-math/zeta23	comparator.json	Challenge.lean	165	sorry	sorry
+no_config	anthropic-formal-math/zeta23	comparator.json	Challenge.lean	171	sorry	sorry
+no_config	anthropic-formal-math/zeta23	comparator.json	Challenge.lean	176	sorry	sorry
+no_config	anthropic-formal-math/zeta23	comparator.json	Challenge.lean	181	sorry	sorry
+no_config	anthropic-formal-math/zeta23	comparator.json	Challenge.lean	186	sorry	sorry
+no_config	anthropic-formal-math/zeta23	comparator.json	Challenge.lean	194	sorry	sorry
+no_config	anthropic-formal-math/zeta23	comparator.json	Challenge.lean	201	sorry	sorry
+no_config	anthropic-formal-math/zeta23	comparator.json	Challenge.lean	208	sorry	sorry
+no_config	anthropic-formal-math/zeta23	comparator.json	Challenge.lean	215	sorry	sorry
+no_config	anthropic-formal-math/zeta23	comparator.json	Challenge.lean	222	sorry	sorry
+no_config	anthropic-formal-math/zeta23	comparator.json	Challenge.lean	229	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/AbhyankarSathaye.json	ComparatorChallenges/AbhyankarSathaye.lean	17	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/AffineBernstein.json	ComparatorChallenges/AffineBernstein.lean	88	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/AlgorithmicThinTrees.json	ComparatorChallenges/AlgorithmicThinTrees.lean	192	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/AmplitudeDamping.json	ComparatorChallenges/AmplitudeDamping.lean	122	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/ArithmeticHierarchy.json	ComparatorChallenges/ArithmeticHierarchy.lean	212	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/ArnoldCounterexample.json	ComparatorChallenges/ArnoldCounterexample.lean	114	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/ArtinCAT0.json	ComparatorChallenges/ArtinCAT0.lean	73	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/ArtinParabolicIntersections.json	ComparatorChallenges/ArtinParabolicIntersections.lean	103	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/ArtinParabolicIntersections.json	ComparatorChallenges/ArtinParabolicIntersections.lean	111	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/ArtinParabolicIntersections.json	ComparatorChallenges/ArtinParabolicIntersections.lean	117	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/ArtinParabolicIntersections.json	ComparatorChallenges/ArtinParabolicIntersections.lean	125	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/AsymptoticallyMinimalLittlewood.json	ComparatorChallenges/AsymptoticallyMinimalLittlewood.lean	19	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/AtomicGaussian.json	ComparatorChallenges/AtomicGaussian.lean	246	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/AuslanderReiten.json	ComparatorChallenges/AuslanderReiten.lean	71	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/BackwardIntertwiners.json	ComparatorChallenges/BackwardIntertwiners.lean	39	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/BalancedBoxRouting.json	ComparatorChallenges/BalancedBoxRouting.lean	92	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/BalancedRyser.json	ComparatorChallenges/BalancedRyser.lean	40	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/BalancedThreeStack.json	ComparatorChallenges/BalancedThreeStack.lean	235	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/BallPacking.json	ComparatorChallenges/BallPacking.lean	39	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/BallPackingNecessity.json	ComparatorChallenges/BallPackingNecessity.lean	41	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/BarnetteHamiltonian.json	ComparatorChallenges/BarnetteHamiltonian.lean	49	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/BassTorsionFree.json	ComparatorChallenges/BassTorsionFree.lean	307	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/BassTrace.json	ComparatorChallenges/BassTrace.lean	475	sorry	by sorry
+no_config	openai-math/lean	ComparatorChallenges/BenjaminiSchramm.json	ComparatorChallenges/BenjaminiSchramm.lean	220	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/BenjaminiSchramm.json	ComparatorChallenges/BenjaminiSchramm.lean	226	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/BenjaminiSchramm.json	ComparatorChallenges/BenjaminiSchramm.lean	236	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/BernoulliNonflatInSeven.json	ComparatorChallenges/BernoulliNonflatInSeven.lean	80	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/BiholderTransport.json	ComparatorChallenges/BiholderTransport.lean	121	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/BinPackingGap.json	ComparatorChallenges/BinPackingGap.lean	372	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/BinaryEditLower.json	ComparatorChallenges/BinaryEditLower.lean	56	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/BinaryMatching.json	ComparatorChallenges/BinaryMatching.lean	72	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/BinarySweep.json	ComparatorChallenges/BinarySweep.lean	100	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/BipartiteCrossing.json	ComparatorChallenges/BipartiteCrossing.lean	61	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/BogomolovPopInjectivity.json	ComparatorChallenges/BogomolovPopInjectivity.lean	125	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/BoltzmannNonuniqueness.json	ComparatorChallenges/BoltzmannNonuniqueness.lean	209	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/BooneHigman.json	ComparatorChallenges/BooneHigman.lean	28	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/BorsukNine.json	ComparatorChallenges/BorsukNine.lean	30	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/BoundedRecovery.json	ComparatorChallenges/BoundedRecovery.lean	96	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/BoundedTreePotentials.json	ComparatorChallenges/BoundedTreePotentials.lean	348	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/BoundedTreewidthL1.json	ComparatorChallenges/BoundedTreewidthL1.lean	44	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/Brenier.json	ComparatorChallenges/Brenier.lean	86	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/Brenier.json	ComparatorChallenges/Brenier.lean	102	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/Brennan.json	ComparatorChallenges/Brennan.lean	48	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/BrennanSharp.json	ComparatorChallenges/BrennanSharp.lean	37	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/BufferedIsing.json	ComparatorChallenges/BufferedIsing.lean	109	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/C0Absorption.json	ComparatorChallenges/C0Absorption.lean	29	sorry	theorem main_result : MainConclusion := by sorry
+no_config	openai-math/lean	ComparatorChallenges/C1EntropyCounterexample.json	ComparatorChallenges/C1EntropyCounterexample.lean	67	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/CHObstruction.json	ComparatorChallenges/CHObstruction.lean	101	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/CKSBondiPenrose.json	ComparatorChallenges/CKSBondiPenrose.lean	3353	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/CKSBondiPenrose.json	ComparatorChallenges/CKSBondiPenrose.lean	3593	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/CannonGeometricAction.json	ComparatorChallenges/CannonGeometricAction.lean	94	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/CartierChartCompactnessSupport.json	ComparatorChallenges/CartierChartCompactnessSupport.lean	30	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/Catalan.json	ComparatorChallenges/Catalan.lean	9	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/CayleyPercolation.json	ComparatorChallenges/CayleyPercolation.lean	80	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/CharacterCriterion.json	ComparatorChallenges/CharacterCriterion.lean	2132	sorry	Nonempty (A ≃⋆ₐ[ℂ] MinTensor.Algebra A JiangSu.Algebra) := by sorry
+no_config	openai-math/lean	ComparatorChallenges/CharacterVarietiesAllSeamsSupport.json	ComparatorChallenges/CharacterVarietiesAllSeamsSupport.lean	19	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/ChoicelessPolynomialTime.json	ComparatorChallenges/ChoicelessPolynomialTime.lean	554	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/CirculantHadamard.json	ComparatorChallenges/CirculantHadamard.lean	26	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/ClassicalON.json	ComparatorChallenges/ClassicalON.lean	54	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/CliqueFreeLog.json	ComparatorChallenges/CliqueFreeLog.lean	17	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/CoarseAssembly.json	ComparatorChallenges/CoarseAssembly.lean	6641	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/CoboundaryExpanders.json	ComparatorChallenges/CoboundaryExpanders.lean	92	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/CommonBasesFPRAS.json	ComparatorChallenges/CommonBasesFPRAS.lean	129	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/CommutingDerivations.json	ComparatorChallenges/CommutingDerivations.lean	67	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/CompactBanach.json	ComparatorChallenges/CompactBanach.lean	30	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/CompleteCrossing.json	ComparatorChallenges/CompleteCrossing.lean	83	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/CompleteCrouzeix.json	ComparatorChallenges/CompleteCrouzeix.lean	34	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/ComplexCancellation.json	ComparatorChallenges/ComplexCancellation.lean	26	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/Conductivity.json	ComparatorChallenges/Conductivity.lean	78	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/ConjugatePoints.json	ComparatorChallenges/ConjugatePoints.lean	110	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/ContingencyTables.json	ComparatorChallenges/ContingencyTables.lean	211	sorry	theorem boundedSampling : Algorithms.BoundedSamplingStatement := by sorry
+no_config	openai-math/lean	ComparatorChallenges/ContingencyTables.json	ComparatorChallenges/ContingencyTables.lean	214	sorry	theorem exactSampling : Algorithms.ExactSamplingStatement := by sorry
+no_config	openai-math/lean	ComparatorChallenges/ContingencyTables.json	ComparatorChallenges/ContingencyTables.lean	217	sorry	theorem counting : Algorithms.CountingStatement := by sorry
+no_config	openai-math/lean	ComparatorChallenges/ContinuousCircleWeight.json	ComparatorChallenges/ContinuousCircleWeight.lean	51	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/ContinuumCoulombHardness.json	ComparatorChallenges/ContinuumCoulombHardness.lean	547	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/ContinuumCoulombHardness.json	ComparatorChallenges/ContinuumCoulombHardness.lean	550	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/ContinuumTransition.json	ComparatorChallenges/ContinuumTransition.lean	60	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/CoordinateSweeps.json	ComparatorChallenges/CoordinateSweeps.lean	304	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/CoordinateSweeps.json	ComparatorChallenges/CoordinateSweeps.lean	308	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/CoordinateTrace.json	ComparatorChallenges/CoordinateTrace.lean	367	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/Cotype.json	ComparatorChallenges/Cotype.lean	54	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/CoulombCounterexample.json	ComparatorChallenges/CoulombCounterexample.lean	96	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/CoulombIonization.json	ComparatorChallenges/CoulombIonization.lean	93	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/CoulombRadii.json	ComparatorChallenges/CoulombRadii.lean	84	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/CourtadeKumar.json	ComparatorChallenges/CourtadeKumar.lean	70	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/CoveringDensity.json	ComparatorChallenges/CoveringDensity.lean	114	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/CriticalPercolation.json	ComparatorChallenges/CriticalPercolation.lean	58	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/CriticalSK.json	ComparatorChallenges/CriticalSK.lean	123	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/CriticalSK.json	ComparatorChallenges/CriticalSK.lean	134	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/CriticalSK.json	ComparatorChallenges/CriticalSK.lean	143	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/CriticalSKMixing.json	ComparatorChallenges/CriticalSKMixing.lean	74	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/CriticalStripMass.json	ComparatorChallenges/CriticalStripMass.lean	77	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/CriticalZ3.json	ComparatorChallenges/CriticalZ3.lean	59	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/CrouzeixHilbert.json	ComparatorChallenges/CrouzeixHilbert.lean	152	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/CubicTorus.json	ComparatorChallenges/CubicTorus.lean	93	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/CycleCliqueRamsey.json	ComparatorChallenges/CycleCliqueRamsey.lean	27	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/CycleDecomposition.json	ComparatorChallenges/CycleDecomposition.lean	32	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/CylinderCovering.json	ComparatorChallenges/CylinderCovering.lean	569	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/DaugavetModuli.json	ComparatorChallenges/DaugavetModuli.lean	83	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/DaugavetModuli.json	ComparatorChallenges/DaugavetModuli.lean	89	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/DaugavetModuli.json	ComparatorChallenges/DaugavetModuli.lean	102	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/DefocusingNLS.json	ComparatorChallenges/DefocusingNLS.lean	275	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/DefocusingNLS.json	ComparatorChallenges/DefocusingNLS.lean	291	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/DefocusingNLS.json	ComparatorChallenges/DefocusingNLS.lean	299	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/DegreeRigidity.json	ComparatorChallenges/DegreeRigidity.lean	39	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/DeligneDrinfeld.json	ComparatorChallenges/DeligneDrinfeld.lean	190	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/DepthFive.json	ComparatorChallenges/DepthFive.lean	130	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/DepthThree.json	ComparatorChallenges/DepthThree.lean	140	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/DiamondDistortion.json	ComparatorChallenges/DiamondDistortion.lean	310	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/DilutedSpin.json	ComparatorChallenges/DilutedSpin.lean	150	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/DimensionTenChannel.json	ComparatorChallenges/DimensionTenChannel.lean	49	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/DimensionTenPair.json	ComparatorChallenges/DimensionTenPair.lean	120	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/DirectCrouzeix.json	ComparatorChallenges/DirectCrouzeix.lean	35	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/DirectCrouzeix.json	ComparatorChallenges/DirectCrouzeix.lean	38	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/DirectedFeedback.json	ComparatorChallenges/DirectedFeedback.lean	99	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/DirectionalBallisticity.json	ComparatorChallenges/DirectionalBallisticity.lean	96	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/DirectionalWalk.json	ComparatorChallenges/DirectionalWalk.lean	88	sorry	annealed μ 0 (escape ℓ) = 0 ∨ annealed μ 0 (escape ℓ) = 1 := by sorry
+no_config	openai-math/lean	ComparatorChallenges/DirichletSevenEighths.json	ComparatorChallenges/DirichletSevenEighths.lean	12	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/DiscreteLipschitzFree.json	ComparatorChallenges/DiscreteLipschitzFree.lean	157	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/DiskMaximal.json	ComparatorChallenges/DiskMaximal.lean	57	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/Dixmier.json	ComparatorChallenges/Dixmier.lean	45	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/DixmierAllDiscrete.json	ComparatorChallenges/DixmierAllDiscrete.lean	44	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/DoublingHilbert.json	ComparatorChallenges/DoublingHilbert.lean	26	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/DukePrimeDegree.json	ComparatorChallenges/DukePrimeDegree.lean	211	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/DukePrimeDegree.json	ComparatorChallenges/DukePrimeDegree.lean	227	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/DuttaDomain.json	ComparatorChallenges/DuttaDomain.lean	75	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/DyadicAvoidance.json	ComparatorChallenges/DyadicAvoidance.lean	18	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/EditApproximation.json	ComparatorChallenges/EditApproximation.lean	19166	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/EditDistance.json	ComparatorChallenges/EditDistance.lean	68	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/EgyptianFractions.json	ComparatorChallenges/EgyptianFractions.lean	55	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/EgyptianFractions.json	ComparatorChallenges/EgyptianFractions.lean	62	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/EgyptianFractions.json	ComparatorChallenges/EgyptianFractions.lean	69	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/EgyptianFractions.json	ComparatorChallenges/EgyptianFractions.lean	76	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/EgyptianFractions.json	ComparatorChallenges/EgyptianFractions.lean	83	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/EgyptianFractions.json	ComparatorChallenges/EgyptianFractions.lean	87	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/EgyptianFractions.json	ComparatorChallenges/EgyptianFractions.lean	96	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/EgyptianFractions.json	ComparatorChallenges/EgyptianFractions.lean	105	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/EgyptianFractions.json	ComparatorChallenges/EgyptianFractions.lean	118	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/EilenbergGanea.json	ComparatorChallenges/EilenbergGanea.lean	118	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/EinsteinFour.json	ComparatorChallenges/EinsteinFour.lean	194	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/EinsteinFour.json	ComparatorChallenges/EinsteinFour.lean	203	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/EinsteinFour.json	ComparatorChallenges/EinsteinFour.lean	216	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/ElasticityUniqueness.json	ComparatorChallenges/ElasticityUniqueness.lean	104	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/ElementaryPositivity.json	ComparatorChallenges/ElementaryPositivity.lean	70	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/EntangledGames.json	ComparatorChallenges/EntangledGames.lean	74	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/EntropyPhotonNumber.json	ComparatorChallenges/EntropyPhotonNumber.lean	106	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/ErdosReciprocal.json	ComparatorChallenges/ErdosReciprocal.lean	32	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/EuclideanFiveColor.json	ComparatorChallenges/EuclideanFiveColor.lean	11	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/EuclideanRamsey.json	ComparatorChallenges/EuclideanRamsey.lean	46	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/EuclideanRamseyCircle.json	ComparatorChallenges/EuclideanRamseyCircle.lean	24	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/EuclideanRamseyNine.json	ComparatorChallenges/EuclideanRamseyNine.lean	31	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/EuclideanRamseyQuadratic.json	ComparatorChallenges/EuclideanRamseyQuadratic.lean	38	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/EuclideanRamseySpherical.json	ComparatorChallenges/EuclideanRamseySpherical.lean	22	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/EuclideanRamseyTransitive.json	ComparatorChallenges/EuclideanRamseyTransitive.lean	25	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/EvenBarker.json	ComparatorChallenges/EvenBarker.lean	23	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/ExactFourier.json	ComparatorChallenges/ExactFourier.lean	58	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/ExactFourier.json	ComparatorChallenges/ExactFourier.lean	246	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/ExactFourier.json	ComparatorChallenges/ExactFourier.lean	311	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/ExactInfiniteness.json	ComparatorChallenges/ExactInfiniteness.lean	168	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/ExactInfiniteness.json	ComparatorChallenges/ExactInfiniteness.lean	173	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/ExactQuantumFactoring.json	ComparatorChallenges/ExactQuantumFactoring.lean	150	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/FKCRT.json	ComparatorChallenges/FKCRT.lean	209	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/FactorGeneration.json	ComparatorChallenges/FactorGeneration.lean	44	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/FalconerAllDimensions.json	ComparatorChallenges/FalconerAllDimensions.lean	15	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/FillingCoefficient.json	ComparatorChallenges/FillingCoefficient.lean	126	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/FiniteCircle.json	ComparatorChallenges/FiniteCircle.lean	226	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/FiniteCongruenceGraph.json	ComparatorChallenges/FiniteCongruenceGraph.lean	59	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/FiniteEntropySeparation.json	ComparatorChallenges/FiniteEntropySeparation.lean	119	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/FiniteFactor.json	ComparatorChallenges/FiniteFactor.lean	42	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/FinitisticAsymmetry.json	ComparatorChallenges/FinitisticAsymmetry.lean	35	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/FixedClauseThreshold.json	ComparatorChallenges/FixedClauseThreshold.lean	52	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/ForcedNavierStokesComputation.json	ComparatorChallenges/ForcedNavierStokesComputation.lean	230	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/ForestSpace.json	ComparatorChallenges/ForestSpace.lean	462	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/FormulaHitting.json	ComparatorChallenges/FormulaHitting.lean	62	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/FoulkesHowe.json	ComparatorChallenges/FoulkesHowe.lean	44	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/FourRowPermanent.json	ComparatorChallenges/FourRowPermanent.lean	43	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/FourierLLogL.json	ComparatorChallenges/FourierLLogL.lean	22	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/FreeIsing.json	ComparatorChallenges/FreeIsing.lean	89	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/FreeUniformSpanningForest.json	ComparatorChallenges/FreeUniformSpanningForest.lean	143	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/GammaPassage.json	ComparatorChallenges/GammaPassage.lean	108	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/GaussianFiniteEntropy.json	ComparatorChallenges/GaussianFiniteEntropy.lean	199	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/GaussianInformation.json	ComparatorChallenges/GaussianInformation.lean	105	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/GaussianInformation.json	ComparatorChallenges/GaussianInformation.lean	139	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/GaussianInformation.json	ComparatorChallenges/GaussianInformation.lean	200	sorry	theorem kernel_coercivity : CoercivityStatement := by sorry
+no_config	openai-math/lean	ComparatorChallenges/GaussianInformation.json	ComparatorChallenges/GaussianInformation.lean	201	sorry	theorem actual_row_drift : DriftStatement := by sorry
+no_config	openai-math/lean	ComparatorChallenges/GaussianMoat.json	ComparatorChallenges/GaussianMoat.lean	37	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/GaussianPropeller.json	ComparatorChallenges/GaussianPropeller.lean	39	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/GaussianReplacement.json	ComparatorChallenges/GaussianReplacement.lean	434	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/GaussianReplacement.json	ComparatorChallenges/GaussianReplacement.lean	455	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/GaussianReplacement.json	ComparatorChallenges/GaussianReplacement.lean	466	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/GaussianReplacement.json	ComparatorChallenges/GaussianReplacement.lean	487	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/GaussianReplacement.json	ComparatorChallenges/GaussianReplacement.lean	500	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/GaussianReplacement.json	ComparatorChallenges/GaussianReplacement.lean	503	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/GaussianReplacement.json	ComparatorChallenges/GaussianReplacement.lean	506	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/GaussianReplacement.json	ComparatorChallenges/GaussianReplacement.lean	509	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/GaussianReplacement.json	ComparatorChallenges/GaussianReplacement.lean	512	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/GaussianReplacement.json	ComparatorChallenges/GaussianReplacement.lean	515	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/GaussianReplacement.json	ComparatorChallenges/GaussianReplacement.lean	518	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/GeneralMahler.json	ComparatorChallenges/GeneralMahler.lean	32	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/GeneralizedStarHeight.json	ComparatorChallenges/GeneralizedStarHeight.lean	44	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/GotsmanLinial.json	ComparatorChallenges/GotsmanLinial.lean	50	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/GrahamSpherical.json	ComparatorChallenges/GrahamSpherical.lean	59	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/GrothendieckElementaryExpansion.json	ComparatorChallenges/GrothendieckElementaryExpansion.lean	472	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/GroupRingDeterminant.json	ComparatorChallenges/GroupRingDeterminant.lean	53	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/HadamardCubeFiber.json	ComparatorChallenges/HadamardCubeFiber.lean	33	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/HadwigerCounterexample.json	ComparatorChallenges/HadwigerCounterexample.lean	47	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/HadwigerCounterexample.json	ComparatorChallenges/HadwigerCounterexample.lean	52	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/HalvingLines.json	ComparatorChallenges/HalvingLines.lean	52	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/HardSphere.json	ComparatorChallenges/HardSphere.lean	384	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/HarmonicArtin.json	ComparatorChallenges/HarmonicArtin.lean	61	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/HarmonicGrowth.json	ComparatorChallenges/HarmonicGrowth.lean	98	sorry	theorem main : MainClaim := by sorry
+no_config	openai-math/lean	ComparatorChallenges/HeckeSevenEighths.json	ComparatorChallenges/HeckeSevenEighths.lean	239	sorry	(hpole : ¬ (χ.residue = 1 ∧ s = 1)) : LFunction χ s ≠ 0 := by sorry
+no_config	openai-math/lean	ComparatorChallenges/HeilbronnTriangle.json	ComparatorChallenges/HeilbronnTriangle.lean	57	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/HeilbronnTriangle.json	ComparatorChallenges/HeilbronnTriangle.lean	62	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/Heisenberg.json	ComparatorChallenges/Heisenberg.lean	212	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/HenonEmden.json	ComparatorChallenges/HenonEmden.lean	27	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/HilbertCrouzeix.json	ComparatorChallenges/HilbertCrouzeix.lean	118	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/HilbertCrouzeix.json	ComparatorChallenges/HilbertCrouzeix.lean	129	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/HilbertCrouzeix.json	ComparatorChallenges/HilbertCrouzeix.lean	134	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/HilbertCrouzeix.json	ComparatorChallenges/HilbertCrouzeix.lean	137	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/Hirsch.json	ComparatorChallenges/Hirsch.lean	119	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/Hirsch.json	ComparatorChallenges/Hirsch.lean	130	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/Hirsch.json	ComparatorChallenges/Hirsch.lean	138	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/Hirsch.json	ComparatorChallenges/Hirsch.lean	146	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/Hirsch.json	ComparatorChallenges/Hirsch.lean	151	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/Hirsch.json	ComparatorChallenges/Hirsch.lean	161	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/HodgeConjectureCMAbelianVarieties/main.json	ComparatorChallenges/HodgeConjectureCMAbelianVarieties/Challenge.lean	43	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/HoneycombBridgeFiniteness.json	ComparatorChallenges/HoneycombBridgeFiniteness.lean	61	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/HoneycombBridgeMassSupport.json	ComparatorChallenges/HoneycombBridgeMassSupport.lean	73	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/HoneycombFreeEnergy.json	ComparatorChallenges/HoneycombFreeEnergy.lean	66	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/HotSpots.json	ComparatorChallenges/HotSpots.lean	52	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/HyperbolicCones.json	ComparatorChallenges/HyperbolicCones.lean	75	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/HyperbolicObstruction.json	ComparatorChallenges/HyperbolicObstruction.lean	154	sorry	theorem main : MainStatement.{u} := by sorry
+no_config	openai-math/lean	ComparatorChallenges/HyperinvariantSubspaces.json	ComparatorChallenges/HyperinvariantSubspaces.lean	39	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/IndependentProducts.json	ComparatorChallenges/IndependentProducts.lean	93	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/IndependentProducts.json	ComparatorChallenges/IndependentProducts.lean	100	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/IndependentProducts.json	ComparatorChallenges/IndependentProducts.lean	107	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/IndependentProducts.json	ComparatorChallenges/IndependentProducts.lean	114	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/IndependentSets.json	ComparatorChallenges/IndependentSets.lean	79	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/IndividualStrongInfiniteness.json	ComparatorChallenges/IndividualStrongInfiniteness.lean	326	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/InfiniteMatroid.json	ComparatorChallenges/InfiniteMatroid.lean	30	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/InfiniteMatroidCorollaries.json	ComparatorChallenges/InfiniteMatroidCorollaries.lean	117	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/InfiniteMatroidCorollaries.json	ComparatorChallenges/InfiniteMatroidCorollaries.lean	124	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/InterpolatedFactors.json	ComparatorChallenges/InterpolatedFactors.lean	219	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/InvariantIsing.json	ComparatorChallenges/InvariantIsing.lean	298	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/InvariantIsing.json	ComparatorChallenges/InvariantIsing.lean	320	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/InvariantIsing.json	ComparatorChallenges/InvariantIsing.lean	337	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/InvariantIsing.json	ComparatorChallenges/InvariantIsing.lean	355	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/InvariantIsing.json	ComparatorChallenges/InvariantIsing.lean	375	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/InvariantIsing.json	ComparatorChallenges/InvariantIsing.lean	400	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/InvariantIsing.json	ComparatorChallenges/InvariantIsing.lean	419	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/InvariantIsing.json	ComparatorChallenges/InvariantIsing.lean	441	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/InvariantIsing.json	ComparatorChallenges/InvariantIsing.lean	455	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/InvariantIsing.json	ComparatorChallenges/InvariantIsing.lean	469	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/InvariantIsing.json	ComparatorChallenges/InvariantIsing.lean	489	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/IrrationalRotation.json	ComparatorChallenges/IrrationalRotation.lean	841	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/IrrationalRotation.json	ComparatorChallenges/IrrationalRotation.lean	845	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/IrrationalTriangleBilliard.json	ComparatorChallenges/IrrationalTriangleBilliard.lean	121	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/IsingFiniteness.json	ComparatorChallenges/IsingFiniteness.lean	89	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/IsometricImmersion.json	ComparatorChallenges/IsometricImmersion.lean	56	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/Jacobsthal.json	ComparatorChallenges/Jacobsthal.lean	25	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/JacobsthalImproved.json	ComparatorChallenges/JacobsthalImproved.lean	23	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/JointDickman.json	ComparatorChallenges/JointDickman.lean	49	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/JointDickman.json	ComparatorChallenges/JointDickman.lean	55	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/JointDickman.json	ComparatorChallenges/JointDickman.lean	61	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/KLInvariance.json	ComparatorChallenges/KLInvariance.lean	95	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/KMedianRecovery.json	ComparatorChallenges/KMedianRecovery.lean	103	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/KMedianRefinedRecovery.json	ComparatorChallenges/KMedianRefinedRecovery.lean	163	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/KMedianThreshold.json	ComparatorChallenges/KMedianThreshold.lean	104	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/KServer.json	ComparatorChallenges/KServer.lean	63	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/KadisonRingrose.json	ComparatorChallenges/KadisonRingrose.lean	36	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/KadisonSimilarity.json	ComparatorChallenges/KadisonSimilarity.lean	108	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/KadisonSimilarity.json	ComparatorChallenges/KadisonSimilarity.lean	112	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/KadisonSimilarity.json	ComparatorChallenges/KadisonSimilarity.lean	116	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/KahlerSplitting.json	ComparatorChallenges/KahlerSplitting.lean	133	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/KaplanskyDirectFiniteness.json	ComparatorChallenges/KaplanskyDirectFiniteness.lean	13	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/KaplanskyFinitelyPresented.json	ComparatorChallenges/KaplanskyFinitelyPresented.lean	12	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/KaplanskyQuasitrace.json	ComparatorChallenges/KaplanskyQuasitrace.lean	49	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/KaplanskyStableFiniteness.json	ComparatorChallenges/KaplanskyStableFiniteness.lean	241	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/Kervaire.json	ComparatorChallenges/Kervaire.lean	33	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/KoebeCircleDomains.json	ComparatorChallenges/KoebeCircleDomains.lean	66	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/KoebeCircleDomains.json	ComparatorChallenges/KoebeCircleDomains.lean	73	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/Laughlin.json	ComparatorChallenges/Laughlin.lean	62	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/LaughlinFock.json	ComparatorChallenges/LaughlinFock.lean	60	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/LaughlinGap.json	ComparatorChallenges/LaughlinGap.lean	79	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/LaughlinPlanar.json	ComparatorChallenges/LaughlinPlanar.lean	78	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/LiebThirring.json	ComparatorChallenges/LiebThirring.lean	95	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/LinearProgramming.json	ComparatorChallenges/LinearProgramming.lean	167	sorry	theorem strongly_polynomial_feasibility : StronglyPolynomialFeasibility := by sorry
+no_config	openai-math/lean	ComparatorChallenges/LinearProgramming.json	ComparatorChallenges/LinearProgramming.lean	170	sorry	theorem strongly_polynomial_optimization : StronglyPolynomialOptimization := by sorry
+no_config	openai-math/lean	ComparatorChallenges/LipschitzEquivalence.json	ComparatorChallenges/LipschitzEquivalence.lean	39	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/LipschitzHilbert.json	ComparatorChallenges/LipschitzHilbert.lean	65	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/LipschitzHilbert.json	ComparatorChallenges/LipschitzHilbert.lean	74	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/ListHadwiger.json	ComparatorChallenges/ListHadwiger.lean	31	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/LittleFinitistic.json	ComparatorChallenges/LittleFinitistic.lean	29	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/LittlewoodFiniteFlatness.json	ComparatorChallenges/LittlewoodFiniteFlatness.lean	35	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/LocalSmoothing.json	ComparatorChallenges/LocalSmoothing.lean	96	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/LocalSmoothing.json	ComparatorChallenges/LocalSmoothing.lean	106	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/LocalSmoothing.json	ComparatorChallenges/LocalSmoothing.lean	117	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/LocalSmoothing.json	ComparatorChallenges/LocalSmoothing.lean	126	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/LocalSmoothing.json	ComparatorChallenges/LocalSmoothing.lean	131	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/LocalSmoothing.json	ComparatorChallenges/LocalSmoothing.lean	141	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/LogBrunnMinkowski.json	ComparatorChallenges/LogBrunnMinkowski.lean	35	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/LogConcaveQuery.json	ComparatorChallenges/LogConcaveQuery.lean	87	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/LogKodairaFiberNegative.json	ComparatorChallenges/LogKodairaFiberNegative.lean	239	sorry	∀ (m : ℕ), 0 < m → ∀ s : X.RationalPluriform m, s ∈ E.sections m → s = 0 := by sorry
+no_config	openai-math/lean	ComparatorChallenges/LogspaceEquality.json	ComparatorChallenges/LogspaceEquality.lean	138	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/MUBSix.json	ComparatorChallenges/MUBSix.lean	60	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/MahlerConjecture.json	ComparatorChallenges/MahlerConjecture.lean	20	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/MarkovType.json	ComparatorChallenges/MarkovType.lean	73	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/MassAction.json	ComparatorChallenges/MassAction.lean	54	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/MatchingAffineLift.json	ComparatorChallenges/MatchingAffineLift.lean	31	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/MatchingEntropy.json	ComparatorChallenges/MatchingEntropy.lean	63	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/MatchingEntropyBounds.json	ComparatorChallenges/MatchingEntropyBounds.lean	78	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/MatchingFPRAS.json	ComparatorChallenges/MatchingFPRAS.lean	106	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/MatchingPSD.json	ComparatorChallenges/MatchingPSD.lean	51	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/MatrixExponent.json	ComparatorChallenges/MatrixExponent.lean	108	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/MatrixExponent.json	ComparatorChallenges/MatrixExponent.lean	119	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/MatrixExponent.json	ComparatorChallenges/MatrixExponent.lean	132	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/MatrixFields.json	ComparatorChallenges/MatrixFields.lean	112	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/MatrixRemoval.json	ComparatorChallenges/MatrixRemoval.lean	71	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/MatroidProphet.json	ComparatorChallenges/MatroidProphet.lean	90	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/MatroidSecretary.json	ComparatorChallenges/MatroidSecretary.lean	236	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/MatroidSecretary.json	ComparatorChallenges/MatroidSecretary.lean	239	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/MatroidSecretary.json	ComparatorChallenges/MatroidSecretary.lean	242	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/MaximalSeshadriConstants.json	ComparatorChallenges/MaximalSeshadriConstants.lean	410	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/MemoryPrecision.json	ComparatorChallenges/MemoryPrecision.lean	806	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/MetricEntropyDuality.json	ComparatorChallenges/MetricEntropyDuality.lean	53	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/MetricKMedian.json	ComparatorChallenges/MetricKMedian.lean	62	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/MidpointLenses.json	ComparatorChallenges/MidpointLenses.lean	337	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/MinUncut.json	ComparatorChallenges/MinUncut.lean	126	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/MultitapeWeakETH.json	ComparatorChallenges/MultitapeWeakETH.lean	383	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/MultitapeWeakETH.json	ComparatorChallenges/MultitapeWeakETH.lean	402	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/Nagata.json	ComparatorChallenges/Nagata.lean	182	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/Nagata.json	ComparatorChallenges/Nagata.lean	363	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/Nagata.json	ComparatorChallenges/Nagata.lean	366	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/Naimark.json	ComparatorChallenges/Naimark.lean	51	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/NavierStokesAlternating.json	ComparatorChallenges/NavierStokesAlternating.lean	241	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/NavierStokesVelocity.json	ComparatorChallenges/NavierStokesVelocity.lean	1270	sorry	∀ t ≥ 0, (∀ X, v t X = u t X) ∧ (∀ X, p t X = 0)) := by sorry
+no_config	openai-math/lean	ComparatorChallenges/NearSquareRootMultiplication.json	ComparatorChallenges/NearSquareRootMultiplication.lean	123	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/NearSquareRootMultiplication.json	ComparatorChallenges/NearSquareRootMultiplication.lean	151	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/NodalLength.json	ComparatorChallenges/NodalLength.lean	56	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/NoiselessRegression.json	ComparatorChallenges/NoiselessRegression.lean	119	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/NuclearUltrapower.json	ComparatorChallenges/NuclearUltrapower.lean	209	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/OccupiedOverlap.json	ComparatorChallenges/OccupiedOverlap.lean	261	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/OccupiedOverlap.json	ComparatorChallenges/OccupiedOverlap.lean	264	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/OddKaplansky.json	ComparatorChallenges/OddKaplansky.lean	27	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/OneTapeSpace.json	ComparatorChallenges/OneTapeSpace.lean	263	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/OneTapeSpace.json	ComparatorChallenges/OneTapeSpace.lean	271	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/OneWayLiveness.json	ComparatorChallenges/OneWayLiveness.lean	101	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/OptimalMaxCut.json	ComparatorChallenges/OptimalMaxCut.lean	154	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/OrdinaryElliott.json	ComparatorChallenges/OrdinaryElliott.lean	39	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/OrdinaryTwoPointCorrelations.json	ComparatorChallenges/OrdinaryTwoPointCorrelations.lean	49	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/OrdinaryTwoPointCorrelations.json	ComparatorChallenges/OrdinaryTwoPointCorrelations.lean	57	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/OrdinaryTwoPointCorrelations.json	ComparatorChallenges/OrdinaryTwoPointCorrelations.lean	65	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/OstmannComplete.json	ComparatorChallenges/OstmannComplete.lean	31	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/OstmannComplete.json	ComparatorChallenges/OstmannComplete.lean	34	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/OstmannPrimes.json	ComparatorChallenges/OstmannPrimes.lean	11	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/ParityLifts.json	ComparatorChallenges/ParityLifts.lean	205	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/PartialPermutation.json	ComparatorChallenges/PartialPermutation.lean	111	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/PartitionConsistency.json	ComparatorChallenges/PartitionConsistency.lean	320	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/PartitionPrinciple.json	ComparatorChallenges/PartitionPrinciple.lean	273	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/PattersonFirstMoment.json	ComparatorChallenges/PattersonFirstMoment.lean	85	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/PattersonFirstMoment.json	ComparatorChallenges/PattersonFirstMoment.lean	89	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/PattersonFirstMoment.json	ComparatorChallenges/PattersonFirstMoment.lean	93	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/PerceptronFreeEnergy.json	ComparatorChallenges/PerceptronFreeEnergy.lean	105	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/PerfectCompleteness.json	ComparatorChallenges/PerfectCompleteness.lean	181	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/PeriodicGroup.json	ComparatorChallenges/PeriodicGroup.lean	52	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/PeriodicTilingThree.json	ComparatorChallenges/PeriodicTilingThree.lean	60	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/PermanentCubic.json	ComparatorChallenges/PermanentCubic.lean	38	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/PettyProjectionVolume.json	ComparatorChallenges/PettyProjectionVolume.lean	49	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/PiExponent.json	ComparatorChallenges/PiExponent.lean	15	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/PinchedKahler.json	ComparatorChallenges/PinchedKahler.lean	147	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/PinchedKahler.json	ComparatorChallenges/PinchedKahler.lean	150	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/PinchedKahler.json	ComparatorChallenges/PinchedKahler.lean	153	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/PinnedDistances.json	ComparatorChallenges/PinnedDistances.lean	30	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/PlanarAndersonSpectrum.json	ComparatorChallenges/PlanarAndersonSpectrum.lean	29	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/PlanarFalconer.json	ComparatorChallenges/PlanarFalconer.lean	21	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/PlanarFirstPassage.json	ComparatorChallenges/PlanarFirstPassage.lean	98	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/PlanarL1.json	ComparatorChallenges/PlanarL1.lean	47	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/PlanarPacking.json	ComparatorChallenges/PlanarPacking.lean	38	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/PlanarUnitDistances.json	ComparatorChallenges/PlanarUnitDistances.lean	21	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/PlaneColoring.json	ComparatorChallenges/PlaneColoring.lean	15	sorry	theorem properColoring_seven : ProperColoring 7 := by sorry
+no_config	openai-math/lean	ComparatorChallenges/PolycyclicRecognition.json	ComparatorChallenges/PolycyclicRecognition.lean	216	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/PolycyclicRecognition.json	ComparatorChallenges/PolycyclicRecognition.lean	233	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/PolycyclicRecognition.json	ComparatorChallenges/PolycyclicRecognition.lean	243	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/PosteriorReplicas.json	ComparatorChallenges/PosteriorReplicas.lean	451	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/PowerFreeValues.json	ComparatorChallenges/PowerFreeValues.lean	42	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/PrimeGaps.json	ComparatorChallenges/PrimeGaps.lean	41	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/ProductBrown.json	ComparatorChallenges/ProductBrown.lean	753	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/ProjectionCounterexample.json	ComparatorChallenges/ProjectionCounterexample.lean	39	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/ProjectionMoments.json	ComparatorChallenges/ProjectionMoments.lean	708	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/ProjectionVolume.json	ComparatorChallenges/ProjectionVolume.lean	55	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/QACParity.json	ComparatorChallenges/QACParity.lean	72	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/QuadricBundles.json	ComparatorChallenges/QuadricBundles.lean	175	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/QuantitativeVanDerWaerden.json	ComparatorChallenges/QuantitativeVanDerWaerden.lean	29	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/QuasiRiemannHypothesis.json	ComparatorChallenges/QuasiRiemannHypothesis.lean	7	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/QuinticLienard.json	ComparatorChallenges/QuinticLienard.lean	42	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/RadialDensityInterval.json	ComparatorChallenges/RadialDensityInterval.lean	67	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/RadialTransition.json	ComparatorChallenges/RadialTransition.lean	64	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/RamseyFive.json	ComparatorChallenges/RamseyFive.lean	26	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/RandomizedMeanPayoff.json	ComparatorChallenges/RandomizedMeanPayoff.lean	124	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/RationalHitting.json	ComparatorChallenges/RationalHitting.lean	109	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/RealL1Renorming.json	ComparatorChallenges/RealL1Renorming.lean	49	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/RecursivePotentials.json	ComparatorChallenges/RecursivePotentials.lean	956	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/ReflexiveFixedPoints.json	ComparatorChallenges/ReflexiveFixedPoints.lean	29	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/RegularParity.json	ComparatorChallenges/RegularParity.lean	69	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/RelativeGeneration.json	ComparatorChallenges/RelativeGeneration.lean	104	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/RieszQuantitative.json	ComparatorChallenges/RieszQuantitative.lean	58	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/Rokhlin.json	ComparatorChallenges/Rokhlin.lean	33	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/RuledCovering.json	ComparatorChallenges/RuledCovering.lean	216	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/RyserCovering.json	ComparatorChallenges/RyserCovering.lean	53	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/RyserOddExtensions.json	ComparatorChallenges/RyserOddExtensions.lean	68	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/SATComputability.json	ComparatorChallenges/SATComputability.lean	46	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/SATSharpness.json	ComparatorChallenges/SATSharpness.lean	72	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/SATVariance.json	ComparatorChallenges/SATVariance.lean	64	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/SKBarriers.json	ComparatorChallenges/SKBarriers.lean	87	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/SKFullSupport.json	ComparatorChallenges/SKFullSupport.lean	92	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/SKHighTemperature.json	ComparatorChallenges/SKHighTemperature.lean	71	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/SKRatio.json	ComparatorChallenges/SKRatio.lean	68	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/SKValue.json	ComparatorChallenges/SKValue.lean	171	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/SLELowerPositivity.json	ComparatorChallenges/SLELowerPositivity.lean	79	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/Saxl.json	ComparatorChallenges/Saxl.lean	113	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/SecondKahnKalai.json	ComparatorChallenges/SecondKahnKalai.lean	68	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/SelfSimilar.json	ComparatorChallenges/SelfSimilar.lean	69	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/SelfSimilarCorollaries.json	ComparatorChallenges/SelfSimilarCorollaries.lean	55	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/SelfSimilarCorollaries.json	ComparatorChallenges/SelfSimilarCorollaries.lean	86	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/SensitivitySeparation.json	ComparatorChallenges/SensitivitySeparation.lean	36	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/SeparableQuotientNegative.json	ComparatorChallenges/SeparableQuotientNegative.lean	27	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/SeymourSecondNeighborhood.json	ComparatorChallenges/SeymourSecondNeighborhood.lean	36	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/SharpCAT0Filling.json	ComparatorChallenges/SharpCAT0Filling.lean	142	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/SharpLogRamsey.json	ComparatorChallenges/SharpLogRamsey.lean	33	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/SharpThreshold.json	ComparatorChallenges/SharpThreshold.lean	57	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/ShortEgyptianFractions.json	ComparatorChallenges/ShortEgyptianFractions.lean	23	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/SidorenkoCounterexample.json	ComparatorChallenges/SidorenkoCounterexample.lean	43	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/SiegelZeros.json	ComparatorChallenges/SiegelZeros.lean	15	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/SiegelZeros.json	ComparatorChallenges/SiegelZeros.lean	26	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/SignedFiniteBand.json	ComparatorChallenges/SignedFiniteBand.lean	46	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/SignedSweepMoment.json	ComparatorChallenges/SignedSweepMoment.lean	183	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/SimpleAmenable.json	ComparatorChallenges/SimpleAmenable.lean	17	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/SimpleOvergroups.json	ComparatorChallenges/SimpleOvergroups.lean	32	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/SingleFold.json	ComparatorChallenges/SingleFold.lean	25	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/SingleLatticeCovering.json	ComparatorChallenges/SingleLatticeCovering.lean	25	sorry	(volume K).toReal / ZLattice.covolume L ≤ C * (n : ℝ) * Real.log (n : ℝ) := by sorry
+no_config	openai-math/lean	ComparatorChallenges/SingletonLoopMatching.json	ComparatorChallenges/SingletonLoopMatching.lean	128	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/SmoothInitialForm.json	ComparatorChallenges/SmoothInitialForm.lean	52	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/SmoothObstruction.json	ComparatorChallenges/SmoothObstruction.lean	95	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/SmoothYau.json	ComparatorChallenges/SmoothYau.lean	137	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/SmoothYau.json	ComparatorChallenges/SmoothYau.lean	142	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/SnakyCertificate.json	ComparatorChallenges/SnakyCertificate.lean	1394	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/SnakyConditional.json	ComparatorChallenges/SnakyConditional.lean	54	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/SnakyTwentyOne.json	ComparatorChallenges/SnakyTwentyOne.lean	55	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/SoftChannel204.json	ComparatorChallenges/SoftChannel204.lean	115	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/SolenoidalSheetPrograms.json	ComparatorChallenges/SolenoidalSheetPrograms.lean	191	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/SphericalField.json	ComparatorChallenges/SphericalField.lean	554	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/SpinAngle.json	ComparatorChallenges/SpinAngle.lean	536	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/SplitTangentIntegrability.json	ComparatorChallenges/SplitTangentIntegrability.lean	136	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/SquareDifference.json	ComparatorChallenges/SquareDifference.lean	14	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/SquareRootDegree.json	ComparatorChallenges/SquareRootDegree.lean	58	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/StableCoordinateFour.json	ComparatorChallenges/StableCoordinateFour.lean	50	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/StandardMapComponents.json	ComparatorChallenges/StandardMapComponents.lean	106	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/StandardMapEntropy.json	ComparatorChallenges/StandardMapEntropy.lean	49	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/StandardMapLyapunov.json	ComparatorChallenges/StandardMapLyapunov.lean	106	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/SteinitzBergstrom.json	ComparatorChallenges/SteinitzBergstrom.lean	25	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/StrictMeans.json	ComparatorChallenges/StrictMeans.lean	41	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/StrongKadisonKastler.json	ComparatorChallenges/StrongKadisonKastler.lean	38	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/StrongThinTree.json	ComparatorChallenges/StrongThinTree.lean	39	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/StronglyRayleighDPP.json	ComparatorChallenges/StronglyRayleighDPP.lean	145	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/StronglyRayleighDPP.json	ComparatorChallenges/StronglyRayleighDPP.lean	151	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/StronglyRayleighDPP.json	ComparatorChallenges/StronglyRayleighDPP.lean	159	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/StronglyRayleighDPP.json	ComparatorChallenges/StronglyRayleighDPP.lean	165	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/StronglyRayleighDPP.json	ComparatorChallenges/StronglyRayleighDPP.lean	172	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/StronglyRayleighDPP.json	ComparatorChallenges/StronglyRayleighDPP.lean	179	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/StructuralCrouzeix.json	ComparatorChallenges/StructuralCrouzeix.lean	212	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/SubexponentialSAT.json	ComparatorChallenges/SubexponentialSAT.lean	218	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/SubpolynomialLp.json	ComparatorChallenges/SubpolynomialLp.lean	44	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/SubsphereCurrent.json	ComparatorChallenges/SubsphereCurrent.lean	443	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/Sunflower.json	ComparatorChallenges/Sunflower.lean	18	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/Superstring.json	ComparatorChallenges/Superstring.lean	39	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/SurfaceConeCandidateSupport.json	ComparatorChallenges/SurfaceConeCandidateSupport.lean	14	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/SurfaceImmersion.json	ComparatorChallenges/SurfaceImmersion.lean	42	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/SwitchChain.json	ComparatorChallenges/SwitchChain.lean	157	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/SwitchChain.json	ComparatorChallenges/SwitchChain.lean	161	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/SwitchChain.json	ComparatorChallenges/SwitchChain.lean	165	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/SymmetricDomains.json	ComparatorChallenges/SymmetricDomains.lean	58	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/SymmetricMahlerEquality.json	ComparatorChallenges/SymmetricMahlerEquality.lean	48	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/SymmetricPolar.json	ComparatorChallenges/SymmetricPolar.lean	45	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/Tachikawa.json	ComparatorChallenges/Tachikawa.lean	33	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/TalagrandDiscreteConvexity.json	ComparatorChallenges/TalagrandDiscreteConvexity.lean	51	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/TalagrandExpectationThreshold.json	ComparatorChallenges/TalagrandExpectationThreshold.lean	56	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/TamingCompatibility.json	ComparatorChallenges/TamingCompatibility.lean	63	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/ThomasonModelStructures.json	ComparatorChallenges/ThomasonModelStructures.lean	2461	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/ThomasonModelStructures.json	ComparatorChallenges/ThomasonModelStructures.lean	2468	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/ThompsonNonamenability.json	ComparatorChallenges/ThompsonNonamenability.lean	83	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/ThorpFirstReciprocal.json	ComparatorChallenges/ThorpFirstReciprocal.lean	225	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/ThorpRemaining.json	ComparatorChallenges/ThorpRemaining.lean	546	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/ThorpRouting.json	ComparatorChallenges/ThorpRouting.lean	2577	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/ThorpWeightedCompatibility.json	ComparatorChallenges/ThorpWeightedCompatibility.lean	48	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/ThreeMachine.json	ComparatorChallenges/ThreeMachine.lean	96	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/ThreeStateSupercritical.json	ComparatorChallenges/ThreeStateSupercritical.lean	100	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/ThreeStateSupercritical.json	ComparatorChallenges/ThreeStateSupercritical.lean	104	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/ThreeStateTreeClauses.json	ComparatorChallenges/ThreeStateTreeClauses.lean	94	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/ThreeStateTreeClauses.json	ComparatorChallenges/ThreeStateTreeClauses.lean	98	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/ThreeTorus.json	ComparatorChallenges/ThreeTorus.lean	83	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/TingleySphereIsometry.json	ComparatorChallenges/TingleySphereIsometry.lean	35	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/TorsionFreeHyperbolic.json	ComparatorChallenges/TorsionFreeHyperbolic.lean	39	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/TorsionFreeZeroDivisors.json	ComparatorChallenges/TorsionFreeZeroDivisors.lean	36	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/TotientAsymptotic.json	ComparatorChallenges/TotientAsymptotic.lean	126	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/TotientAsymptotic.json	ComparatorChallenges/TotientAsymptotic.lean	139	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/TotientAsymptotic.json	ComparatorChallenges/TotientAsymptotic.lean	145	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/TotientAsymptotic.json	ComparatorChallenges/TotientAsymptotic.lean	149	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/TotientCompanionZero.json	ComparatorChallenges/TotientCompanionZero.lean	99	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/TraceIdealTransportSupport.json	ComparatorChallenges/TraceIdealTransportSupport.lean	66	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/TraceIdealTransportSupport.json	ComparatorChallenges/TraceIdealTransportSupport.lean	71	sorry	lemma zero_mem_finiteSquareSet : (0 : A) ∈ τ.finiteSquareSet := by sorry
+no_config	openai-math/lean	ComparatorChallenges/TraceIdealTransportSupport.json	ComparatorChallenges/TraceIdealTransportSupport.lean	73	sorry	star x ∈ τ.finiteSquareSet := by sorry
+no_config	openai-math/lean	ComparatorChallenges/TraceIdealTransportSupport.json	ComparatorChallenges/TraceIdealTransportSupport.lean	75	sorry	c • x ∈ τ.finiteSquareSet := by sorry
+no_config	openai-math/lean	ComparatorChallenges/TraceIdealTransportSupport.json	ComparatorChallenges/TraceIdealTransportSupport.lean	78	sorry	x + y ∈ τ.finiteSquareSet := by sorry
+no_config	openai-math/lean	ComparatorChallenges/TraceIdealTransportSupport.json	ComparatorChallenges/TraceIdealTransportSupport.lean	80	sorry	x * y ∈ τ.finiteSquareSet := by sorry
+no_config	openai-math/lean	ComparatorChallenges/TraceIdealTransportSupport.json	ComparatorChallenges/TraceIdealTransportSupport.lean	91	sorry	lemma isClosed_finiteIdeal : IsClosed (τ.finiteIdeal : Set A) := by sorry
+no_config	openai-math/lean	ComparatorChallenges/TraceIdealTransportSupport.json	ComparatorChallenges/TraceIdealTransportSupport.lean	93	sorry	x * y ∈ τ.finiteIdeal := by sorry
+no_config	openai-math/lean	ComparatorChallenges/TraceIdealTransportSupport.json	ComparatorChallenges/TraceIdealTransportSupport.lean	95	sorry	x * y ∈ τ.finiteIdeal := by sorry
+no_config	openai-math/lean	ComparatorChallenges/TraceIdealTransportSupport.json	ComparatorChallenges/TraceIdealTransportSupport.lean	135	sorry	LowerSemicontinuous (fun a : Positive A => if τ a = 0 then (0 : ℝ≥0∞) else ∞) := by sorry
+no_config	openai-math/lean	ComparatorChallenges/TraceIdealTransportSupport.json	ComparatorChallenges/TraceIdealTransportSupport.lean	157	sorry	theorem weight_idempotent (I : ClosedIdeal A) : I.weight.add I.weight = I.weight := by sorry
+no_config	openai-math/lean	ComparatorChallenges/TraceIdealTransportSupport.json	ComparatorChallenges/TraceIdealTransportSupport.lean	158	sorry	theorem finiteIdeal_weight (I : ClosedIdeal A) : I.weight.finiteIdeal = I.1 := by sorry
+no_config	openai-math/lean	ComparatorChallenges/TraceIdealTransportSupport.json	ComparatorChallenges/TraceIdealTransportSupport.lean	160	sorry	I ≤ J ↔ I.weight.add J.weight = I.weight := by sorry
+no_config	openai-math/lean	ComparatorChallenges/TraceIdealTransportSupport.json	ComparatorChallenges/TraceIdealTransportSupport.lean	165	sorry	τ.finIdeal.weight = τ := by sorry
+no_config	openai-math/lean	ComparatorChallenges/TraceIdealTransportSupport.json	ComparatorChallenges/TraceIdealTransportSupport.lean	195	sorry	(closedIdealEquivOfAdditive e he I).weight = e I.weight := by sorry
+no_config	openai-math/lean	ComparatorChallenges/TraceIdealTransportSupport.json	ComparatorChallenges/TraceIdealTransportSupport.lean	227	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/TraceIdealTransportSupport.json	ComparatorChallenges/TraceIdealTransportSupport.lean	231	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/TraceReconstruction.json	ComparatorChallenges/TraceReconstruction.lean	72	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/TraceReconstruction.json	ComparatorChallenges/TraceReconstruction.lean	77	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/TraceReconstruction.json	ComparatorChallenges/TraceReconstruction.lean	85	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/TreeEdit.json	ComparatorChallenges/TreeEdit.lean	47	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/TriangleFace.json	ComparatorChallenges/TriangleFace.lean	185	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/TriangleRemoval.json	ComparatorChallenges/TriangleRemoval.lean	63	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/TriangularCovering.json	ComparatorChallenges/TriangularCovering.lean	66	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/TriangularEnergy.json	ComparatorChallenges/TriangularEnergy.lean	69	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/TriangularGaussian.json	ComparatorChallenges/TriangularGaussian.lean	270	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/TriangularHilbert.json	ComparatorChallenges/TriangularHilbert.lean	51	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/TruffetCounterexample.json	ComparatorChallenges/TruffetCounterexample.lean	129	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/TwoWayComplementation.json	ComparatorChallenges/TwoWayComplementation.lean	41	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/TwoWayDeterminization.json	ComparatorChallenges/TwoWayDeterminization.lean	69	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/TypeSystemNormalization.json	ComparatorChallenges/TypeSystemNormalization.lean	118	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/UniformCommutator.json	ComparatorChallenges/UniformCommutator.lean	34	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/UniformFourier.json	ComparatorChallenges/UniformFourier.lean	327	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/UniformFourier.json	ComparatorChallenges/UniformFourier.lean	331	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/UniformGamma.json	ComparatorChallenges/UniformGamma.lean	601	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/UniformKServer.json	ComparatorChallenges/UniformKServer.lean	201	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/UniformSparsestCut.json	ComparatorChallenges/UniformSparsestCut.lean	49	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/UniqueGamesTheorem.json	ComparatorChallenges/UniqueGamesTheorem.lean	235	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/UniversalFInfinity.json	ComparatorChallenges/UniversalFInfinity.lean	21	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/UniversalTensorSquares.json	ComparatorChallenges/UniversalTensorSquares.lean	104	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/VPVNP.json	ComparatorChallenges/VPVNP.lean	55	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/VariableWL.json	ComparatorChallenges/VariableWL.lean	126	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/VelocityHemisphere.json	ComparatorChallenges/VelocityHemisphere.lean	98	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/VertexAlgebraNet.json	ComparatorChallenges/VertexAlgebraNet.lean	826	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/VertexCover.json	ComparatorChallenges/VertexCover.lean	146	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/VertexCover.json	ComparatorChallenges/VertexCover.lean	150	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/VlasovMaxwell.json	ComparatorChallenges/VlasovMaxwell.lean	106	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/WLIdentification.json	ComparatorChallenges/WLIdentification.lean	142	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/WeakHessian.json	ComparatorChallenges/WeakHessian.lean	227	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/WeakMTWGlobalSupport.json	ComparatorChallenges/WeakMTWGlobalSupport.lean	75	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/WeightedSweepMoments.json	ComparatorChallenges/WeightedSweepMoments.lean	298	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/WeisfeilerLeman.json	ComparatorChallenges/WeisfeilerLeman.lean	268	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/WitnessedChoice.json	ComparatorChallenges/WitnessedChoice.lean	470	sorry	sorry
+no_config	openai-math/lean	ComparatorChallenges/YauCounterexample.json	ComparatorChallenges/YauCounterexample.lean	66	sorry	sorry

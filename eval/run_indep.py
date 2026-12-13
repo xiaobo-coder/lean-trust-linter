@@ -19,15 +19,20 @@ from indep_spec import INDEP_CASES  # noqa: E402
 SEED = 20261205
 
 
-def main():
-    data_root, out = sys.argv[1], sys.argv[2]
+def plan(data_root):
+    """(k, case, config path, insertion position) of every second-set case; also used by eval/ablation.py."""
     RS.CC_DATA[0] = data_root
     cfgs = CC.configs(data_root)
     rng = random.Random(SEED)
     chosen = rng.sample(cfgs, len(INDEP_CASES))
+    return [(k, dict(c), cfg, ("random", SEED + k)) for k, (c, cfg) in enumerate(zip(INDEP_CASES, chosen), 1001)]
+
+
+def main():
+    data_root, out = sys.argv[1], sys.argv[2]
     res = []
-    for k, (c, cfg) in enumerate(zip(INDEP_CASES, chosen), 1001):
-        r = RS.run_case(k, dict(c), cfg, ("random", SEED + k))
+    for k, c, cfg, position in plan(data_root):
+        r = RS.run_case(k, c, cfg, position)
         res.append(r)
         print(k, r["cls"], r["variant"][:40], r["leantrust"], r["grep2"], r["comparator_model"], r["leantrust_rules"],
               flush=True)

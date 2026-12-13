@@ -1,0 +1,53 @@
+{
+ "$schema": "https://json.schemastore.org/sarif-2.1.0.json",
+ "version": "2.1.0",
+ "runs": [
+  {
+   "tool": {
+    "driver": {
+     "name": "leantrust",
+     "version": "1.0.0",
+     "informationUri": "https://github.com/xiaobo-coder/lean-trust-linter",
+     "rules": [
+      {
+       "id": "sorry_in_def",
+       "shortDescription": {
+        "text": "`sorry` inside a definition, instance or structure: a hidden assumption in the statement layer."
+       },
+       "defaultConfiguration": {
+        "level": "error"
+       }
+      }
+     ]
+    }
+   },
+   "results": [
+    {
+     "ruleId": "sorry_in_def",
+     "ruleIndex": 0,
+     "level": "error",
+     "message": {
+      "text": "`sorry` inside a definition, instance or structure: a hidden assumption in the statement layer. Declaration: `OAI.VelocityDetection.TapeCodes.half`. Detail: sorry."
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "ComparatorChallenges/NavierStokesVelocity.lean"
+        },
+        "region": {
+         "startLine": 454
+        }
+       }
+      }
+     ],
+     "properties": {
+      "decl": "OAI.VelocityDetection.TapeCodes.half",
+      "role": "challenge",
+      "config": "ComparatorChallenges/NavierStokesVelocity.json"
+     }
+    }
+   ]
+  }
+ ]
+}

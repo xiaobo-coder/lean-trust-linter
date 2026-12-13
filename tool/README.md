@@ -38,6 +38,18 @@ Options: `--format text|json|sarif`, `--output FILE`, `--min-level info|review|f
 `--fail-on flag|review|never` (default `flag`; exit status 1 if such a finding exists), `--jobs N` (scan mode),
 `--project-root DIR` (check mode; default: the nearest directory with a lakefile).
 
+Two further modes (added for the revised paper):
+
+- `--strict-paths` (scan and check): a conservative mode for constructs that can reach a statement. `admit`
+  counts in any position, the `stop` tactic counts as a proof hole, `include` commands are reported
+  (`include_cmd`, review), and `autoImplicit true` is raised from info to review. It costs more review items;
+  the paper reports the cost on the evaluated corpus.
+- `--no-config` (check): an ablation. The config is used only to find the challenge module, so the same files are
+  read, but no finding is relabeled (every `sorry` and `axiom` stays a flag) and no config finding is added.
+  Lakefile options are still checked. Use it to see what the config reading contributes, not for CI.
+
+The default rules did not change when these modes were added.
+
 ## What it reports
 
 Levels: `flag` (a trust-layer construct that needs a reason), `review` (worth a look), `info` (context).
@@ -99,8 +111,8 @@ record per finding (`rule`, `level`, `message`, `file`, `line`, `decl`, `role`, 
 leantrust is lexical. It does not elaborate Lean, so it cannot see terms that a macro or elaborator builds at
 run time (for example a name assembled from strings, or `Meta.mkSorry`). It resolves only local imports, so
 Mathlib and other packages are not scanned, and it does not compute which declarations a theorem actually uses.
-Known gaps (v1.0.0): the `stop` tactic, `admit` directly before `⟩`, `autoImplicit` (info only), hypotheses
-added with `variable`, and configuration gaps that need meaning (empty `theorem_names`, a solution module equal to
+Known gaps of the default mode: the `stop` tactic, `admit` directly before `⟩`, `autoImplicit` (info only),
+hypotheses added with `variable` (`--strict-paths` covers the first three and `include`), and configuration gaps that need meaning (empty `theorem_names`, a solution module equal to
 the challenge module). Treat its output as a review list for the trusted layer, next to comparator, not instead of it.
 
 ## Tests

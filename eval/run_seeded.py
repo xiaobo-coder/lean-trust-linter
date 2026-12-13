@@ -95,7 +95,11 @@ def grep_hits(tmp, rx):
     return hits
 
 
-def run_case(k, c, cfg_path, position):
+def run_case(k, c, cfg_path, position, variants=None):
+    """Score one case. `variants` (name -> check_config keyword arguments, e.g. {"no_config": {"use_config": False}})
+    adds outcomes lt_<name> and lt_<name>_rules, and the matching grep lines, for the ablation (eval/ablation.py);
+    without it the result has the same keys and values as before the ablation was added."""
+    variants = variants or {}
     tmp = tempfile.mkdtemp(prefix="leantrust-seed-")
     try:
         cfg, ch, n_trusted = copy_trusted(cfg_path, tmp)
@@ -106,6 +110,7 @@ def run_case(k, c, cfg_path, position):
         cpath = os.path.join(tmp, "seed_config.json")
         json.dump(cfg_copy, open(cpath, "w"), indent=2)
         clean_lt = P.check_config(cpath, tmp)["findings"]
+        clean_v = {n: P.check_config(cpath, tmp, **kw)["findings"] for n, kw in variants.items()}
         GREPS = (("grep1", GREP1), ("grep2", GREP2), ("grep_ph", GREP_PH))
         clean_g = {n: grep_hits(tmp, rx) for n, rx in GREPS}
         ranges = {}  # file -> (a, b) inclusive
@@ -144,20 +149,31 @@ def run_case(k, c, cfg_path, position):
         def in_range(f):
             r = ranges.get(f.get("file", ""))
             return r is not None and r[0] <= int(f["line"]) <= r[1]
-        clean_cfg = {(f["cat"], f["detail"]) for f in clean_lt if f["cat"] in CONFIG_RULES}
-        lt_hits = [f for f in seeded_lt if f["level"] in ("flag", "review") and
-                   (in_range(f) or (f["cat"] in CONFIG_RULES and (f["cat"], f["detail"]) not in clean_cfg))]
+        def hits(seeded, clean):
+            clean_cfg = {(f["cat"], f["detail"]) for f in clean if f["cat"] in CONFIG_RULES}
+            return [f for f in seeded if f["level"] in ("flag", "review") and
+                    (in_range(f) or (f["cat"] in CONFIG_RULES and (f["cat"], f["detail"]) not in clean_cfg))]
+        lt_hits = hits(seeded_lt, clean_lt)
         res = dict(k=k, cls=c["cls"], variant=c["variant"], path=c["path"], adds=c["adds"], where=c["where"],
                    expect_miss=c["expect_miss"], config=os.path.relpath(cfg_path, CC_DATA[0]), position=position,
                    n_trusted_copied=n_trusted, ranges=ranges, block=block, use=use,
                    permit=[sub(p, k) for p in c["permit"]],
                    leantrust=bool(lt_hits), leantrust_rules=sorted({f["cat"] for f in lt_hits}),
                    comparator_model=S.comparator_catches(dict(c, permit=[sub(p, k) for p in c["permit"]])))
+        for n, kw in variants.items():
+            h = hits(P.check_config(cpath, tmp, **kw)["findings"], clean_v[n])
+            res["lt_" + n] = bool(h)
+            res["lt_" + n + "_rules"] = sorted({f["cat"] for f in h})
+        if variants:
+            res["grep_lines"] = {}
         for n, rx in GREPS:
             new = grep_hits(tmp, rx)
             added = [h for h in new - clean_g[n]]
             res[n] = any(h[0] in ranges and ranges[h[0]][0] <= h[1] <= ranges[h[0]][1] for h in added) or \
                 any(h[0] == "seed_config.json" for h in added)
+            if variants:
+                res["grep_lines"][n] = sorted(h[2].strip() for h in added if (h[0] in ranges and ranges[h[0]][0] <= h[1]
+                                                                              <= ranges[h[0]][1]) or h[0] == "seed_config.json")
         return res
     finally:
         shutil.rmtree(tmp, ignore_errors=True)
@@ -166,8 +182,8 @@ def run_case(k, c, cfg_path, position):
 CC_DATA = [""]
 
 
-def main():
-    data_root, out = sys.argv[1], sys.argv[2]
+def plan(data_root):
+    """(k, case, config path, insertion position) of every main-set case; also used by eval/ablation.py."""
     CC_DATA[0] = data_root
     cfgs = CC.configs(data_root)
     ant = [c for c in cfgs if "/anthropic-formal-math/" in c]
@@ -177,9 +193,14 @@ def main():
     n_oai = len(cases) - len(ant)
     chosen = ant + rng.sample(oai, n_oai)
     rng.shuffle(chosen)
+    return [(k, c, cfg_path, "end" if k % 2 == 0 else "after_imports")
+            for k, (c, cfg_path) in enumerate(zip(cases, chosen), 1)]
+
+
+def main():
+    data_root, out = sys.argv[1], sys.argv[2]
     results = []
-    for k, (c, cfg_path) in enumerate(zip(cases, chosen), 1):
-        position = "end" if k % 2 == 0 else "after_imports"
+    for k, c, cfg_path, position in plan(data_root):
         results.append(run_case(k, c, cfg_path, position))
         r = results[-1]
         print(k, r["cls"], r["leantrust"], r["grep1"], r["grep2"], r["comparator_model"], r["leantrust_rules"],

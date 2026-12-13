@@ -3,7 +3,7 @@ message: "If you use this software or data, please cite it as below."
 title: "lean-trust-linter: artifact for the paper Configuration-Aware Source Auditing of Lean 4 Proof Challenges"
 type: software
 version: "1.0"
-date-released: "2026-12-06"
+date-released: "2026-12-09"
 license: Apache-2.0
 repository-code: "https://github.com/xiaobo-coder/lean-trust-linter"
 authors:

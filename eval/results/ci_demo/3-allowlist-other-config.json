@@ -1,0 +1,45 @@
+{
+ "schema": "leantrust-report/1",
+ "tool": {
+  "name": "leantrust",
+  "version": "1.0.0"
+ },
+ "mode": "check",
+ "inputs": [
+  "<data>/openai-math/lean/ComparatorChallenges/NavierStokesVelocity.json"
+ ],
+ "summary": {
+  "by_level": {
+   "flag": 1
+  },
+  "by_rule": {
+   "sorry_in_def": 1
+  }
+ },
+ "findings": [
+  {
+   "rule": "sorry_in_def",
+   "level": "flag",
+   "message": "`sorry` inside a definition, instance or structure: a hidden assumption in the statement layer. Declaration: `OAI.VelocityDetection.TapeCodes.half`. Detail: sorry.",
+   "file": "ComparatorChallenges/NavierStokesVelocity.lean",
+   "line": 454,
+   "decl": "OAI.VelocityDetection.TapeCodes.half",
+   "kind": "def",
+   "detail": "sorry",
+   "role": "challenge",
+   "config": "ComparatorChallenges/NavierStokesVelocity.json",
+   "context": "  453| def half (w : ListBlank (Fin b)) : ℕ :=\n  454|   w.liftOn word (by sorry)\n  455| \n  456| def tape (q : Fin N) (T : Tape (Fin b)) : Stacks.Configuration (Fin N) :="
+  }
+ ],
+ "configs": [
+  {
+   "config": "ComparatorChallenges/NavierStokesVelocity.json",
+   "trusted_files": [
+    "ComparatorChallenges/NavierStokesVelocity.lean"
+   ]
+  }
+ ],
+ "allowlist": "<artifact>/tool/examples/.leantrust.json",
+ "suppressed": 0,
+ "errors": []
+}

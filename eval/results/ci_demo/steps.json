@@ -1,0 +1,50 @@
+[
+ {
+  "step": "1-no-allowlist",
+  "config": "DefocusingNLS.json",
+  "allowlist": false,
+  "command": "leantrust check <data>/openai-math/lean/ComparatorChallenges/DefocusingNLS.json --format sarif --fail-on review --show-suppressed",
+  "exit_status": 1,
+  "verdict": "fail",
+  "findings": 15,
+  "suppressed": 0,
+  "active_by_rule": {
+   "env_meta_cmd": 15
+  },
+  "sarif_results": 15,
+  "sarif_suppressions": 0,
+  "suppression_reasons": []
+ },
+ {
+  "step": "2-allowlist",
+  "config": "DefocusingNLS.json",
+  "allowlist": true,
+  "command": "leantrust check <data>/openai-math/lean/ComparatorChallenges/DefocusingNLS.json --format sarif --fail-on review --show-suppressed --allowlist <artifact>/tool/examples/.leantrust.json",
+  "exit_status": 0,
+  "verdict": "pass",
+  "findings": 15,
+  "suppressed": 15,
+  "active_by_rule": {},
+  "sarif_results": 15,
+  "sarif_suppressions": 15,
+  "suppression_reasons": [
+   "elaboration cache reset (auxLemmas / matcher cache); adds no declaration"
+  ]
+ },
+ {
+  "step": "3-allowlist-other-config",
+  "config": "NavierStokesVelocity.json",
+  "allowlist": true,
+  "command": "leantrust check <data>/openai-math/lean/ComparatorChallenges/NavierStokesVelocity.json --format sarif --fail-on review --show-suppressed --allowlist <artifact>/tool/examples/.leantrust.json",
+  "exit_status": 1,
+  "verdict": "fail",
+  "findings": 1,
+  "suppressed": 0,
+  "active_by_rule": {
+   "sorry_in_def": 1
+  },
+  "sarif_results": 1,
+  "sarif_suppressions": 0,
+  "suppression_reasons": []
+ }
+]

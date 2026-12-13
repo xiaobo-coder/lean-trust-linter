@@ -5,12 +5,15 @@
   leantrust rules           list the rules
 
 Common options: --format text|json|sarif, --output FILE, --min-level info|review|flag,
---fail-on flag|review|never (exit 1 if a finding at or above this level is reported; default flag), --jobs N.
+--fail-on flag|review|never (exit 1 if a finding at or above this level is reported; default flag), --jobs N,
+--strict-paths (conservative rules for constructs that can reach a statement), and for check: --no-config
+(ablation: read the same files but ignore the config's names, axioms and settings).
 leantrust only reads files as text. It never runs Lean, Lake, or any script of the scanned project.
 """
 import argparse
 import os
 import sys
+from functools import partial
 from multiprocessing import Pool
 
 from . import __version__
@@ -34,10 +37,10 @@ def lean_files(paths):
                     yield os.path.join(dp, f)
 
 
-def scan_file(path):
+def scan_file(path, strict=False):
     try:
         with open(path, encoding="utf-8", errors="replace") as fh:
-            r = R.scan_text(fh.read())
+            r = R.scan_text(fh.read(), strict=strict)
         return [dict(f, file=path, path=path) for f in r["findings"]], ""
     except Exception as e:  # report and continue
         return [], "%s: %r" % (path, e)
@@ -59,8 +62,13 @@ def _parser():
                                             "project root, if present)")
         sp.add_argument("--no-inline", action="store_true", help="ignore inline `-- leantrust: allow` markers")
         sp.add_argument("--show-suppressed", action="store_true")
+        sp.add_argument("--strict-paths", action="store_true",
+                        help="conservative rules: admit anywhere, the stop tactic, include commands, autoImplicit")
         if name == "check":
             sp.add_argument("--project-root", help="Lake project root (default: nearest dir with a lakefile)")
+            sp.add_argument("--no-config", action="store_true",
+                            help="ablation: use the config only to find the challenge; no relabeling, no config "
+                                 "findings")
     sub.add_parser("rules")
     return ap
 
@@ -79,11 +87,12 @@ def main(argv=None):
     if args.cmd == "scan":
         files = list(lean_files(args.inputs))
         findings = []
+        fn = partial(scan_file, strict=args.strict_paths)
         if args.jobs > 1:
             with Pool(args.jobs) as pool:
-                results = pool.map(scan_file, files, chunksize=64)
+                results = pool.map(fn, files, chunksize=64)
         else:
-            results = map(scan_file, files)
+            results = map(fn, files)
         for fs, err in results:
             findings += fs
             if err:
@@ -92,11 +101,15 @@ def main(argv=None):
     else:
         findings, cache, checked, roots = [], {}, [], []
         for c in args.inputs:
-            r = P.check_config(c, args.project_root, cache)
+            r = P.check_config(c, args.project_root, cache, use_config=not args.no_config, strict=args.strict_paths)
             findings += r["findings"]
             roots.append(r["project_root"])
             checked.append(dict(config=r["config"], trusted_files=r["trusted_files"]))
         extra["configs"] = checked
+        if args.no_config:
+            extra["no_config"] = True
+    if args.strict_paths:
+        extra["strict_paths"] = True
     allow, allow_path = [], args.allowlist
     if allow_path is None and args.cmd == "check":
         cands = [os.path.join(r, ".leantrust.json") for r in dict.fromkeys(roots)]

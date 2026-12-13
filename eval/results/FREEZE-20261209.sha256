@@ -1,0 +1,12 @@
+# Frozen before the held-out and elaboration runs, 2026-12-09T06:10Z. Tool, rules and allowlist entry are not changed after this point.
+25f85955dd6c147f3651cc5b8c7bd22609b2b587b0968b677ca5d8d0a0d63173  tool/leantrust/__init__.py
+13a1a5b340cdcfc1902b62be90e508c7c71886000d5bf087e7854aadf09fb35e  tool/leantrust/__main__.py
+5ae53d24c5d167284bd8757464cf5fc6cee937bd7afcd9e3fd508408623ffe5d  tool/leantrust/cli.py
+8940ede06a917330887af71d466761acc84fcdf117f5fbcae7a355cba5c7dc40  tool/leantrust/lex.py
+0c1721eab6ead264ba1cf26fd7a05f10ab089332ea657a9da570372fb9ad2483  tool/leantrust/project.py
+86b2e4283c2caabf1f379860817924b2f0961330bf5f94ed9ac574a29da9446b  tool/leantrust/report.py
+8d46129628143c917e4761d3323d938b11e82d45b1cc7efb42d695616eadede9  tool/leantrust/rules.py
+d9fb2e47d127200a71c21b1145469d682b29719a098bcb7efe52e0b8d7a31b7f  tool/leantrust/suppress.py
+19068adf910344b39f5147cdfcaee10eb2b4891f535594f99c3629baaa9f699a  tool/examples/.leantrust.json
+19068adf910344b39f5147cdfcaee10eb2b4891f535594f99c3629baaa9f699a  eval/allowlist-cache-reset.json
+f7924863063303e6f0137d7ba27011d0da50d887bd6ad594df5a88ac84b60c3f  eval/label_alerts.py

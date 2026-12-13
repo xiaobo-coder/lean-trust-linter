@@ -1,5 +1,5 @@
-"""Write paper/numbers.tex (LaTeX macros) and paper/tab_seeded.tex from eval/results/*. Every number in the
-paper comes from here.
+"""Write paper/numbers.tex (LaTeX macros) and the generated tables paper/tab_seeded.tex, tab_paths.tex and
+tab_ablation.tex (with ranking marks) from eval/results/*. Every number in the paper comes from here.
 
 python3 -I eval/make_numbers.py <results_dir> <paper_dir> <tool_dir>
 """
@@ -26,6 +26,30 @@ def num(x, d=0):
 
 def pct(a, b, d=1):
     return ("%." + str(d) + "f") % (100.0 * a / b)
+
+
+# Ranking marks for the comparison tables (house rule, stated in each table note): the best value is \best{}
+# (bold + underline), the second best \second{} (gray + underline). Only measured detectors or variants are
+# ranked, never n and never the comparator scope model. Ties share a mark. When higher is better, a zero count
+# (a detector that found nothing) is never marked. Marks change formatting only; every number stays the same.
+def rank_marks(vals, higher=True):
+    """Return the mark ('best', 'second' or None) for each value in vals."""
+    order = sorted(set(vals), reverse=higher)
+    best = order[0]
+    second = order[1] if len(order) > 1 else None
+    out = []
+    for v in vals:
+        m = "best" if v == best else ("second" if v == second else None)
+        if higher and v == 0:
+            m = None
+        out.append(m)
+    return out
+
+
+def marked(vals, higher=True, shown=None):
+    """Format vals (or the strings in shown) with their ranking marks."""
+    shown = shown or ["%d" % v for v in vals]
+    return [("\\%s{%s}" % (m, s)) if m else s for m, s in zip(rank_marks(vals, higher), shown)]
 
 
 # corpus
@@ -206,12 +230,12 @@ with open(os.path.join(paper, "tab_paths.tex"), "w") as fo:
         for p_, lab_ in pnames:
             b = S_["by_path"][p_]
             vals = [b[x] for x in tl]
-            best = max(vals)
-            cells = ["\\best{%d}" % v if v == best and len(set(vals)) > 1 else "%d" % v for v in vals]
+            # rank the four measured detectors; the comparator column is modeled scope and stays unranked
+            cells = marked(vals[:4]) + ["%d" % v for v in vals[4:]]
             fo.write("\\quad %s & %d & %s \\\\\n" % (lab_, b["n"], " & ".join(cells)))
         fa_ = [S_["decoy_false_alarms"][x] for x in tl[:4]]
         fo.write("\\quad Decoys flagged & %d & %s & n/a \\\\\n" % (S_["n_decoy"], " & ".join(
-            "\\best{%d}" % v if v == min(fa_) else "%d" % v for v in fa_)))
+            marked(fa_, higher=False))))
     fo.write("\\bottomrule\n\\end{tabular}\n")
 # historical
 hb = {(h["challenge"], h["version"]): h for h in hist}
@@ -234,6 +258,88 @@ from leantrust import rules as R  # noqa: E402
 M["NRules"] = num(len(R.RULES))
 M["NRulesFlag"] = num(sum(1 for v in R.RULES.values() if v[0] == "flag"))
 
+# ablation (eval/ablation.py), candidate trace (eval/candidate_trace.py), CI demo (eval/ci_demo.py)
+ab = J("ablation.json")
+ac, asd = ab["corpus"], ab["seeded"]
+VAR = (("grep_basic", "grep1", "GOne"), ("grep_ext", "grep2", "GTwo"), ("grep_ph", "grep_ph", "GPh"),
+       ("no_config", "no_config", "NoCfg"), ("full", "leantrust", "Full"), ("strict", "strict", "Strict"))
+for cv, sv_, tag in VAR:
+    M["Abl%sItems" % tag] = num(ac[cv]["items"])
+    M["Abl%sCand" % tag] = num(ac[cv]["candidates_found"])
+    for st, stag in (("main", "Main"), ("second", "Sec")):
+        x = asd[st][sv_]
+        M["Abl%s%sMiss" % (tag, stag)] = num(asd[st]["n_positive"] - x["detected"] + x["partial"])
+        M["Abl%s%sDec" % (tag, stag)] = num(x["decoy_alarms"])
+        M["Abl%s%sStmtDirect" % (tag, stag)] = num(x["statement_direct"])
+        M["Abl%s%sPartial" % (tag, stag)] = num(x["partial"])
+M["AblFullAllowItems"] = num(ac["full_allowlist"]["items"])
+M["AblNoCfgExtra"] = num(ac["no_config"]["extra_items"])
+M["AblNoCfgMissing"] = num(ac["no_config"]["missing_items"])
+M["AblNoCfgFactor"] = num(ac["no_config"]["items"] / ac["full"]["items"], 1)
+M["AblStrictNew"] = num(ac["strict"]["new_items"])
+M["AblStrictNewFamilies"] = num(len(ac["strict"]["new_by_family"]))
+M["AblStrictNewInclude"] = num(ac["strict"]["new_by_family"].get("section_hypothesis", 0))
+ai = [l.rstrip("\n").split("\t") for l in open(os.path.join(res, "ablation_items.tsv"), encoding="utf-8")][1:]
+M["AblStrictNewFiles"] = num(len({(r[1], r[3]) for r in ai if r[0] == "strict"}))
+M["SupWindowOnly"] = num(ac["full_allowlist"]["suppressed_by_window_only"])
+M["SupCandidates"] = num(ac["full_allowlist"]["suppressed_candidates"])
+M["AblSecNStmt"] = num(asd["second"]["n_statement"])
+M["AblMainNStmt"] = num(asd["main"]["n_statement"])
+ct = {r["id"]: r for r in J("candidate_trace.json")}
+for i, tag in ((3, "CharVar"), (4, "Cartier"), (5, "Hodge")):
+    M["Trace%sFiles" % tag] = num(ct[i]["n_trusted_files"])
+    M["Trace%sReach" % tag] = num(ct[i]["n_files_with_reachable_decls"])
+    M["Trace%sDecls" % tag] = num(ct[i]["n_decls"])
+    M["Trace%sReachDecls" % tag] = num(ct[i]["n_reachable_decls"])
+cd = {r["step"][0]: r for r in json.load(open(os.path.join(res, "ci_demo", "steps.json")))}
+for k, tag in (("1", "One"), ("2", "Two"), ("3", "Three")):
+    M["CIStep%sFindings" % tag] = num(cd[k]["findings"])
+    M["CIStep%sSuppressed" % tag] = num(cd[k]["suppressed"])
+    M["CIStep%sExit" % tag] = num(cd[k]["exit_status"])
+# ablation table: one counting unit for every variant
+rows_ab = [("grep-basic", "grep_basic", "grep1", "GOne"), ("grep-ext", "grep_ext", "grep2", "GTwo"),
+           ("grep-ph", "grep_ph", "grep_ph", "GPh"),
+           ("\\tool{} \\lt{-{}-no-config}", "no_config", "no_config", "NoCfg"),
+           ("\\tool{} (default)", "full", "leantrust", "Full"),
+           ("\\quad after the allowlist entry", "full_allowlist", None, None),
+           ("\\tool{} \\lt{-{}-strict-paths}", "strict", "strict", "Strict")]
+with open(os.path.join(paper, "tab_ablation.tex"), "w") as fo:
+    fo.write("%% generated by eval/make_numbers.py; do not edit\n\\begin{tabular}{@{}l r r r r r r@{}}\n\\toprule\n"
+             "& \\multicolumn{3}{c}{Corpus (%s configurations)} & \\multicolumn{3}{c}{Seeded sets} \\\\\n"
+             "\\cmidrule(lr){2-4}\\cmidrule(l){5-7}\n"
+             "Variant & Items & Cand. & Comm. & Miss (%d) & Miss (%d) & Decoys (%d) \\\\\n\\midrule\n"
+             % (M["NConfigs"], asd["main"]["n_positive"], asd["second"]["n_positive"],
+                asd["main"]["n_decoy"] + asd["second"]["n_decoy"]))
+    # one row of values per variant: (value, shown text) per column; the allowlist row is fitted to the corpus,
+    # was not run on the seeded sets, and is not ranked
+    ab_rows = []
+    for label, cv, sv_, tag in rows_ab:
+        x = ac[cv]
+        vals = [(x["items"], num(x["items"])),
+                (x["candidates_found"], "%d/%d" % (x["candidates_found"], x["candidates"])),
+                (x.get("comment_or_string_items", 0), num(x.get("comment_or_string_items", 0)))]
+        if sv_ is None:
+            vals += [(None, "--")] * 3
+        else:
+            m_, s_ = asd["main"][sv_], asd["second"][sv_]
+            mm = asd["main"]["n_positive"] - m_["detected"] + m_["partial"]
+            ms_ = asd["second"]["n_positive"] - s_["detected"] + s_["partial"]
+            dd = m_["decoy_alarms"] + s_["decoy_alarms"]
+            vals += [(mm, num(mm)), (ms_, num(ms_)), (dd, num(dd))]
+        ab_rows.append((label, sv_ is not None, vals))
+    # per column: fewer items, comment matches, misses and decoys are better; more candidates found is better
+    ab_higher = (False, True, False, False, False, False)
+    ranked = [i for i, r in enumerate(ab_rows) if r[1]]
+    ab_cells = [[v[1] for v in r[2]] for r in ab_rows]
+    for c, hi in enumerate(ab_higher):
+        col = [ab_rows[i][2][c][0] for i in ranked]
+        for i, m in zip(ranked, rank_marks(col, hi)):
+            if m:
+                ab_cells[i][c] = "\\%s{%s}" % (m, ab_cells[i][c])
+    for (label, _, _), cells in zip(ab_rows, ab_cells):
+        fo.write("%s & %s \\\\\n" % (label, " & ".join(cells)))
+    fo.write("\\bottomrule\n\\end{tabular}\n")
+
 with open(os.path.join(paper, "numbers.tex"), "w") as fo:
     fo.write("% generated by eval/make_numbers.py; do not edit\n")
     for k, v in sorted(M.items()):
@@ -250,19 +356,8 @@ tools = ("leantrust", "grep1", "grep2", "grep_ph", "comparator_model")
 
 
 def mark(vals):
-    """Best and second-best of the four detectors; the comparator column is modeled scope and stays unranked."""
-    det = vals[:4]
-    best = max(det)
-    second = max([v for v in det if v < best], default=None)
-    cells = []
-    for v in det:
-        s = "%d" % v
-        if v == best and best > 0:
-            s = "\\best{%s}" % s
-        elif second is not None and second > 0 and v == second:
-            s = "\\second{%s}" % s
-        cells.append(s)
-    return cells + ["%d" % v for v in vals[4:]]
+    """Rank the four measured detectors; the comparator column is modeled scope and stays unranked."""
+    return marked(vals[:4]) + ["%d" % v for v in vals[4:]]
 
 
 rows = []
@@ -278,8 +373,9 @@ with open(os.path.join(paper, "tab_seeded.tex"), "w") as fo:
              "Defect class & $n$ & \\tool{} & grep-basic & grep-ext & grep-ph & comp.\\ model \\\\\n\\midrule\n")
     fo.write("\n".join(rows) + "\n\\midrule\n")
     fo.write("All seeded defects & %d & %s \\\\\n" % (n, " & ".join(mark(tot))))
-    fo.write("\\quad Share of cases (\\%%) & & %s \\\\\n" % " & ".join(pct(v, n) for v in tot))
+    fo.write("\\quad Share of cases (\\%%) & & %s \\\\\n" % " & ".join(
+        marked(tot[:4], shown=[pct(v, n) for v in tot[:4]]) + [pct(v, n) for v in tot[4:]]))
     fo.write("\\midrule\nDecoys flagged (false alarms) & %d & %s & n/a \\\\\n" % (d, " & ".join(
-        ("\\best{%d}" % v if v == min(fa[:4]) else "%d" % v) for v in fa[:4])))
+        marked(fa[:4], higher=False))))
     fo.write("\\bottomrule\n\\end{tabular}\n")
 print(len(M), "macros")

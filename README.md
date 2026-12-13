@@ -20,6 +20,9 @@ bases. It never runs Lean, Lake or project scripts.
 | `eval/seeded.py` | main seeded-defect specification (7 classes, 56 defects, 16 decoys) and the comparator model |
 | `eval/indep_spec.py` | second, spec-based seeded-defect set |
 | `eval/*.py`, `eval/run_all.sh` | evaluation scripts |
+| `eval/ablation.py` | ablation in one counting unit: grep baselines, `--no-config`, default, allowlist, `--strict-paths` |
+| `eval/candidate_trace.py` | lexical dependency trace for the five candidates (no Lean) |
+| `eval/ci_demo.py` | worked CI review on two corpus configurations (gate `--fail-on review`) |
 | `eval/make_numbers.py` | writes every number and generated table of the paper from `eval/results/` |
 | `eval/results/` | per-case outcomes, findings, summaries, alert labels, test log |
 | `eval/results/labels_*.tsv`, `grep_ph_labels.tsv` | precision labels (assigned by an AI coder; see below) |
@@ -28,6 +31,10 @@ bases. It never runs Lean, Lake or project scripts.
 | `eval/results/labels_recheck_codex_nonblind.tsv` | non-blind re-check (first labels visible) |
 | `eval/results/LABEL-RECHECK-CODEX-BLIND.md` | method and results of the blind re-check |
 | `eval/results/codex_recheck_blind/` | exact prompts, items, schemas, answers and analysis of the blind re-check |
+| `eval/results/ablation.json`, `ablation_items.tsv`, `ablation_seeded.jsonl` | ablation outputs; the TSV lists every item that `--strict-paths` or `--no-config` adds, with its source line |
+| `eval/results/candidate_trace.json`, `candidate_review.tsv` | trace output and the source reading of each candidate (AI assistant, not expert-confirmed) |
+| `eval/results/ci_demo/` | JSON and SARIF reports and exit statuses of the worked CI review |
+| `eval/results/FREEZE-20261209.sha256` | hashes of the tool, rules and allowlist entry, frozen for later held-out runs |
 | `eval/results/pilot_llm_screen_summary.json` | summary metrics of an earlier LLM fidelity-screen pilot cited in the paper |
 | `MANIFEST.sha256` | SHA-256 of every file |
 
@@ -38,6 +45,8 @@ pip install "git+https://github.com/xiaobo-coder/lean-trust-linter@v1.0#subdirec
 leantrust check comparator*.json                      # config-aware check
 leantrust check comparator*.json --format sarif -o leantrust.sarif
 leantrust scan path/to/project --min-level flag       # plain scan, no config
+leantrust check comparator*.json --strict-paths       # conservative rules (more items)
+leantrust check comparator*.json --no-config          # ablation: ignore the config's names and axioms
 leantrust rules
 ```
 
@@ -53,7 +62,8 @@ cd tool && python3 -I -m unittest discover -s tests -t . && cd ..
 mkdir -p out && python3 -I eval/make_numbers.py eval/results out tool
 ```
 
-`out/numbers.tex`, `out/tab_seeded.tex` and `out/tab_paths.tex` hold every number and generated table of the paper.
+`out/numbers.tex`, `out/tab_seeded.tex`, `out/tab_paths.tex` and `out/tab_ablation.tex` hold every number and
+generated table of the paper.
 
 ### 2. Full evaluation (needs the public corpora)
 
@@ -75,8 +85,10 @@ cd .. && sh eval/run_all.sh $D
 
 Treat the clones as untrusted data: the scripts read them as text and never build or run them; do not run `lake`
 in them. `run_all.sh` overwrites `eval/results/` (keep a copy to compare) and writes the numbers and tables to
-`out/`. The seeded runs copy challenge files into temporary folders and delete them afterwards. Scan-mode timing depends on the machine and its load; all other
-outputs are deterministic (fixed seed 20261204). `labels_scan_sample_verdicts.tsv`, `grep_ph_labels.tsv` and the
+`out/`. The seeded runs copy challenge files into temporary folders and delete them afterwards. Scan-mode timing depends on the machine and its load. `scan_flags.jsonl` is written in the order in which parallel
+workers finish, so its line order, and therefore the random sample in `labels_scan_sample.tsv`, can differ between
+runs; the shipped sample is the one that was labeled (keep a copy before running). All other outputs are
+deterministic (fixed seeds 20261204 and 20261205). `labels_scan_sample_verdicts.tsv`, `grep_ph_labels.tsv` and the
 re-check files are labels, not script outputs, and `run_all.sh` does not change them.
 
 ## Labels

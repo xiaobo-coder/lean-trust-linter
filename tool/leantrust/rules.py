@@ -6,6 +6,11 @@ contains a trust-relevant term (`macro_hides_term`), `attribute [implemented_by 
 commands, and rule metadata for reports.
 
 scan_text(text) -> dict(imports, decls=[...], findings=[...]).
+
+strict=True (CLI --strict-paths) is a conservative mode for constructs that can reach a statement:
+`admit` counts in any position, the `stop` tactic counts as a proof hole, `include` commands are reported
+(`include_cmd`, review), and `autoImplicit true` is raised from info to review. It was added after the second
+seeded set showed these misses; the default rules did not change.
 """
 import bisect
 import re
@@ -39,6 +44,8 @@ RULES = {
     "noncomputable": ("info", "`noncomputable` declaration."),
     "import_lean_meta": ("info", "Imports Lean's metaprogramming API."),
     "local_instance_attr": ("info", "Local instance attribute."),
+    "include_cmd": ("review", "An `include` command: section variables become hypotheses of later theorems "
+                              "(--strict-paths only)."),
     # project/config rules (added by leantrust.project)
     "placeholder": ("info", "`sorry` proof of a theorem that the comparator config names (expected in a challenge)."),
     "sorry_in_def_named": ("review", "`sorry` inside a definition that the config names in `definition_names`."),
@@ -60,9 +67,15 @@ ADMIT_TACTIC_BEFORE = re.compile(r"(?:\bby|;|<;>|·|\n)[ \t]*$")
 ADMIT_TACTIC_AFTER = re.compile(r"[ \t]*(?:$|\n|;|<;>|\)|\])")
 
 
-def _is_sorry(text, m):
-    if m.group(1) == "sorry":
+SORRY_STRICT = re.compile(r"(?<![\w.'«`])(sorry|admit|stop)(?![\w'!?»])")
+INCLUDE_CMD = re.compile(r"^[ \t]*include\s+\S", re.M)
+
+
+def _is_sorry(text, m, strict=False):
+    if m.group(1) == "sorry" or (strict and m.group(1) == "admit"):
         return True
+    if m.group(1) == "stop":  # strict only: `stop` admits the rest of a tactic block
+        return bool(ADMIT_TACTIC_BEFORE.search(text[max(0, m.start() - 40):m.start()]))
     return bool(ADMIT_TACTIC_BEFORE.search(text[max(0, m.start() - 40):m.start()])) and \
         bool(ADMIT_TACTIC_AFTER.match(text, m.end()))
 
@@ -129,15 +142,16 @@ def _custom_extents(code, ds):
     return out
 
 
-def scan_text(text, want_refs=False, context=True):
+def scan_text(text, want_refs=False, context=True, strict=False):
     code, _ = L.strip(text)
+    sorry_rx = SORRY_STRICT if strict else SORRY
     raw = text.split("\n")
     line_of = _Lines(code)
     ds = L.decls(code)
     findings = []
 
     def add(cat, line, decl=None, detail=""):
-        lvl = FLAG[cat]
+        lvl = "review" if strict and cat == "set_option_semantic" else FLAG[cat]
         show = context and (lvl in ("flag", "review") or (cat == "custom_syntax" and detail in (
             "macro", "macro_rules", "elab", "elab_rules", "syntax")))
         findings.append(dict(cat=cat, level=lvl, line=line, decl=(decl or {}).get("full", ""),
@@ -167,8 +181,8 @@ def scan_text(text, want_refs=False, context=True):
         body = d["body"]
         off = d["start"]
         tp_off = len(body) - len(d["type_part"]) - len(d["value"])
-        for sm in SORRY.finditer(body):
-            if not _is_sorry(body, sm):
+        for sm in sorry_rx.finditer(body):
+            if not _is_sorry(body, sm, strict):
                 continue
             if ANSWER_SORRY.search(body[max(0, sm.start() - 12):sm.end() + 2]):
                 continue
@@ -219,6 +233,9 @@ def scan_text(text, want_refs=False, context=True):
     for rx in (ENVMETA_CMD, ENVMETA_API):
         for mm in rx.finditer(code):
             add("env_meta_cmd", line_of(mm.start(1)), _decl_at(ds, mm.start(1)), mm.group(1))
+    if strict:
+        for mm in INCLUDE_CMD.finditer(code):
+            add("include_cmd", line_of(mm.start()), _decl_at(ds, mm.start()), mm.group(0).strip()[:80])
     for mm in LOCAL_INST.finditer(code):
         add("local_instance_attr", line_of(mm.start()), None, mm.group(0).strip()[:80])
     imps = L.imports(code)
@@ -227,8 +244,8 @@ def scan_text(text, want_refs=False, context=True):
             add("import_lean_meta", 1, None, im)
             break
     # sorry outside recognized declarations (not inside a custom-syntax body, reported above)
-    for sm in SORRY.finditer(code):
-        if not _is_sorry(code, sm) or in_custom(sm.start()):
+    for sm in sorry_rx.finditer(code):
+        if not _is_sorry(code, sm, strict) or in_custom(sm.start()):
             continue
         if not any(a <= sm.start() < b for a, b in covered):
             add("sorry_toplevel", line_of(sm.start()), None, sm.group(1))

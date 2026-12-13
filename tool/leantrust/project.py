@@ -12,6 +12,10 @@ each trusted file, and re-labels findings with the config in mind:
   - an `axiom` whose name is in `permitted_axioms` -> kept, but downgraded to info.
 It adds config findings: extra permitted axioms, nanoda off or missing, a trusted base wider than the challenge
 file, config names not declared in the challenge file, and checking-weakening options in the lakefile.
+
+use_config=False (CLI --no-config) is an ablation: the config is used only to find the challenge
+module, so the files read are the same; no finding is relabeled and no config finding is added. Lakefile options
+are still checked. strict=True (CLI --strict-paths) uses the conservative rules of leantrust.rules.
 """
 import json
 import os
@@ -64,7 +68,7 @@ def _read(path):
         return fh.read()
 
 
-def closure(start, roots, cache):
+def closure(start, roots, cache, strict=False):
     """Local import closure of `start` (a file path). Unresolved imports are external (Mathlib etc.)."""
     seen, stack = [], [start]
     while stack:
@@ -73,7 +77,7 @@ def closure(start, roots, cache):
             continue
         seen.append(f)
         if f not in cache:
-            cache[f] = R.scan_text(_read(f))
+            cache[f] = R.scan_text(_read(f), strict=strict)
         for im in cache[f]["imports"]:
             g = resolve(im, roots)
             if g is not None and g not in seen:
@@ -99,8 +103,10 @@ def _strip_comments(text, name):
     return re.sub(r"(?m)^\s*#[^\n]*", blank, text)
 
 
-def check_config(config_path, project_root=None, cache=None):
+def check_config(config_path, project_root=None, cache=None, use_config=True, strict=False):
     cache = {} if cache is None else cache
+    if strict:  # strict scans are cached apart from default ones
+        cache = cache.setdefault("__strict__", {})
     with open(config_path, encoding="utf-8") as fh:
         cfg = json.load(fh)
     root = os.path.abspath(project_root) if project_root else find_project_root(config_path)
@@ -117,7 +123,7 @@ def check_config(config_path, project_root=None, cache=None):
     if cfg.get("solution_module") and so is None:
         out.append(_finding("config_unresolved", cfg_rel, 1, "solution_module %s" % cfg.get("solution_module"),
                             config=cfg_rel))
-    trusted = closure(ch, roots, cache)
+    trusted = closure(ch, roots, cache, strict)
     thm = set(cfg.get("theorem_names", []))
     dfn = set(cfg.get("definition_names", []))
     permitted = set(cfg.get("permitted_axioms", []))
@@ -125,6 +131,9 @@ def check_config(config_path, project_root=None, cache=None):
         role = "challenge" if f == ch else "trusted_import"
         for x in cache[f]["findings"]:
             cat, lvl = x["cat"], x["level"]
+            if not use_config:
+                out.append(dict(x, file=rel(f), path=f, role=role, config=cfg_rel))
+                continue
             if role == "challenge" and cat == "sorry_in_proof":
                 cat = "placeholder" if _named(x["decl"], thm) else "unnamed_placeholder"
             elif cat == "sorry_in_def" and _named(x["decl"], dfn):
@@ -138,18 +147,18 @@ def check_config(config_path, project_root=None, cache=None):
                 else:
                     detail = "not in permitted_axioms: " + detail
             out.append(dict(x, cat=cat, level=lvl, detail=detail, file=rel(f), path=f, role=role, config=cfg_rel))
-    extra = sorted(permitted - set(STD_AXIOMS))
+    extra = sorted(permitted - set(STD_AXIOMS)) if use_config else []
     if extra:
         out.append(_finding("config_extra_axiom", cfg_rel, 1, ", ".join(extra), config=cfg_rel, role="config"))
-    if cfg.get("enable_nanoda") is not True:
+    if use_config and cfg.get("enable_nanoda") is not True:
         out.append(_finding("config_nanoda_off", cfg_rel, 1,
                             "enable_nanoda = %s" % json.dumps(cfg.get("enable_nanoda", "missing")),
                             config=cfg_rel, role="config"))
-    if len(trusted) > 1:
+    if use_config and len(trusted) > 1:
         out.append(_finding("config_wide_trusted_base", cfg_rel, 1,
                             "%d local files in the trusted closure" % len(trusted), config=cfg_rel, role="config"))
     declared = {d["full"] for d in cache[ch]["decls"]}
-    for n in sorted(thm | dfn):
+    for n in sorted(thm | dfn) if use_config else []:
         if not any(_named(d, {n}) for d in declared):
             out.append(_finding("config_missing_name", cfg_rel, 1, n, config=cfg_rel, role="config"))
     for lf in LAKEFILES:

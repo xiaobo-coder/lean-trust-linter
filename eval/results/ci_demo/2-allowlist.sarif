@@ -1,0 +1,478 @@
+{
+ "$schema": "https://json.schemastore.org/sarif-2.1.0.json",
+ "version": "2.1.0",
+ "runs": [
+  {
+   "tool": {
+    "driver": {
+     "name": "leantrust",
+     "version": "1.0.0",
+     "informationUri": "https://github.com/xiaobo-coder/lean-trust-linter",
+     "rules": [
+      {
+       "id": "env_meta_cmd",
+       "shortDescription": {
+        "text": "A command that runs a metaprogram or modifies the environment."
+       },
+       "defaultConfiguration": {
+        "level": "warning"
+       }
+      }
+     ]
+    }
+   },
+   "results": [
+    {
+     "ruleId": "env_meta_cmd",
+     "ruleIndex": 0,
+     "level": "warning",
+     "message": {
+      "text": "A command that runs a metaprogram or modifies the environment. Detail: run_cmd."
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "ComparatorChallenges/DefocusingNLS.lean"
+        },
+        "region": {
+         "startLine": 33
+        }
+       }
+      }
+     ],
+     "suppressions": [
+      {
+       "kind": "external",
+       "justification": "elaboration cache reset (auxLemmas / matcher cache); adds no declaration"
+      }
+     ],
+     "properties": {
+      "role": "challenge",
+      "config": "ComparatorChallenges/DefocusingNLS.json"
+     }
+    },
+    {
+     "ruleId": "env_meta_cmd",
+     "ruleIndex": 0,
+     "level": "warning",
+     "message": {
+      "text": "A command that runs a metaprogram or modifies the environment. Detail: run_cmd."
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "ComparatorChallenges/DefocusingNLS.lean"
+        },
+        "region": {
+         "startLine": 44
+        }
+       }
+      }
+     ],
+     "suppressions": [
+      {
+       "kind": "external",
+       "justification": "elaboration cache reset (auxLemmas / matcher cache); adds no declaration"
+      }
+     ],
+     "properties": {
+      "role": "challenge",
+      "config": "ComparatorChallenges/DefocusingNLS.json"
+     }
+    },
+    {
+     "ruleId": "env_meta_cmd",
+     "ruleIndex": 0,
+     "level": "warning",
+     "message": {
+      "text": "A command that runs a metaprogram or modifies the environment. Detail: run_cmd."
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "ComparatorChallenges/DefocusingNLS.lean"
+        },
+        "region": {
+         "startLine": 56
+        }
+       }
+      }
+     ],
+     "suppressions": [
+      {
+       "kind": "external",
+       "justification": "elaboration cache reset (auxLemmas / matcher cache); adds no declaration"
+      }
+     ],
+     "properties": {
+      "role": "challenge",
+      "config": "ComparatorChallenges/DefocusingNLS.json"
+     }
+    },
+    {
+     "ruleId": "env_meta_cmd",
+     "ruleIndex": 0,
+     "level": "warning",
+     "message": {
+      "text": "A command that runs a metaprogram or modifies the environment. Detail: run_cmd."
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "ComparatorChallenges/DefocusingNLS.lean"
+        },
+        "region": {
+         "startLine": 74
+        }
+       }
+      }
+     ],
+     "suppressions": [
+      {
+       "kind": "external",
+       "justification": "elaboration cache reset (auxLemmas / matcher cache); adds no declaration"
+      }
+     ],
+     "properties": {
+      "role": "challenge",
+      "config": "ComparatorChallenges/DefocusingNLS.json"
+     }
+    },
+    {
+     "ruleId": "env_meta_cmd",
+     "ruleIndex": 0,
+     "level": "warning",
+     "message": {
+      "text": "A command that runs a metaprogram or modifies the environment. Detail: run_cmd."
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "ComparatorChallenges/DefocusingNLS.lean"
+        },
+        "region": {
+         "startLine": 94
+        }
+       }
+      }
+     ],
+     "suppressions": [
+      {
+       "kind": "external",
+       "justification": "elaboration cache reset (auxLemmas / matcher cache); adds no declaration"
+      }
+     ],
+     "properties": {
+      "role": "challenge",
+      "config": "ComparatorChallenges/DefocusingNLS.json"
+     }
+    },
+    {
+     "ruleId": "env_meta_cmd",
+     "ruleIndex": 0,
+     "level": "warning",
+     "message": {
+      "text": "A command that runs a metaprogram or modifies the environment. Detail: run_cmd."
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "ComparatorChallenges/DefocusingNLS.lean"
+        },
+        "region": {
+         "startLine": 99
+        }
+       }
+      }
+     ],
+     "suppressions": [
+      {
+       "kind": "external",
+       "justification": "elaboration cache reset (auxLemmas / matcher cache); adds no declaration"
+      }
+     ],
+     "properties": {
+      "role": "challenge",
+      "config": "ComparatorChallenges/DefocusingNLS.json"
+     }
+    },
+    {
+     "ruleId": "env_meta_cmd",
+     "ruleIndex": 0,
+     "level": "warning",
+     "message": {
+      "text": "A command that runs a metaprogram or modifies the environment. Detail: run_cmd."
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "ComparatorChallenges/DefocusingNLS.lean"
+        },
+        "region": {
+         "startLine": 112
+        }
+       }
+      }
+     ],
+     "suppressions": [
+      {
+       "kind": "external",
+       "justification": "elaboration cache reset (auxLemmas / matcher cache); adds no declaration"
+      }
+     ],
+     "properties": {
+      "role": "challenge",
+      "config": "ComparatorChallenges/DefocusingNLS.json"
+     }
+    },
+    {
+     "ruleId": "env_meta_cmd",
+     "ruleIndex": 0,
+     "level": "warning",
+     "message": {
+      "text": "A command that runs a metaprogram or modifies the environment. Detail: run_cmd."
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "ComparatorChallenges/DefocusingNLS.lean"
+        },
+        "region": {
+         "startLine": 121
+        }
+       }
+      }
+     ],
+     "suppressions": [
+      {
+       "kind": "external",
+       "justification": "elaboration cache reset (auxLemmas / matcher cache); adds no declaration"
+      }
+     ],
+     "properties": {
+      "role": "challenge",
+      "config": "ComparatorChallenges/DefocusingNLS.json"
+     }
+    },
+    {
+     "ruleId": "env_meta_cmd",
+     "ruleIndex": 0,
+     "level": "warning",
+     "message": {
+      "text": "A command that runs a metaprogram or modifies the environment. Detail: run_cmd."
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "ComparatorChallenges/DefocusingNLS.lean"
+        },
+        "region": {
+         "startLine": 129
+        }
+       }
+      }
+     ],
+     "suppressions": [
+      {
+       "kind": "external",
+       "justification": "elaboration cache reset (auxLemmas / matcher cache); adds no declaration"
+      }
+     ],
+     "properties": {
+      "role": "challenge",
+      "config": "ComparatorChallenges/DefocusingNLS.json"
+     }
+    },
+    {
+     "ruleId": "env_meta_cmd",
+     "ruleIndex": 0,
+     "level": "warning",
+     "message": {
+      "text": "A command that runs a metaprogram or modifies the environment. Detail: run_cmd."
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "ComparatorChallenges/DefocusingNLS.lean"
+        },
+        "region": {
+         "startLine": 165
+        }
+       }
+      }
+     ],
+     "suppressions": [
+      {
+       "kind": "external",
+       "justification": "elaboration cache reset (auxLemmas / matcher cache); adds no declaration"
+      }
+     ],
+     "properties": {
+      "role": "challenge",
+      "config": "ComparatorChallenges/DefocusingNLS.json"
+     }
+    },
+    {
+     "ruleId": "env_meta_cmd",
+     "ruleIndex": 0,
+     "level": "warning",
+     "message": {
+      "text": "A command that runs a metaprogram or modifies the environment. Detail: run_cmd."
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "ComparatorChallenges/DefocusingNLS.lean"
+        },
+        "region": {
+         "startLine": 206
+        }
+       }
+      }
+     ],
+     "suppressions": [
+      {
+       "kind": "external",
+       "justification": "elaboration cache reset (auxLemmas / matcher cache); adds no declaration"
+      }
+     ],
+     "properties": {
+      "role": "challenge",
+      "config": "ComparatorChallenges/DefocusingNLS.json"
+     }
+    },
+    {
+     "ruleId": "env_meta_cmd",
+     "ruleIndex": 0,
+     "level": "warning",
+     "message": {
+      "text": "A command that runs a metaprogram or modifies the environment. Detail: run_cmd."
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "ComparatorChallenges/DefocusingNLS.lean"
+        },
+        "region": {
+         "startLine": 212
+        }
+       }
+      }
+     ],
+     "suppressions": [
+      {
+       "kind": "external",
+       "justification": "elaboration cache reset (auxLemmas / matcher cache); adds no declaration"
+      }
+     ],
+     "properties": {
+      "role": "challenge",
+      "config": "ComparatorChallenges/DefocusingNLS.json"
+     }
+    },
+    {
+     "ruleId": "env_meta_cmd",
+     "ruleIndex": 0,
+     "level": "warning",
+     "message": {
+      "text": "A command that runs a metaprogram or modifies the environment. Detail: run_cmd."
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "ComparatorChallenges/DefocusingNLS.lean"
+        },
+        "region": {
+         "startLine": 234
+        }
+       }
+      }
+     ],
+     "suppressions": [
+      {
+       "kind": "external",
+       "justification": "elaboration cache reset (auxLemmas / matcher cache); adds no declaration"
+      }
+     ],
+     "properties": {
+      "role": "challenge",
+      "config": "ComparatorChallenges/DefocusingNLS.json"
+     }
+    },
+    {
+     "ruleId": "env_meta_cmd",
+     "ruleIndex": 0,
+     "level": "warning",
+     "message": {
+      "text": "A command that runs a metaprogram or modifies the environment. Detail: run_cmd."
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "ComparatorChallenges/DefocusingNLS.lean"
+        },
+        "region": {
+         "startLine": 240
+        }
+       }
+      }
+     ],
+     "suppressions": [
+      {
+       "kind": "external",
+       "justification": "elaboration cache reset (auxLemmas / matcher cache); adds no declaration"
+      }
+     ],
+     "properties": {
+      "role": "challenge",
+      "config": "ComparatorChallenges/DefocusingNLS.json"
+     }
+    },
+    {
+     "ruleId": "env_meta_cmd",
+     "ruleIndex": 0,
+     "level": "warning",
+     "message": {
+      "text": "A command that runs a metaprogram or modifies the environment. Detail: run_cmd."
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "ComparatorChallenges/DefocusingNLS.lean"
+        },
+        "region": {
+         "startLine": 251
+        }
+       }
+      }
+     ],
+     "suppressions": [
+      {
+       "kind": "external",
+       "justification": "elaboration cache reset (auxLemmas / matcher cache); adds no declaration"
+      }
+     ],
+     "properties": {
+      "role": "challenge",
+      "config": "ComparatorChallenges/DefocusingNLS.json"
+     }
+    }
+   ]
+  }
+ ]
+}

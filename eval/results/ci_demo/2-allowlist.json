@@ -1,0 +1,302 @@
+{
+ "schema": "leantrust-report/1",
+ "tool": {
+  "name": "leantrust",
+  "version": "1.0.0"
+ },
+ "mode": "check",
+ "inputs": [
+  "<data>/openai-math/lean/ComparatorChallenges/DefocusingNLS.json"
+ ],
+ "summary": {
+  "by_level": {
+   "review": 15
+  },
+  "by_rule": {
+   "env_meta_cmd": 15
+  }
+ },
+ "findings": [
+  {
+   "rule": "env_meta_cmd",
+   "level": "review",
+   "message": "A command that runs a metaprogram or modifies the environment. Detail: run_cmd.",
+   "file": "ComparatorChallenges/DefocusingNLS.lean",
+   "line": 33,
+   "decl": "",
+   "kind": "",
+   "detail": "run_cmd",
+   "role": "challenge",
+   "config": "ComparatorChallenges/DefocusingNLS.json",
+   "context": "   32| \n   33| run_cmd Lean.modifyEnv fun env => Lean.Meta.auxLemmasExt.setState env {}\n   34| \n   35| noncomputable def complexGaussian (v : ℝ≥0) : Measure ℂ :=",
+   "suppressed": {
+    "kind": "external",
+    "justification": "elaboration cache reset (auxLemmas / matcher cache); adds no declaration",
+    "entry": 0
+   }
+  },
+  {
+   "rule": "env_meta_cmd",
+   "level": "review",
+   "message": "A command that runs a metaprogram or modifies the environment. Detail: run_cmd.",
+   "file": "ComparatorChallenges/DefocusingNLS.lean",
+   "line": 44,
+   "decl": "",
+   "kind": "",
+   "detail": "run_cmd",
+   "role": "challenge",
+   "config": "ComparatorChallenges/DefocusingNLS.json",
+   "context": "   43| \n   44| run_cmd Lean.modifyEnv fun env => Lean.Meta.auxLemmasExt.setState env {}\n   45| \n   46| noncomputable def fourierGaussianLaw : Measure (frequencyLattice → ℂ) :=",
+   "suppressed": {
+    "kind": "external",
+    "justification": "elaboration cache reset (auxLemmas / matcher cache); adds no declaration",
+    "entry": 0
+   }
+  },
+  {
+   "rule": "env_meta_cmd",
+   "level": "review",
+   "message": "A command that runs a metaprogram or modifies the environment. Detail: run_cmd.",
+   "file": "ComparatorChallenges/DefocusingNLS.lean",
+   "line": 56,
+   "decl": "",
+   "kind": "",
+   "detail": "run_cmd",
+   "role": "challenge",
+   "config": "ComparatorChallenges/DefocusingNLS.json",
+   "context": "   55| \n   56| run_cmd Lean.modifyEnv fun env => Lean.Meta.auxLemmasExt.setState env {}\n   57| \n   58| abbrev FourierL2 := lp (fun _ : frequencyLattice => ℂ) (2 : ℝ≥0∞)",
+   "suppressed": {
+    "kind": "external",
+    "justification": "elaboration cache reset (auxLemmas / matcher cache); adds no declaration",
+    "entry": 0
+   }
+  },
+  {
+   "rule": "env_meta_cmd",
+   "level": "review",
+   "message": "A command that runs a metaprogram or modifies the environment. Detail: run_cmd.",
+   "file": "ComparatorChallenges/DefocusingNLS.lean",
+   "line": 74,
+   "decl": "",
+   "kind": "",
+   "detail": "run_cmd",
+   "role": "challenge",
+   "config": "ComparatorChallenges/DefocusingNLS.json",
+   "context": "   73| \n   74| run_cmd Lean.modifyEnv fun env => Lean.Meta.auxLemmasExt.setState env {}\n   75| \n   76| abbrev SchrodingerTorus := Fin 12 → AddCircle (2 * Real.pi)",
+   "suppressed": {
+    "kind": "external",
+    "justification": "elaboration cache reset (auxLemmas / matcher cache); adds no declaration",
+    "entry": 0
+   }
+  },
+  {
+   "rule": "env_meta_cmd",
+   "level": "review",
+   "message": "A command that runs a metaprogram or modifies the environment. Detail: run_cmd.",
+   "file": "ComparatorChallenges/DefocusingNLS.lean",
+   "line": 94,
+   "decl": "",
+   "kind": "",
+   "detail": "run_cmd",
+   "role": "challenge",
+   "config": "ComparatorChallenges/DefocusingNLS.json",
+   "context": "   93| \n   94| run_cmd Lean.modifyEnv fun env => Lean.Meta.auxLemmasExt.setState env {}\n   95| \n   96| noncomputable def sobolevProductWeight (k : ℝ) (n : frequencyLattice) : ℝ :=",
+   "suppressed": {
+    "kind": "external",
+    "justification": "elaboration cache reset (auxLemmas / matcher cache); adds no declaration",
+    "entry": 0
+   }
+  },
+  {
+   "rule": "env_meta_cmd",
+   "level": "review",
+   "message": "A command that runs a metaprogram or modifies the environment. Detail: run_cmd.",
+   "file": "ComparatorChallenges/DefocusingNLS.lean",
+   "line": 99,
+   "decl": "",
+   "kind": "",
+   "detail": "run_cmd",
+   "role": "challenge",
+   "config": "ComparatorChallenges/DefocusingNLS.json",
+   "context": "   98| \n   99| run_cmd Lean.modifyEnv fun env => Lean.Meta.auxLemmasExt.setState env {}\n  100| \n  101| noncomputable def sobolevProductCoefficient (k : ℝ) (f g : FourierL2)",
+   "suppressed": {
+    "kind": "external",
+    "justification": "elaboration cache reset (auxLemmas / matcher cache); adds no declaration",
+    "entry": 0
+   }
+  },
+  {
+   "rule": "env_meta_cmd",
+   "level": "review",
+   "message": "A command that runs a metaprogram or modifies the environment. Detail: run_cmd.",
+   "file": "ComparatorChallenges/DefocusingNLS.lean",
+   "line": 112,
+   "decl": "",
+   "kind": "",
+   "detail": "run_cmd",
+   "role": "challenge",
+   "config": "ComparatorChallenges/DefocusingNLS.json",
+   "context": "  111| \n  112| run_cmd Lean.modifyEnv fun env => Lean.Meta.auxLemmasExt.setState env {}\n  113| \n  114| noncomputable def fourierConjugate (f : FourierL2) : FourierL2 :=",
+   "suppressed": {
+    "kind": "external",
+    "justification": "elaboration cache reset (auxLemmas / matcher cache); adds no declaration",
+    "entry": 0
+   }
+  },
+  {
+   "rule": "env_meta_cmd",
+   "level": "review",
+   "message": "A command that runs a metaprogram or modifies the environment. Detail: run_cmd.",
+   "file": "ComparatorChallenges/DefocusingNLS.lean",
+   "line": 121,
+   "decl": "",
+   "kind": "",
+   "detail": "run_cmd",
+   "role": "challenge",
+   "config": "ComparatorChallenges/DefocusingNLS.json",
+   "context": "  120| \n  121| run_cmd Lean.modifyEnv fun env => Lean.Meta.auxLemmasExt.setState env {}\n  122| \n  123| noncomputable def sobolevOddPower (k : ℝ) (hk : ((6 : ℕ) : ℝ) < k) :",
+   "suppressed": {
+    "kind": "external",
+    "justification": "elaboration cache reset (auxLemmas / matcher cache); adds no declaration",
+    "entry": 0
+   }
+  },
+  {
+   "rule": "env_meta_cmd",
+   "level": "review",
+   "message": "A command that runs a metaprogram or modifies the environment. Detail: run_cmd.",
+   "file": "ComparatorChallenges/DefocusingNLS.lean",
+   "line": 129,
+   "decl": "",
+   "kind": "",
+   "detail": "run_cmd",
+   "role": "challenge",
+   "config": "ComparatorChallenges/DefocusingNLS.json",
+   "context": "  128| \n  129| run_cmd Lean.modifyEnv fun env => Lean.Meta.auxLemmasExt.setState env {}\n  130| \n  131| noncomputable def schrodingerMultiplier (t : ℝ) (n : frequencyLattice) : ℂ :=",
+   "suppressed": {
+    "kind": "external",
+    "justification": "elaboration cache reset (auxLemmas / matcher cache); adds no declaration",
+    "entry": 0
+   }
+  },
+  {
+   "rule": "env_meta_cmd",
+   "level": "review",
+   "message": "A command that runs a metaprogram or modifies the environment. Detail: run_cmd.",
+   "file": "ComparatorChallenges/DefocusingNLS.lean",
+   "line": 165,
+   "decl": "",
+   "kind": "",
+   "detail": "run_cmd",
+   "role": "challenge",
+   "config": "ComparatorChallenges/DefocusingNLS.json",
+   "context": "  164| \n  165| run_cmd Lean.modifyEnv fun env => Lean.Meta.auxLemmasExt.setState env {}\n  166| \n  167| noncomputable def fourierContraction (m : frequencyLattice → ℂ)",
+   "suppressed": {
+    "kind": "external",
+    "justification": "elaboration cache reset (auxLemmas / matcher cache); adds no declaration",
+    "entry": 0
+   }
+  },
+  {
+   "rule": "env_meta_cmd",
+   "level": "review",
+   "message": "A command that runs a metaprogram or modifies the environment. Detail: run_cmd.",
+   "file": "ComparatorChallenges/DefocusingNLS.lean",
+   "line": 206,
+   "decl": "",
+   "kind": "",
+   "detail": "run_cmd",
+   "role": "challenge",
+   "config": "ComparatorChallenges/DefocusingNLS.json",
+   "context": "  205| \n  206| run_cmd Lean.modifyEnv fun env => Lean.Meta.auxLemmasExt.setState env {}\n  207| \n  208| noncomputable def schrodingerInteractionField (k : ℝ) (hk : 6 < k) (m : ℕ)",
+   "suppressed": {
+    "kind": "external",
+    "justification": "elaboration cache reset (auxLemmas / matcher cache); adds no declaration",
+    "entry": 0
+   }
+  },
+  {
+   "rule": "env_meta_cmd",
+   "level": "review",
+   "message": "A command that runs a metaprogram or modifies the environment. Detail: run_cmd.",
+   "file": "ComparatorChallenges/DefocusingNLS.lean",
+   "line": 212,
+   "decl": "",
+   "kind": "",
+   "detail": "run_cmd",
+   "role": "challenge",
+   "config": "ComparatorChallenges/DefocusingNLS.json",
+   "context": "  211| \n  212| run_cmd Lean.modifyEnv fun env => Lean.Meta.auxLemmasExt.setState env {}\n  213| \n  214| structure SobolevInteractionPatch (k : ℝ) (hk : 6 < k) (m : ℕ) (f₀ : FourierL2) where",
+   "suppressed": {
+    "kind": "external",
+    "justification": "elaboration cache reset (auxLemmas / matcher cache); adds no declaration",
+    "entry": 0
+   }
+  },
+  {
+   "rule": "env_meta_cmd",
+   "level": "review",
+   "message": "A command that runs a metaprogram or modifies the environment. Detail: run_cmd.",
+   "file": "ComparatorChallenges/DefocusingNLS.lean",
+   "line": 234,
+   "decl": "",
+   "kind": "",
+   "detail": "run_cmd",
+   "role": "challenge",
+   "config": "ComparatorChallenges/DefocusingNLS.json",
+   "context": "  233| \n  234| run_cmd Lean.modifyEnv fun env => Lean.Meta.auxLemmasExt.setState env {}\n  235| \n  236| noncomputable def maximalSobolevSchrodingerFlow (k : ℝ) (hk : 6 < k) (m : ℕ)",
+   "suppressed": {
+    "kind": "external",
+    "justification": "elaboration cache reset (auxLemmas / matcher cache); adds no declaration",
+    "entry": 0
+   }
+  },
+  {
+   "rule": "env_meta_cmd",
+   "level": "review",
+   "message": "A command that runs a metaprogram or modifies the environment. Detail: run_cmd.",
+   "file": "ComparatorChallenges/DefocusingNLS.lean",
+   "line": 240,
+   "decl": "",
+   "kind": "",
+   "detail": "run_cmd",
+   "role": "challenge",
+   "config": "ComparatorChallenges/DefocusingNLS.json",
+   "context": "  239| \n  240| run_cmd Lean.modifyEnv fun env => Lean.Meta.auxLemmasExt.setState env {}\n  241| \n  242| def IsClassicalDefocusingFlow (k : ℝ) (hk : 6 < k) (m : ℕ) (f : FourierL2) : Prop :=",
+   "suppressed": {
+    "kind": "external",
+    "justification": "elaboration cache reset (auxLemmas / matcher cache); adds no declaration",
+    "entry": 0
+   }
+  },
+  {
+   "rule": "env_meta_cmd",
+   "level": "review",
+   "message": "A command that runs a metaprogram or modifies the environment. Detail: run_cmd.",
+   "file": "ComparatorChallenges/DefocusingNLS.lean",
+   "line": 251,
+   "decl": "",
+   "kind": "",
+   "detail": "run_cmd",
+   "role": "challenge",
+   "config": "ComparatorChallenges/DefocusingNLS.json",
+   "context": "  250| \n  251| run_cmd Lean.modifyEnv fun env => Lean.Meta.auxLemmasExt.setState env {}\n  252| \n  253| def HasFiniteTimeSelfSimilarBlowup (k : ℝ) (hk : 6 < k) (m : ℕ)",
+   "suppressed": {
+    "kind": "external",
+    "justification": "elaboration cache reset (auxLemmas / matcher cache); adds no declaration",
+    "entry": 0
+   }
+  }
+ ],
+ "configs": [
+  {
+   "config": "ComparatorChallenges/DefocusingNLS.json",
+   "trusted_files": [
+    "ComparatorChallenges/DefocusingNLS.lean"
+   ]
+  }
+ ],
+ "allowlist": "<artifact>/tool/examples/.leantrust.json",
+ "suppressed": 15,
+ "errors": []
+}

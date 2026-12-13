@@ -1,0 +1,103 @@
+[
+ {
+  "id": 1,
+  "config": "openai-math/lean/ComparatorChallenges/NavierStokesVelocity.json",
+  "rule": "sorry_in_def",
+  "theorem_names": [
+   "OAI.VelocityDetection.main_result"
+  ],
+  "definition_names": [],
+  "n_trusted_files": 1,
+  "n_decls": 202,
+  "n_reachable_decls": 195,
+  "n_files_with_reachable_decls": 1,
+  "theorem_names_not_found": [],
+  "target": "OAI.VelocityDetection.TapeCodes.half",
+  "target_found": true,
+  "target_reachable": true,
+  "target_path": [
+   "OAI.VelocityDetection.TapeCodes.table",
+   "OAI.VelocityDetection.History.rule",
+   "OAI.VelocityDetection.TapeCodes.tape",
+   "OAI.VelocityDetection.TapeCodes.half"
+  ],
+  "declarations_referring_to_target": [
+   "OAI.VelocityDetection.TapeCodes.tape"
+  ],
+  "readme_mentions": [],
+  "target_file": "ComparatorChallenges/NavierStokesVelocity.lean"
+ },
+ {
+  "id": 2,
+  "config": "openai-math/lean/ComparatorChallenges/CharacterVarietiesAllSeamsSupport.json",
+  "rule": "opaque_decl",
+  "theorem_names": [
+   "OAI.IntegralCharacterVarieties.SurfacePresentation.Diagram.producedMarkedValues_allSeams"
+  ],
+  "definition_names": [],
+  "n_trusted_files": 58,
+  "n_decls": 2241,
+  "n_reachable_decls": 655,
+  "n_files_with_reachable_decls": 50,
+  "theorem_names_not_found": [],
+  "target": "OAI.IntegralCharacterVarieties.SurfacePresentation.Diagram.cutGeneratorWitness",
+  "target_found": true,
+  "target_reachable": true,
+  "target_path": [
+   "OAI.IntegralCharacterVarieties.SurfacePresentation.Diagram.ProducedMarkedSeamEquations",
+   "OAI.IntegralCharacterVarieties.SurfacePresentation.Diagram.producedMarkedDiagram",
+   "OAI.IntegralCharacterVarieties.SurfacePresentation.Diagram.producedCutBand",
+   "OAI.IntegralCharacterVarieties.SurfacePresentation.Diagram.cutGeneratorWitness"
+  ],
+  "declarations_referring_to_target": [
+   "OAI.IntegralCharacterVarieties.SurfacePresentation.Diagram.producedCutBand"
+  ],
+  "readme_mentions": [],
+  "target_file": "OAI/AlgebraicGeometry/CharacterVarieties/Frames/MarkedFrames.lean"
+ },
+ {
+  "id": 3,
+  "config": "openai-math/lean/ComparatorChallenges/CharacterVarietiesAllSeamsSupport.json",
+  "rule": "config_wide_trusted_base",
+  "theorem_names": [
+   "OAI.IntegralCharacterVarieties.SurfacePresentation.Diagram.producedMarkedValues_allSeams"
+  ],
+  "definition_names": [],
+  "n_trusted_files": 58,
+  "n_decls": 2241,
+  "n_reachable_decls": 655,
+  "n_files_with_reachable_decls": 50,
+  "theorem_names_not_found": [],
+  "files_without_reachable_decls": 8
+ },
+ {
+  "id": 4,
+  "config": "openai-math/lean/ComparatorChallenges/CartierChartCompactnessSupport.json",
+  "rule": "config_wide_trusted_base",
+  "theorem_names": [
+   "OAI.CartierSections.isCompact_closedChartFieldRetraction_cone"
+  ],
+  "definition_names": [],
+  "n_trusted_files": 13,
+  "n_decls": 128,
+  "n_reachable_decls": 37,
+  "n_files_with_reachable_decls": 11,
+  "theorem_names_not_found": [],
+  "files_without_reachable_decls": 2
+ },
+ {
+  "id": 5,
+  "config": "openai-math/lean/ComparatorChallenges/HodgeConjectureCMAbelianVarieties/main.json",
+  "rule": "config_wide_trusted_base",
+  "theorem_names": [
+   "HodgeCM.hodge_conjecture_for_cm_abelian_varieties"
+  ],
+  "definition_names": [],
+  "n_trusted_files": 259,
+  "n_decls": 2982,
+  "n_reachable_decls": 526,
+  "n_files_with_reachable_decls": 99,
+  "theorem_names_not_found": [],
+  "files_without_reachable_decls": 160
+ }
+]
